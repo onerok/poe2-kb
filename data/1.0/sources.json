@@ -1,0 +1,144 @@
+{
+  "version": "1.0.0.4.3",
+  "retrieved_utc": "2026-12-16T16:16:48.711914+00:00",
+  "sources": {
+    "repoe": {
+      "repository": "https://github.com/repoe-fork/poe2",
+      "commit": "56a32ad5592b0867e89889d3e572b340333e0482",
+      "archive": "https://codeload.github.com/repoe-fork/poe2/tar.gz/56a32ad5592b0867e89889d3e572b340333e0482",
+      "files": 12440,
+      "bytes": 440605062,
+      "tree_sha256": "149d488ff81899c09c65fbc5ca564d4a66915d91f72e2c3ae680d30f0c1620be",
+      "tables": {
+        "data/active_skill_types.json": {
+          "sha256": "92c9c45b15c97516a66e74572840b592f3bdb0d32066709952601170e9492a8b",
+          "entries": 320
+        },
+        "data/ascendancies.json": {
+          "sha256": "cce5479e6edc635b36a064e481600f225f32d99a051b315773f1e45a933f506c",
+          "entries": 37
+        },
+        "data/audio.json": {
+          "sha256": "3a401de5ecc48c2745dc88a884fe68bdb2607cf1a5ee7a7c9aa9ef91f397ed71",
+          "entries": 53852
+        },
+        "data/augments.json": {
+          "sha256": "01399692697ca5beafe94e70cdbdb026e387010bf8c17a39a65b53cf9d533285",
+          "entries": 318
+        },
+        "data/base_items.json": {
+          "sha256": "8116f0177c49cf6bf657fc416bdabb3bba43ee2e34efdacf546ef2e247012475",
+          "entries": 5921
+        },
+        "data/buff_visuals.json": {
+          "sha256": "3efde5fb6000d84b107037abc348d1dbbc469f7eb4aae5183fa15dde2f93792b",
+          "entries": 3292
+        },
+        "data/buffs.json": {
+          "sha256": "1df7b4050ba967ad2d0b64d2d28b870bc92becad7a810c3e8b69acdde2392166",
+          "entries": 3665
+        },
+        "data/characters.json": {
+          "sha256": "2a568112b0f5b0ba341afd97a135820b5dd5b570dfcfcbf94a2561d09c56a221",
+          "entries": 12
+        },
+        "data/cost_types.json": {
+          "sha256": "9e0d84ef4575f451550670af5fc878fd267cbe6fdc5a806d1ab9071b17f45b5f",
+          "entries": 18
+        },
+        "data/default_monster_stats.json": {
+          "sha256": "5c50ae17c10efa1392537e4a46b01a059286dc847ce5a3d2760bfb66ff6f3756",
+          "entries": 100
+        },
+        "data/flavour.json": {
+          "sha256": "bc3883ac42a6bca3cd378e13539b9ba6a772327929215daf95198c0ff44d2a8b",
+          "entries": 3682
+        },
+        "data/gem_tags.json": {
+          "sha256": "510a51d1ada9da6c5266ea02a97121d5985f36fe40927f950d5b00306803e5dc",
+          "entries": 72
+        },
+        "data/item_classes.json": {
+          "sha256": "6c7e99d0ea3888d9bb33a13d9ace5f98d5c06873aa71989544a7d1fda260e872",
+          "entries": 124
+        },
+        "data/keywords.json": {
+          "sha256": "3c8119882f203a0a386903b7984d41d13658efb006422e169b9dc833e9185e52",
+          "entries": 1171
+        },
+        "data/mods.json": {
+          "sha256": "f56574ac09794186980ff9db1384c292a8db6bece38657c52d6fd8fbe37f392f",
+          "entries": 18697
+        },
+        "data/mods_by_base.json": {
+          "sha256": "4b9a83bab021c2ecde2f2b5a6f993c47cd3f451c2d21a791f5bf5abf9320b815",
+          "entries": 85
+        },
+        "data/passive_skill_trees/Atlas.json": {
+          "sha256": "16e28874e4bbe3b46a130966bee257de4d716cfdafe226b77bd3173dcb1d0d9c",
+          "entries": 7
+        },
+        "data/passive_skill_trees/BrequelTree.json": {
+          "sha256": "4c7b6684fa97752d0980f571a6d5755e616212aca0377be4c27f21d4c713eb75",
+          "entries": 7
+        },
+        "data/passive_skill_trees/Default.json": {
+          "sha256": "d868911b7d01f84a6c4ba812d388aebe75e86c93cfbabc79091eebe7d97801bb",
+          "entries": 7
+        },
+        "data/passive_skill_trees/EndgameMap.json": {
+          "sha256": "6da0e0cab96fe85b7c79c5b8b3f07782c732b194cc02d70fe8fb52a0ec3f5474",
+          "entries": 7
+        },
+        "data/passive_skill_trees/EndgameMapStandard.json": {
+          "sha256": "b717469bb8fd38dcae4511295db929e5a0243fe9d4d93300ffcff7c716921057",
+          "entries": 7
+        },
+        "data/passive_skill_trees/Royale.json": {
+          "sha256": "577465dec268e66b6f566db3d30d989e90397f067b8ca22dd467a565d662826f",
+          "entries": 7
+        },
+        "data/skill_gems.json": {
+          "sha256": "34b7419b3d46008d2f8b06f08adc1013f6afe946faf75482fba044f1a8720545",
+          "entries": 1492
+        },
+        "data/skills.json": {
+          "sha256": "40d2f14c057fb11c91f3f26e7e99d6cf5b8b0075e867795b6460f7216397dac2",
+          "entries": 9963
+        },
+        "data/stat_value_handlers.json": {
+          "sha256": "6f55d6b4f228f457266ac02b72e2652dd9a055e34bf4ccc642bc9c3ed111fa08",
+          "entries": 93
+        },
+        "data/stats_by_file.json": {
+          "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "entries": 0
+        },
+        "data/tag_details.json": {
+          "sha256": "063f0d33d9a3d1ed4e21c1cb966c49db87d6edacd4312f008c6bbafb3f0c1a66",
+          "entries": 1364
+        },
+        "data/tags.json": {
+          "sha256": "3760ed3c9043633190452500891bb8df926e9563e8a9df0031bee43ce901ec4c",
+          "entries": 1364
+        },
+        "data/uniques.json": {
+          "sha256": "145b7fc17e0c4a9615a31a9a236ed00755f635d03cd4b5d75fe37c14b2ff21c2",
+          "entries": 517
+        },
+        "data/world_areas.json": {
+          "sha256": "d7060fae357002a015c9fb1699d68d84bb653503e0f3ec8ca52ec29485599f0e",
+          "entries": 558
+        }
+      }
+    },
+    "pob": {
+      "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "commit": "bad4982d1ea62cfdaab8c7ddc50628cd16ce2f81",
+      "archive": "https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/bad4982d1ea62cfdaab8c7ddc50628cd16ce2f81",
+      "files": 1946,
+      "bytes": 460762816,
+      "tree_sha256": "e69815d345f9c3d5bb61f2792e8731d51a33b38be5ad7c265ab5e13adae0e794"
+    }
+  }
+}

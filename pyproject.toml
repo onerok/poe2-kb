@@ -1,0 +1,13 @@
+[project]
+name = "poe2-kb"
+version = "0.1.0"
+description = "Manage pinned Path of Exile 2 data snapshots"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+poe2-kb = "poe2_kb.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
