@@ -26,5 +26,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          name: github-pages-${{ github.run_attempt }}
+      # The artifact listing can lag briefly behind a successful upload.
+      - name: Wait for the Pages artifact to be indexed
+        run: sleep 10
       - uses: actions/deploy-pages@v5
         id: deploy
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
