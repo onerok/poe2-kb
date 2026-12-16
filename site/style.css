@@ -100,3 +100,6 @@ details ul{columns:1}td,th{padding:9px 6px}
 .build-header{overflow-wrap:anywhere}
 .build-header .meta{color:var(--gold)}
 @media(max-width:380px){header nav{gap:10px}header nav a{font-size:13px}}
+
+article blockquote{margin:24px 0;padding:4px 18px;border-left:3px solid var(--gold);background:var(--panel)}
+@media(max-width:800px){header nav{gap:10px}header nav a{font-size:clamp(12px,3.6vw,15px)}}

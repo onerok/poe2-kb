@@ -1,6 +1,6 @@
 # Path of Exile 2 build library
 
-[Open the website](https://onerok.github.io/poe2-kb/) · [Leaderboard spotlight](https://onerok.github.io/poe2-kb/leaderboard.html) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
+[Open the website](https://onerok.github.io/poe2-kb/) · [Leaderboard spotlight](https://onerok.github.io/poe2-kb/leaderboard.html) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [League Crafting](https://onerok.github.io/poe2-kb/crafting.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
 
 ## 1.0
 
@@ -14,6 +14,10 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 | Level with Shades and carry them into maps | [[1.0] Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)](builds/1.0/chaula/guides/misoxshiru-eclipse-shades.md) |
 | Try Decay with rare daggers | [Level 88 Acolyte of Chayula](builds/1.0/chaula/guides/korihor-ethereal-knives-decay.md) |
 | Build around poison and Impale | [[1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP]](builds/1.0/chaula/guides/kevlar-peterson-poison-daggers.md) |
+
+## League crafting
+
+[Conquerors of Wraeclast crafting guide](crafting/1.0/league-crafting.md): currency by slot, bench steps, and worked ring and dagger examples. Edit this guide to update the Crafting tab.
 
 ## Game data
 

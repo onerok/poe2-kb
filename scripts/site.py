@@ -46,6 +46,7 @@ def page(file, title, body, tab="Builds"):
         for url, label in [
             ("index.html", "Builds"),
             ("leaderboard.html", "Leaderboard"),
+            ("crafting.html", "Crafting"),
             ("compare.html", "Compare"),
             ("downloads.html", "Downloads"),
         ]
@@ -294,7 +295,8 @@ page(
     f"""<section class="hero"><div class="art"></div><div><small>Path of Exile 2 / Patch 1.0</small>
 <h1>Build library</h1><p>Find builds by class or ascendancy. Every entry has a build page and links back to its sources.</p></div></section>
 <div class="library-links"><a href="chayula.html">Chayula dagger collection →</a>
-<a href="leaderboard.html">Leaderboard spotlight →</a></div>"""
+<a href="leaderboard.html">Leaderboard spotlight →</a>
+<a href="crafting.html">League Crafting →</a></div>"""
     + catalog(
         "All builds",
         [build_card(b, b.base_class) for b in all_builds],
@@ -335,6 +337,13 @@ page(
 )
 article(
     "downloads.html", "Downloads", render(downloads.read_text(), downloads), "Downloads"
+)
+crafting = root / "crafting/1.0/league-crafting.md"
+article(
+    "crafting.html",
+    "League Crafting",
+    render(crafting.read_text(), crafting),
+    "Crafting",
 )
 pages = {
     path.name: BeautifulSoup(path.read_text(), "html.parser")
