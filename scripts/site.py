@@ -1,0 +1,170 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = ["markdown==3.8.2", "beautifulsoup4==4.13.5"]
+# ///
+"""Render the guide library and check its local links before deployment."""
+
+from pathlib import Path
+import shutil
+import re
+from html import escape
+from urllib.parse import urlsplit
+from bs4 import BeautifulSoup
+from markdown import markdown
+
+root = Path(__file__).resolve().parents[1]
+src = root / "builds/1.0/chaula"
+out = root / "dist"
+repo = "https://github.com/onerok/poe2-kb"
+icons = dict(
+    captainlance9="MonkBreachWalk",
+    kosx="MonkVoidIllusion",
+    misoxshiru="MonkLingeringIllusion",
+    orhn="TwoHandDaggerDefaultSkill",
+    firkz="DarkTempest",
+    forefinger404="MonkHandOfChayula",
+    korihor="ChaosBoltWeaponSkill",
+    moxsy="ExpeditionFrostfireNova",
+    kevlar="ViperStrike",
+)
+if out.exists():
+    shutil.rmtree(out)
+shutil.copytree(root / "site", out)
+shutil.copytree(
+    src / "downloads", out / "downloads", ignore=shutil.ignore_patterns("*.md")
+)
+
+
+def page(file, title, body, tab="Guides"):
+    nav = "".join(
+        f'<a href="{url}" '
+        + ('aria-current="page"' if label == tab else "")
+        + f">{label}</a>"
+        for url, label in [
+            ("index.html", "Guides"),
+            ("compare.html", "Compare"),
+            ("downloads.html", "Downloads"),
+        ]
+    )
+    (
+        out / file
+    ).write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · PoE 2 Archive</title>
+ <link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+ <body><header><div class="wrap"><a class="brand" href="index.html"><svg width="29" height="34" viewBox="0 0 30 36" fill="none" stroke="currentColor"><path d="M15 1 28 18 15 35 2 18Z M15 7 22 18 15 29 8 18Z M1 18H29 M15 1V35"/><circle cx="15" cy="18" r="4" fill="currentColor"/></svg>PoE 2 Archive</a><nav>{nav}</nav><a class="git" href="{repo}">GitHub ↗</a></div></header>
+ <main class="wrap">{body}</main><footer class="wrap">Unofficial Path of Exile 2 fan project · Game art © Grinding Gear Games · <a href="{repo}">Sources and credits ↗</a></footer></body></html>''')
+
+
+def render(md, path):
+    doc = BeautifulSoup(
+        markdown(md, extensions=["tables", "toc", "md_in_html"]), "html.parser"
+    )
+    for a in doc.select("a[href]"):
+        href = a["href"]
+        if urlsplit(href).scheme:
+            continue
+        dst = (path.parent / href).resolve()
+        if dst.suffix in (".xml", ".build"):
+            a["href"] = str(dst.relative_to(src))
+            a["download"] = dst.name
+        elif dst.parent == src / "guides":
+            a["href"] = dst.stem + ".html"
+        elif dst == src / "downloads/README.md":
+            a["href"] = "downloads.html"
+        elif dst == src / "README.md":
+            a["href"] = "index.html"
+        else:
+            assert dst.is_file(), dst
+            a["href"] = repo + "/blob/main/" + str(dst.relative_to(root))
+    for table in doc.select("table"):
+        table.wrap(doc.new_tag("div", attrs={"class": "scroll"}))
+    return doc
+
+
+def article(file, title, doc, tab):
+    sections = "".join(
+        f'<a href="#{h["id"]}">{h.get_text().split(" · ")[0]}</a>'
+        for h in doc.select("h2")
+    )
+    page(
+        file,
+        title,
+        f'<div class="layout"><aside><small>On this page</small>{sections}</aside><article>{doc}</article></div>',
+        tab,
+    )
+
+
+index = (src / "README.md").read_text()
+cards = []
+options = []
+templates = []
+groups = []
+for slug in re.findall(r"\(guides/([\w-]+)\.md\)", index):
+    path = src / "guides" / (slug + ".md")
+    md = path.read_text()
+    group = md.splitlines()[0].split(" / ")[1]
+    if group not in groups:
+        groups.append(group)
+    title = md.splitlines()[2][2:]
+    author, _, _, stage = md.splitlines()[4].replace("**", "").split(" · ")
+    icon = icons.get(slug.split("-")[0], "MonkBreachWalk")
+    doc = render(md.replace("<details>", '<details markdown="1">'), path)
+    doc.select_one("h1").find_next_sibling("p").attrs["class"] = "meta"
+    doc.select_one("a[download]").parent.attrs["class"] = "actions"
+    article(slug + ".html", title, doc, "Guides")
+    search = escape(
+        " ".join(
+            [title, author, stage, group]
+            + [x.get_text(" ", strip=True) for x in doc.select("table,details")]
+        ).lower()
+    )
+    cards.append(
+        f'''<a class="row" data-group="{group}" data-search="{search}" href="{slug}.html"><img src="assets/{icon}.webp" alt=""><span><small>{group}</small><b>{title}</b></span><span class="creator">{author}</span><span class="stage">{stage}</span><span class="arrow">→</span></a>'''
+    )
+    options.append(f'<option value="{slug}">{author} · {title}</option>')
+    skills = doc.select_one("table")
+    names = sorted(set(tr.td.get_text() for tr in skills.select("tbody tr")))
+    info = doc.select_one("h2[id^=passive]").find_all_next("p", limit=4)
+    attrs = "".join(
+        str(p)
+        for p in info
+        if p.strong and p.strong.text in ["Ascendancy", "Keystones"]
+    )
+    templates.append(
+        f'''<template id="{slug}"><small>{stage}</small><h2><a href="{slug}.html">{title} ↗</a></h2><p>{escape(md.splitlines()[6])}</p><h3>Skills</h3><div class="chips">{"".join("<span>" + escape(n) + "</span>" for n in names)}</div>{attrs}<h3>Support links</h3>{skills}<h3>Equipment</h3>{doc.select_one("h2[id^=equipment]").find_next_sibling("p")}{doc.select("table")[1] if len(doc.select("table")) > 1 else ""}</template>'''
+    )
+assert len(cards) == len(list((src / "guides").glob("*.md")))
+filters = "".join(
+    f'<button aria-pressed="{str(i == 0).lower()}">{g}</button>'
+    for i, g in enumerate(["All", *groups])
+)
+shared = render(
+    "## What all nine exports share" + index.split("## What all nine exports share")[1],
+    src / "README.md",
+)
+page(
+    "index.html",
+    "Acolyte of Chayula",
+    f"""<section class="hero"><div class="art"></div><div><small>Path of Exile 2 &nbsp; / &nbsp; Monk &nbsp; / &nbsp; Patch 1.0</small><h1>Acolyte of Chayula</h1><p>Explore nine dagger builds, compare their skill setups and download the planner files.</p></div></section>
+<section class="library"><div class="toolbar"><h2>Build guides <span id="count" aria-live="polite">09</span></h2><label><span>⌕</span><input type="search" placeholder="Search skills, items or creators" aria-label="Search builds"></label></div>
+<div class="filters">{filters}</div>{"".join(cards)}<p id="empty" hidden>No matching builds. Try another skill or clear the filter.</p></section><article class="notes">{shared}</article>""",
+)
+page(
+    "compare.html",
+    "Compare builds",
+    f"""<section class="sub"><small>Acolyte of Chayula / 1.0</small><h1>Compare builds</h1><p>Choose two snapshots. Gold highlights skills both builds use.</p></section><div class="pair">{"".join(f'<div><select aria-label="Build {i}">{"".join(options)}</select><div class="result"></div></div>' for i in [1, 2])}</div>{"".join(templates)}""",
+    "Compare",
+)
+downloads = src / "downloads/README.md"
+article(
+    "downloads.html", "Downloads", render(downloads.read_text(), downloads), "Downloads"
+)
+for path in out.glob("*.html"):
+    doc = BeautifulSoup(path.read_text(), "html.parser")
+    for link in doc.select("[href],[src]"):
+        url = urlsplit(link.get("href") or link["src"])
+        if not url.scheme:
+            assert not url.path or (out / url.path).is_file(), (path, url.path)
+            if url.fragment:
+                assert doc.find(id=url.fragment)
+print(f"Checked {len(cards)} guides and all local site links.")
