@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Decay and Herald
 
-# Freeze, Blade Vortex and chaos ignite
+# Moxsy's Decay Stacking Chayula
 
 **Moxsy** · Acolyte of Chayula · 1.0 · Endgame with Benevolence
 

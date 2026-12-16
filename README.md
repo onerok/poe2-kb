@@ -10,9 +10,9 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 
 | Start here | Guide |
 | --- | --- |
-| Level with Shades and carry them into maps | [MisoxShiru’s Eclipse progression](builds/1.0/chaula/guides/misoxshiru-eclipse-shades.md) |
-| Try Decay with rare daggers | [Korihor’s level 88 setup](builds/1.0/chaula/guides/korihor-ethereal-knives-decay.md) |
-| Build around poison and Impale | [Kevlar Peterson’s Viper Strike](builds/1.0/chaula/guides/kevlar-peterson-poison-daggers.md) |
+| Level with Shades and carry them into maps | [[1.0] Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)](builds/1.0/chaula/guides/misoxshiru-eclipse-shades.md) |
+| Try Decay with rare daggers | [Level 88 Acolyte of Chayula](builds/1.0/chaula/guides/korihor-ethereal-knives-decay.md) |
+| Build around poison and Impale | [[1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP]](builds/1.0/chaula/guides/kevlar-peterson-poison-daggers.md) |
 
 ## Game data
 
@@ -23,6 +23,8 @@ Run `uv run poe2-kb restore` after cloning to populate the local source director
 Install the CLI once with `uv tool install --editable .` to use `poe2-kb verify` from anywhere in this checkout. From another directory, use `poe2-kb verify --repo /path/to/poe2-kb`.
 
 ## GitHub Pages
+
+Use the title shown on the linked build page for the guide heading and index entry. For a character profile use the character name. For an unnamed export use the source page’s level and ascendancy label. Keep the slug stable when a title changes.
 
 Edit the Markdown in `builds/1.0/chaula/guides/` and the accompanying build index. The [Pages workflow](.github/workflows/pages.yml) generates the public site on pushes to main. It publishes only the generated pages, site assets and build exports.
 

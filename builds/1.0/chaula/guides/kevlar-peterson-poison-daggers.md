@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Poison
 
-# Viper Strike poison and Impale
+# [1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP]
 
 **Kevlar Peterson** · Acolyte of Chayula · 1.0 · Maps
 

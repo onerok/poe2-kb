@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Shade attacks
 
-# Archon storms and Blade of Night
+# [1.0] Chayula Chaos Dagger Master of Shades
 
 **CaptainLance9** · Acolyte of Chayula · 1.0 · Day 4.5
 

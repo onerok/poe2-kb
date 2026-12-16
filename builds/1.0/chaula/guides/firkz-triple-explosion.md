@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Decay and Herald
 
-# Triple explosions to Whirling Blades
+# FirkzDagger
 
 **Firkz Gaming** · Acolyte of Chayula · 1.0 · Level 91
 

@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Shade attacks
 
-# Physical dagger Shades and Archon
+# OrhnChay
 
 **Orhn** · Acolyte of Chayula · 1.0 · Level 91
 

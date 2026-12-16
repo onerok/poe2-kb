@@ -10,10 +10,10 @@ Start with MisoxShiru for campaign steps, KOSX for a ranged boss opener, or Capt
 
 | Guide | Creator | Selected export |
 | --- | --- | --- |
-| [Archon storms and Blade of Night](guides/captainlance9-chaos-tornados.md) | CaptainLance9 | Day 4.5 |
-| [Blade of Night with Wither and Eclipse](guides/kosx-chaos-eclipse-wither.md) | KOSX_01 | Level 93 |
-| [Eclipse Shades with Shadow Extraction](guides/misoxshiru-eclipse-shades.md) | MisoxShiru | Mid–late endgame |
-| [Physical dagger Shades and Archon](guides/orhn-physical-crit-shades.md) | Orhn | Level 91 |
+| [[1.0] Chayula Chaos Dagger Master of Shades](guides/captainlance9-chaos-tornados.md) | CaptainLance9 | Day 4.5 |
+| [RaorasChaoticFeet](guides/kosx-chaos-eclipse-wither.md) | KOSX_01 | Level 93 |
+| [[1.0] Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)](guides/misoxshiru-eclipse-shades.md) | MisoxShiru | Mid–late endgame |
+| [OrhnChay](guides/orhn-physical-crit-shades.md) | Orhn | Level 91 |
 
 ## Decay and Herald
 
@@ -21,10 +21,10 @@ Korihor starts with rare daggers. Moxsy adds freeze and Blade Vortex. Forefinger
 
 | Guide | Creator | Selected export |
 | --- | --- | --- |
-| [Triple explosions to Whirling Blades](guides/firkz-triple-explosion.md) | Firkz Gaming | Level 91 |
-| [Whirling Blades and Voltaic Barrier](guides/forefinger404-early-herald-of-chayula.md) | Forefinger404 | Act 5 leveling only |
-| [Budget Decay with Ethereal Knives](guides/korihor-ethereal-knives-decay.md) | Korihor | Level 88 |
-| [Freeze, Blade Vortex and chaos ignite](guides/moxsy-decay-stacking.md) | Moxsy | Endgame with Benevolence |
+| [FirkzDagger](guides/firkz-triple-explosion.md) | Firkz Gaming | Level 91 |
+| [Leveling Gems/Tree](guides/forefinger404-early-herald-of-chayula.md) | Forefinger404 | Act 5 leveling only |
+| [Level 88 Acolyte of Chayula](guides/korihor-ethereal-knives-decay.md) | Korihor | Level 88 |
+| [Moxsy's Decay Stacking Chayula](guides/moxsy-decay-stacking.md) | Moxsy | Endgame with Benevolence |
 
 ## Poison
 
@@ -32,7 +32,7 @@ Kevlar Peterson uses Whirling Blades to prepare Viper Strike. Pick this if you w
 
 | Guide | Creator | Selected export |
 | --- | --- | --- |
-| [Viper Strike poison and Impale](guides/kevlar-peterson-poison-daggers.md) | Kevlar Peterson | Maps |
+| [[1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP]](guides/kevlar-peterson-poison-daggers.md) | Kevlar Peterson | Maps |
 
 ## What all nine exports share
 

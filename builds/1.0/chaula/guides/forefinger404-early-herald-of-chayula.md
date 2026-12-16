@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Decay and Herald
 
-# Whirling Blades and Voltaic Barrier
+# Leveling Gems/Tree
 
 **Forefinger404** · Acolyte of Chayula · 1.0 · Act 5 leveling only
 

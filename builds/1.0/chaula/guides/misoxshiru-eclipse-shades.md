@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Shade attacks
 
-# Eclipse Shades with Shadow Extraction
+# [1.0] Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)
 
 **MisoxShiru** · Acolyte of Chayula · 1.0 · Mid–late endgame
 

@@ -1,6 +1,6 @@
 [All Chayula builds](../README.md) / Decay and Herald
 
-# Budget Decay with Ethereal Knives
+# Level 88 Acolyte of Chayula
 
 **Korihor** · Acolyte of Chayula · 1.0 · Level 88
 
