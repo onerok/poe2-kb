@@ -15,7 +15,7 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 | --- | --- | --- | --- |
 | [Mobalytics: 1.0 leaderboard builds by class](https://www.youtube.com/watch?v=LYl-Sd8HDOY) | 2026-12-15 | Already cataloged | Existing [leaderboard source](../builds/1.0/leaderboard.json). Skip the Companion Spirit Walker chapter for future scouting. |
 | [Talion Oak: 1.0 launch build tier list](https://www.youtube.com/watch?v=mE_K9dqc54Y) | 2026-12-10 | Skip | Launch-era overview, not a specific new build or update. Includes trap and minion sections; several leading builds are already covered. |
-| [Chrix1848: Five low-effort 1.0 builds](https://www.youtube.com/watch?v=ziq5LPlHAV0) | 2026-12-14 | Watchlist | Short overview, not enough detail to judge. The plant Oracle is a possible lead; skip the skeleton and companion entries. |
+| [Chrix1848: Five low-effort 1.0 builds](https://www.youtube.com/watch?v=ziq5LPlHAV0) | 2026-12-14 | Watchlist | Short overview. The Plant Oracle lead was resolved by Raxxanterax’s separate endgame guide; skip the skeleton and companion entries. |
 | [KaidGames: Ice Shot Deadeye 1.0](https://www.youtube.com/watch?v=hJgUkQ7-QaM) | 2026-12-16 | Watchlist | Endgame guide covers crit, Mirage Deadeye, and Tornado Shot. Compare with the existing Ice Shot Deadeye before treating it as a distinct build or an update. |
 
 ## 2026-12-16 launch-window backfill
@@ -29,6 +29,13 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Volta’s Grimoire: Eviscerate Duelist endgame](https://www.youtube.com/watch?v=yV9FCV3CKsE) | 2026-12-14 | Recommend | Covers BuBahz’s warcry-empowered Eviscerate Master at Arms, a different character and setup from the Erdo leaderboard reference. Keep their planners and gear snapshots separate. |
 | [Beskman: 1.0 league starter recommendations](https://www.youtube.com/watch?v=bE-38UZUSp4) | 2026-12-11 | Watchlist | Useful creator index for non-trap Shadow daggers, Cyclone, and Shield Wall. Not a guide for one build; skip the trap and minion chapters. |
 | [Peuget2: Shadow leveling guide and tree](https://www.youtube.com/watch?v=uYGGUzalHEc) | 2026-12-11 | Skip | The creator presents it as a dagger-and-trap starter; not a clean non-trap recommendation. |
+| [Peuget2: Whirling Blades Infiltrator armour-break update](https://www.youtube.com/watch?v=n31Glv3786w) | 2026-12-15 | Recommend | Non-trap dagger/Eclipse alternative to Chayula and Kingpin’s Blade of Night clear. Whirling Blades clears; bosses still use Blade of Night, Eclipse, then Whirling Blades. The armour-break variant may be expensive. [Creator guide](https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter). |
+| [Peuget2: Earlier Whirling Blades explosions setup](https://www.youtube.com/watch?v=S9DF-vC5OTk) | — | Watchlist | Related prior variant linked in the same guide. Prefer the armour-break update unless evaluating the explosion setup separately. |
+| [Raxxanterax: Plant Oracle endgame guide](https://www.youtube.com/watch?v=qbmqg3OWPvQ) | 2026-12-15 | Recommend | Entangle and Thrashing Vines are plant spells, not minions. Distinct from Cross Slash Oracle. [Dec. 16 creator guide update](https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide) revises defenses and gem requirements. |
+| [Raxxanterax: Plant Oracle T15 mapping follow-up](https://www.youtube.com/watch?v=sKiKsDrrXAs) | 2026-12-16 | Watchlist | Gameplay for the Plant Oracle guide, useful as a demonstration rather than a separate build. |
+| [Raxxanterax: Earlier Plant Oracle T15 mapping VOD](https://www.youtube.com/watch?v=WUD3MAAgfbU) | 2026-12-15 | Skip | Overlapping gameplay; use the endgame guide and later mapping footage. |
+| [MisoxShiru: Eclipse Shade dagger ascendancy comparison](https://www.youtube.com/watch?v=xGQg-5jTZDA) | 2026-12-09 | Skip | Prelaunch comparison, not a tested new 1.0 setup. |
+| [Lazy Exile: Assassin launch breakdown](https://www.youtube.com/watch?v=hZhnyp9oGpo) | 2026-12-12 | Watchlist | Useful launch context; not enough on its own to verify a current build. |
 
 ## Existing archive (backfilled on 2026-12-16)
 
