@@ -4,9 +4,12 @@
 # ///
 """Render the guide library and check its local links before deployment."""
 
+from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
-import shutil
+import json
 import re
+import shutil
 from html import escape
 from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
@@ -35,13 +38,14 @@ shutil.copytree(
 )
 
 
-def page(file, title, body, tab="Guides"):
+def page(file, title, body, tab="Builds"):
     nav = "".join(
         f'<a href="{url}" '
         + ('aria-current="page"' if label == tab else "")
         + f">{label}</a>"
         for url, label in [
-            ("index.html", "Guides"),
+            ("index.html", "Builds"),
+            ("leaderboard.html", "Leaderboard"),
             ("compare.html", "Compare"),
             ("downloads.html", "Downloads"),
         ]
@@ -72,6 +76,8 @@ def render(md, path):
         elif dst == src / "downloads/README.md":
             a["href"] = "downloads.html"
         elif dst == src / "README.md":
+            a["href"] = "chayula.html"
+        elif dst == root / "README.md":
             a["href"] = "index.html"
         else:
             assert dst.is_file(), dst
@@ -94,6 +100,69 @@ def article(file, title, doc, tab):
     )
 
 
+@dataclass(frozen=True)
+class Build:
+    slug: str
+    title: str
+    player: str
+    base_class: str
+    ascendancy: str
+    patch: str
+    status: str
+    snapshot: str
+    summary: str
+    search: str = ""
+    icon: str | None = None
+
+    @property
+    def url(self):
+        return self.slug + ".html"
+
+
+def build_header(build):
+    return f"""<div class="build-header">
+<small>{escape(build.base_class)} / {escape(build.ascendancy)} / Patch {escape(build.patch)}</small>
+<h1>{escape(build.title)}</h1>
+<p class="meta">{escape(build.player)} · {escape(build.status)} · {escape(build.snapshot)}</p>
+</div>"""
+
+
+def build_card(build, group, id_attr=""):
+    details = " / ".join((build.base_class, build.ascendancy))
+    terms = " ".join(
+        (
+            build.title,
+            build.player,
+            details,
+            build.patch,
+            build.status,
+            build.snapshot,
+            build.summary,
+            build.search,
+            group,
+        )
+    ).lower()
+    icon = (
+        f'<img class="build-icon" src="assets/{escape(build.icon)}.webp" alt="">'
+        if build.icon
+        else '<span class="build-icon" aria-hidden="true">◇</span>'
+    )
+    return f'''<a class="row" {id_attr} data-group="{escape(group)}" data-search="{escape(terms)}" href="{escape(build.url)}">
+{icon}<span><small>{escape(details)}</small><b>{escape(build.title)}</b></span>
+<span class="creator">{escape(build.player)}</span><span class="stage">{escape(build.status)}<br>{escape(build.snapshot)}</span><span class="arrow" aria-hidden="true">→</span></a>'''
+
+
+def catalog(title, cards, groups, description):
+    filters = "".join(
+        f'<button type="button" aria-pressed="{str(i == 0).lower()}">{escape(g)}</button>'
+        for i, g in enumerate(["All", *groups])
+    )
+    return f"""<section class="library"><div class="toolbar"><h2>{escape(title)} <span id="count" aria-live="polite">{len(cards):02d}</span></h2>
+<label><span aria-hidden="true">⌕</span><input type="search" placeholder="Search builds, skills or players" aria-label="Search builds"></label></div>
+<p>{description}</p><div class="filters">{filters}</div>{"".join(cards)}
+<p id="empty" hidden>No matching builds. Try another search or clear the filter.</p></section>"""
+
+
 index = (src / "README.md").read_text()
 downloads = src / "downloads/README.md"
 build_urls = {
@@ -103,7 +172,7 @@ build_urls = {
         downloads.read_text(),
     )
 }
-cards = []
+archived = []
 options = []
 templates = []
 groups = []
@@ -114,10 +183,25 @@ for slug in re.findall(r"\(guides/([\w-]+)\.md\)", index):
     if group not in groups:
         groups.append(group)
     title = md.splitlines()[2][2:]
-    author, _, _, stage = md.splitlines()[4].replace("**", "").split(" · ")
+    author, ascendancy, patch, stage = md.splitlines()[4].replace("**", "").split(" · ")
     icon = icons.get(slug.split("-")[0], "MonkBreachWalk")
     doc = render(md.replace("<details>", '<details markdown="1">'), path)
-    doc.select_one("h1").find_next_sibling("p").attrs["class"] = "meta"
+    build = Build(
+        slug,
+        title,
+        author,
+        "Monk",
+        ascendancy,
+        patch,
+        "Archived guide",
+        stage,
+        md.splitlines()[6],
+        " ".join(x.get_text(" ", strip=True) for x in doc.select("table,details")),
+        icon,
+    )
+    heading = doc.select_one("h1")
+    heading.find_next_sibling("p").decompose()
+    heading.replace_with(BeautifulSoup(build_header(build), "html.parser").div)
     actions = doc.select_one("a[download]").parent
     actions["class"] = "actions"
     url = build_urls[slug]
@@ -125,16 +209,8 @@ for slug in re.findall(r"\(guides/([\w-]+)\.md\)", index):
     view = doc.new_tag("a", href=url, target="_blank", rel="noopener")
     view.string = "View Build"
     actions.insert(0, view)
-    article(slug + ".html", title, doc, "Guides")
-    search = escape(
-        " ".join(
-            [title, author, stage, group]
-            + [x.get_text(" ", strip=True) for x in doc.select("table,details")]
-        ).lower()
-    )
-    cards.append(
-        f'''<a class="row" data-group="{group}" data-search="{search}" href="{slug}.html"><img src="assets/{icon}.webp" alt=""><span><small>{group}</small><b>{title}</b></span><span class="creator">{author}</span><span class="stage">{stage}</span><span class="arrow">→</span></a>'''
-    )
+    article(slug + ".html", title, doc, "Builds")
+    archived.append((build, group))
     options.append(f'<option value="{slug}">{author} · {title}</option>')
     skills = doc.select_one("table")
     names = sorted(set(tr.td.get_text() for tr in skills.select("tbody tr")))
@@ -147,37 +223,131 @@ for slug in re.findall(r"\(guides/([\w-]+)\.md\)", index):
     templates.append(
         f'''<template id="{slug}"><small>{stage}</small><h2><a href="{slug}.html">{title} ↗</a></h2><p>{escape(md.splitlines()[6])}</p><h3>Skills</h3><div class="chips">{"".join("<span>" + escape(n) + "</span>" for n in names)}</div>{attrs}<h3>Support links</h3>{skills}<h3>Equipment</h3>{doc.select_one("h2[id^=equipment]").find_next_sibling("p")}{doc.select("table")[1] if len(doc.select("table")) > 1 else ""}</template>'''
     )
-assert len(cards) == len(list((src / "guides").glob("*.md")))
-filters = "".join(
-    f'<button aria-pressed="{str(i == 0).lower()}">{g}</button>'
-    for i, g in enumerate(["All", *groups])
-)
+assert len(archived) == len(list((src / "guides").glob("*.md")))
 shared = render(
     "## What all nine exports share" + index.split("## What all nine exports share")[1],
     src / "README.md",
 )
+
+coverage = json.loads((src.parent / "leaderboard.json").read_text())
+source = coverage["source"]
+ranked = coverage["builds"]
+published = date.fromisoformat(source["published"])
+published_label = f"{published:%B} {published.day}, {published.year}"
+classes = sorted({b["class"] for b in ranked} | {b.base_class for b, _ in archived})
+assert [b["seconds"] for b in ranked] == sorted(b["seconds"] for b in ranked)
+assert [b["overall_rank"] for b in ranked] == sorted(b["overall_rank"] for b in ranked)
+assert len({b["class"] for b in ranked}) == len(ranked), (
+    "Duplicate class in race spotlight"
+)
+
+
+def chapter_link(entry):
+    stamp = entry["seconds"]
+    video = escape(f"{source['video']}&t={stamp}s")
+    return f'<a href="{video}">Video chapter ({stamp // 60}:{stamp % 60:02d}) ↗</a>'
+
+
+featured = []
+slugs = {build.slug for build, _ in archived}
+for entry in ranked:
+    slug = entry["slug"]
+    assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in slugs, slug
+    slugs.add(slug)
+    assert all(urlsplit(entry[key]).scheme == "https" for key in ("profile", "guide"))
+    build = Build(
+        slug,
+        entry["build"],
+        entry["player"],
+        entry["class"],
+        entry["ascendancy"],
+        source["patch"],
+        "Leaderboard reference",
+        f"#{entry['overall_rank']} overall",
+        entry["summary"],
+    )
+    featured.append(build)
+    breadcrumb = f'<p><a href="index.html">Build library</a> / <a href="leaderboard.html#{build.slug}">Leaderboard spotlight</a></p>'
+    links = f'''<ul class="source-links">
+    <li><a href="{escape(entry["profile"])}">Ranked character ↗</a></li>
+    <li><a href="{escape(entry["guide"])}">{escape(entry["guide_label"])} ↗</a></li>
+    <li>{chapter_link(entry)}</li>
+    </ul>'''
+    body = f"""{breadcrumb}{build_header(build)}
+    <h2 id="how-it-works">How it works</h2><p>{escape(build.summary)}</p>
+    <h2 id="sources">Sources and planner status</h2>
+    <p>Rank as reported by {escape(source["publisher"])} on {published_label}, not a live standing. There is no local planner export for this entry. The companion guide can differ from the ranked character.</p>{links}"""
+    article(
+        build.url,
+        f"{build.title} · {build.ascendancy}",
+        BeautifulSoup(body, "html.parser"),
+        "Builds",
+    )
+
+all_builds = sorted(
+    [b for b, _ in archived] + featured,
+    key=lambda b: (b.base_class, b.ascendancy, b.title.casefold(), b.slug),
+)
 page(
     "index.html",
+    "Build library",
+    f"""<section class="hero"><div class="art"></div><div><small>Path of Exile 2 / Patch 1.0</small>
+<h1>Build library</h1><p>Find builds by class or ascendancy. Every entry has a build page and links back to its sources.</p></div></section>
+<div class="library-links"><a href="chayula.html">Chayula dagger collection →</a>
+<a href="leaderboard.html">Leaderboard spotlight →</a></div>"""
+    + catalog(
+        "All builds",
+        [build_card(b, b.base_class) for b in all_builds],
+        classes,
+        "Archived guides include local planner exports. Leaderboard references link to the ranked character, a companion guide and the video chapter.",
+    ),
+)
+page(
+    "leaderboard.html",
+    "Leaderboard spotlight",
+    f"""<section class="sub"><small>Patch {escape(source["patch"])} / External sources</small>
+<h1>Leaderboard spotlight</h1><p>One featured build per class from the <a href="{escape(source["video"])}">{escape(source["publisher"])} race recap ↗</a>, published <time datetime="{escape(source["published"])}">{published_label}</time>. These are the video’s ranks, not live standings.</p></section>"""
+    + catalog(
+        "Featured builds",
+        [build_card(b, b.base_class, f'id="{b.slug}"') for b in featured],
+        sorted({b.base_class for b in featured}),
+        'Open a build for its source links and video chapter. For local planner exports, see the <a href="chayula.html">Chayula dagger collection</a>.',
+    ),
+    "Leaderboard",
+)
+page(
+    "chayula.html",
     "Acolyte of Chayula",
-    f"""<section class="hero"><div class="art"></div><div><small>Path of Exile 2 &nbsp; / &nbsp; Monk &nbsp; / &nbsp; Patch 1.0</small><h1>Acolyte of Chayula</h1><p>Explore nine dagger builds, compare their skill setups and download the planner files.</p></div></section>
-<section class="library"><div class="toolbar"><h2>Build guides <span id="count" aria-live="polite">09</span></h2><label><span>⌕</span><input type="search" placeholder="Search skills, items or creators" aria-label="Search builds"></label></div>
-<div class="filters">{filters}</div>{"".join(cards)}<p id="empty" hidden>No matching builds. Try another skill or clear the filter.</p></section><article class="notes">{shared}</article>""",
+    f"""<section class="hero"><div class="art"></div><div><small>Path of Exile 2 / Monk / Patch 1.0</small><h1>Acolyte of Chayula</h1><p>Explore {len(archived)} dagger builds, compare their skill setups and download the planner files.</p></div></section>"""
+    + catalog(
+        "Dagger builds",
+        [build_card(b, group) for b, group in archived],
+        groups,
+        'Looking for a bow build? See <a href="ice-shot-chayula.html">Ice Shot Chayula</a>.',
+    )
+    + f'<article class="notes">{shared}</article>',
 )
 page(
     "compare.html",
     "Compare builds",
-    f"""<section class="sub"><small>Acolyte of Chayula / 1.0</small><h1>Compare builds</h1><p>Choose two snapshots. Gold highlights skills both builds use.</p></section><div class="pair">{"".join(f'<div><select aria-label="Build {i}">{"".join(options)}</select><div class="result"></div></div>' for i in [1, 2])}</div>{"".join(templates)}""",
+    f"""<section class="sub"><small>Chayula dagger collection / 1.0</small><h1>Compare builds</h1><p>Choose two archived Chayula snapshots. Gold highlights skills both builds use.</p></section><div class="pair">{"".join(f'<div><select aria-label="Build {i}">{"".join(options)}</select><div class="result"></div></div>' for i in [1, 2])}</div>{"".join(templates)}""",
     "Compare",
 )
 article(
     "downloads.html", "Downloads", render(downloads.read_text(), downloads), "Downloads"
 )
-for path in out.glob("*.html"):
-    doc = BeautifulSoup(path.read_text(), "html.parser")
+pages = {
+    path.name: BeautifulSoup(path.read_text(), "html.parser")
+    for path in out.glob("*.html")
+}
+for path, doc in pages.items():
     for link in doc.select("[href],[src]"):
         url = urlsplit(link.get("href") or link["src"])
         if not url.scheme:
             assert not url.path or (out / url.path).is_file(), (path, url.path)
             if url.fragment:
-                assert doc.find(id=url.fragment)
-print(f"Checked {len(cards)} guides and all local site links.")
+                target = pages[url.path] if url.path else doc
+                assert target.find(id=url.fragment), (path, url.path, url.fragment)
+print(
+    f"Checked {len(archived)} archived guides, {len(ranked)} leaderboard builds, and all local links."
+)

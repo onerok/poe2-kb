@@ -1,10 +1,11 @@
 # Path of Exile 2 build library
 
-[Open the website](https://onerok.github.io/poe2-kb/) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
+[Open the website](https://onerok.github.io/poe2-kb/) · [Leaderboard spotlight](https://onerok.github.io/poe2-kb/leaderboard.html) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
 
 ## 1.0
 
-[Acolyte of Chayula · Daggers](builds/1.0/chaula/README.md)
+- [Acolyte of Chayula · Daggers](builds/1.0/chaula/README.md): local build guides and exact planner exports.
+- [Leaderboard spotlight data](builds/1.0/leaderboard.json): ten external build references grouped by class, with ranks and timestamped chapters from the [Mobalytics video](https://www.youtube.com/watch?v=LYl-Sd8HDOY). These are a dated snapshot, not local exports.
 
 Nine guides compare rotations, gem links, gear and passive trees. Each page links to the exact planner file used for the comparison.
 
@@ -22,11 +23,18 @@ Run `uv run poe2-kb restore` after cloning to populate the local source director
 
 Install the CLI once with `uv tool install --editable .` to use `poe2-kb verify` from anywhere in this checkout. From another directory, use `poe2-kb verify --repo /path/to/poe2-kb`.
 
+## Adding a build
+
+Every build gets a catalog card and its own detail page with the same title, class, ascendancy, patch, player, status and source treatment. Start with a concise explanation and links to the original build and coverage. Don't list a planner or offer a comparison until the exact export is archived.
+
+- For a build from the December leaderboard video, add a source-backed entry to `builds/1.0/leaderboard.json`. Use a unique stable slug; keep the rank and timestamp tied to this source. Identify variant or leveling guides instead of implying they're the ranked character's own guide.
+- For archival, follow the existing guide format and index/export conventions in the collection. Before promoting a discovery, check the player and snapshot against the original and preserve its existing public URL rather than creating a second entry.
+
 ## GitHub Pages
 
 Use the title shown on the linked build page for the guide heading and index entry. For a character profile use the character name. For an unnamed export use the source page’s level and ascendancy label. Keep the slug stable when a title changes.
 
-Edit the Markdown in `builds/1.0/chaula/guides/` and the accompanying build index. The [Pages workflow](.github/workflows/pages.yml) generates the public site on pushes to main. It publishes only the generated pages, site assets and build exports.
+Edit the Markdown in `builds/1.0/chaula/guides/` and the accompanying build index. Edit `builds/1.0/leaderboard.json` for changes to the external spotlight. The [Pages workflow](.github/workflows/pages.yml) generates the public site on pushes to main. It publishes only the generated pages, site assets and build exports.
 
 To preview locally, run `uv run scripts/site.py` and then `uv run -m http.server 8000 --bind 127.0.0.1 -d dist`. Open [the local preview](http://127.0.0.1:8000/).
 

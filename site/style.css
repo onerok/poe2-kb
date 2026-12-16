@@ -33,7 +33,7 @@ button{background:none;border:1px solid var(--line);padding:6px 16px;border-radi
 button[aria-pressed=true],button:hover,.shared{color:var(--gold);border-color:#886c43;background:#30271f}
 .row{display:grid;align-items:center;grid-template-columns:56px 1fr 16% 21% 25px;gap:18px;padding:19px 12px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
 .row[hidden]{display:none}.row:hover{background:#201e24}
-.row img{display:block;width:56px;height:56px;border:1px solid #715b41;border-radius:7px}
+.row .build-icon{display:block;width:56px;height:56px;border:1px solid #715b41;border-radius:7px}
 .row b{font-size:23px;display:block;margin-top:4px}
 .row small{font-size:10px;letter-spacing:.13em}
 .arrow{font-size:23px;color:var(--gold)}
@@ -76,7 +76,7 @@ aside small{display:none}
 .hero small{font-size:10px}
 .toolbar{display:block;margin-top:24px}label{margin-top:16px}input{width:100%}
 .row{grid-template-columns:44px 1fr 18px;gap:5px 12px;padding:16px 0}
-.row img{width:44px;height:44px;grid-row:1/4}
+.row .build-icon{width:44px;height:44px;grid-row:1/4}
 .row b{font-size:20px}.row .arrow{grid-column:3;grid-row:1/4}
 .stage,.creator{grid-column:2;font-size:14px}
 .filters{gap:6px}.filters button{font-size:13px;padding:6px 10px}
@@ -87,7 +87,16 @@ details ul{columns:1}td,th{padding:9px 6px}
 }
 @media(max-width:480px){
 .filters button{padding:5px 8px;font-size:12px}
-.row img,.row .arrow{grid-row:1}
+.row .build-icon,.row .arrow{grid-row:1}
 .row .creator,.row .stage{grid-column:2}
 }
 .actions a:first-child::after{content:" ↗"}
+
+.row .build-icon:not(img){display:grid;place-items:center;background:var(--panel);font-size:24px;color:var(--gold)}
+.row{overflow-wrap:anywhere}
+.row:target{background:#201e24;outline:1px solid var(--gold);outline-offset:-1px}
+.library-links,.source-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0}
+.source-links{list-style:none;padding:0}
+.build-header{overflow-wrap:anywhere}
+.build-header .meta{color:var(--gold)}
+@media(max-width:380px){header nav{gap:10px}header nav a{font-size:13px}}

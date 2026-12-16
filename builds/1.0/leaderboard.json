@@ -1,0 +1,140 @@
+{
+  "source": {
+    "publisher": "Mobalytics",
+    "video": "https://www.youtube.com/watch?v=LYl-Sd8HDOY",
+    "published": "2026-12-15",
+    "patch": "1.0"
+  },
+  "builds": [
+    {
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "build": "Ice Shot",
+      "player": "ResurrectEndlessFlame",
+      "overall_rank": 1,
+      "seconds": 70,
+      "summary": "Ice Shot freezes packs; Snipe is the follow-up against tougher targets. Embitter turns the build’s extra chaos damage into cold.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/heygyus-0416/ResurrectEndlessFlame",
+      "guide": "https://mobalytics.gg/poe-2/profile/cool-gun-9anl5k/builds/cba78c81-26ef-42c6-8dd4-919f70a365c1",
+      "guide_label": "Build guide",
+      "slug": "ice-shot-chayula"
+    },
+    {
+      "class": "Warrior",
+      "ascendancy": "Smith of Kitava",
+      "build": "Shield Wall",
+      "player": "TheWizardxSeadubs",
+      "overall_rank": 2,
+      "seconds": 141,
+      "summary": "Set up Shield Wall and detonate it with skills such as Shield Charge. The ranked player used basic supports instead of the more expensive lineage options.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Prec0cious-1317/TheWizardxSeadubs",
+      "guide": "https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr",
+      "guide_label": "Warrior league-start guide",
+      "slug": "shield-wall-kitava"
+    },
+    {
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "build": "Blade of Night / Eclipse",
+      "player": "Kingpin",
+      "overall_rank": 3,
+      "seconds": 211,
+      "summary": "Blade of Night and Winter’s Bite support a freeze-and-impale loop that keeps Eclipse active.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/dota2enjoyer-1809/KingPinUwU_Youtube",
+      "guide": "https://mobalytics.gg/poe-2/builds/m1py-shadow-daggers-levelling",
+      "guide_label": "Shadow leveling guide",
+      "slug": "blade-of-night-infiltrator"
+    },
+    {
+      "class": "Druid",
+      "ascendancy": "Oracle",
+      "build": "Cross Slash",
+      "player": "XiaoJi",
+      "overall_rank": 4,
+      "seconds": 298,
+      "summary": "Lunar Rush freezes enemies, Shred builds ice fragments, and Cross Slash pulls those fragments together and detonates them.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/XiaoGe-1377/_XiaoJi_",
+      "guide": "https://mobalytics.gg/poe-2/builds/arctic-wolf-druid-screamheart",
+      "guide_label": "Related Cross Slash guide",
+      "slug": "cross-slash-oracle"
+    },
+    {
+      "class": "Sorcerer",
+      "ascendancy": "Stormweaver",
+      "build": "Ice Nova",
+      "player": "LetsGetDoryaniTonightCW",
+      "overall_rank": 6,
+      "seconds": 354,
+      "summary": "Cold-infused Ice Nova clears packs; lightning-infused Frost Wall provides burst damage. Stormweaver supplies the infusions.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Olsen1-5361/LetsGetDoryaniTonightCW",
+      "guide": "https://mobalytics.gg/poe-2/builds/chrononova-campaign-guide-operatorotter",
+      "guide_label": "Related Ice Nova leveling guide",
+      "slug": "ice-nova-stormweaver"
+    },
+    {
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "build": "Companion",
+      "player": "HowWhyWhereWhat",
+      "overall_rank": 7,
+      "seconds": 414,
+      "summary": "Tame a unique beast as a companion and use a high-damage weapon to boost the companion’s damage.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/phivu-2783/HowWhyWhereWhat",
+      "guide": "https://mobalytics.gg/poe-2/builds/companion-huntress-league-starter",
+      "guide_label": "Related companion guide",
+      "slug": "companion-spirit-walker"
+    },
+    {
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "build": "Eviscerate",
+      "player": "Erdo",
+      "overall_rank": 8,
+      "seconds": 473,
+      "summary": "Use Engage to generate frenzy charges, then spend them on Eviscerate. The ascendancy adds splash damage.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/1ott3ry-2965/erdo",
+      "guide": "https://mobalytics.gg/poe-2/builds/cyclone-worldcutter-duelist-league-starter",
+      "guide_label": "Duelist league-start guide",
+      "slug": "eviscerate-master-at-arms"
+    },
+    {
+      "class": "Witch",
+      "ascendancy": "Lich",
+      "build": "Essence Drain / Contagion",
+      "player": "Abyssinian",
+      "overall_rank": 11,
+      "seconds": 550,
+      "summary": "Contagion spreads Essence Drain’s damage over time. The ranked build is a Lich; the video uses Infernalist footage to demonstrate the core skill combo.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/chuckzjj-2689/%E5%98%89%E5%93%A5%E7%9A%84%E4%B8%89%E8%A7%92%E6%98%AF%E5%8F%AA%E5%B0%8F%E9%98%BF%E6%AF%94",
+      "guide": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+      "guide_label": "Related chaos DoT guide",
+      "slug": "essence-drain-lich"
+    },
+    {
+      "class": "Ranger",
+      "ascendancy": "Deadeye",
+      "build": "Ice Shot",
+      "player": "Zaykadedaikameoow",
+      "overall_rank": 13,
+      "seconds": 623,
+      "summary": "Tailwind and Mirage Archer help clear maps quickly. The ranked player used a different bow setup from the featured guide.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/ee4gle-5944/zaykadedaikameoow",
+      "guide": "https://mobalytics.gg/poe-2/profile/ds_lily/builds/1-0-ice-shot-deadeye-live-character",
+      "guide_label": "Deadeye variant guide",
+      "slug": "ice-shot-deadeye"
+    },
+    {
+      "class": "Mercenary",
+      "ascendancy": "Gemling Legionnaire",
+      "build": "Incendiary Shot",
+      "player": "Zhang Da",
+      "overall_rank": 17,
+      "seconds": 687,
+      "summary": "Create a strong ignite and spread it with Oil Grenade. This was fourth among Mercenaries in the snapshot; the video featured it instead of a higher-ranked team support.",
+      "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/%E5%BC%A0%E6%96%87%E6%B2%BB-7053/%E5%BC%A0%E5%A4%A7%E5%8F%AA%E7%8E%A9%E8%B6%85%E6%A8%A1",
+      "guide": "https://mobalytics.gg/poe-2/profile/josiahyeet/builds/1-0-incendiary-gemling-cheapest-and-strongest-starter-ever",
+      "guide_label": "Related Incendiary Shot guide",
+      "slug": "incendiary-shot-gemling"
+    }
+  ]
+}
