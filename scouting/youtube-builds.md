@@ -17,6 +17,7 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 | [Talion Oak: 1.0 launch build tier list](https://www.youtube.com/watch?v=mE_K9dqc54Y) | 2026-12-10 | Skip | Launch-era overview, not a specific new build or update. Includes trap and minion sections; several leading builds are already covered. |
 | [Chrix1848: Five low-effort 1.0 builds](https://www.youtube.com/watch?v=ziq5LPlHAV0) | 2026-12-14 | Watchlist | Short overview. The Plant Oracle lead was resolved by Raxxanterax’s separate endgame guide; skip the skeleton and companion entries. |
 | [KaidGames: Ice Shot Deadeye 1.0](https://www.youtube.com/watch?v=hJgUkQ7-QaM) | 2026-12-16 | Watchlist | Endgame guide covers crit, Mirage Deadeye, and Tornado Shot. Compare with the existing Ice Shot Deadeye before treating it as a distinct build or an update. |
+| [Phylaris POE: Sand Blast / Eviscerate Master at Arms](https://www.youtube.com/watch?v=udugd0ZMMds) | 2026-12-16 | Already cataloged | Creator reference for a distinct mapping setup: heavy-stun sand discs for clear, Eviscerate for bosses, and patch-sensitive Skewer movement. Linked creator guide, PoB and character; no local export. |
 
 ## 2026-12-16 launch-window backfill
 

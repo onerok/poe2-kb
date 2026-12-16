@@ -15,6 +15,8 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 | Try Decay with rare daggers | [Level 88 Acolyte of Chayula](builds/1.0/chaula/guides/korihor-ethereal-knives-decay.md) |
 | Build around poison and Impale | [[1.0] Chayula Poison Daggers - Act One to Maps Build Guide [WIP]](builds/1.0/chaula/guides/kevlar-peterson-poison-daggers.md) |
 
+- [Creator references](builds/1.0/references.json): source-linked builds outside the race snapshot, with external planners when available.
+
 ## League crafting
 
 [Conquerors of Wraeclast crafting guide](crafting/1.0/league-crafting.md): currency by slot, bench steps, and worked ring and dagger examples. Edit this guide to update the Crafting tab.
@@ -32,6 +34,7 @@ Install the CLI once with `uv tool install --editable .` to use `poe2-kb verify`
 Every build gets a catalog card and its own detail page with the same title, class, ascendancy, patch, player, status and source treatment. Start with a concise explanation and links to the original build and coverage. Don't list a planner or offer a comparison until the exact export is archived.
 
 - For a build from the December leaderboard video, add a source-backed entry to `builds/1.0/leaderboard.json`. Use a unique stable slug; keep the rank and timestamp tied to this source. Identify variant or leveling guides instead of implying they're the ranked character's own guide.
+- For a standalone creator guide without a local export, add a source-backed entry to `builds/1.0/references.json`.
 - For archival, follow the existing guide format and index/export conventions in the collection. Before promoting a discovery, check the player and snapshot against the original and preserve its existing public URL rather than creating a second entry.
 
 ## GitHub Pages

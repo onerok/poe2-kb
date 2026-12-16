@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "phylaris-sand-blast-eviscerate",
+    "title": "Sand Blast / Eviscerate",
+    "player": "Phylaris POE",
+    "character": "dooliss",
+    "class": "Duelist",
+    "ascendancy": "Master at Arms",
+    "patch": "1.0",
+    "published": "2026-12-16",
+    "stage": "Endgame mapping",
+    "video_title": "The greatest build in all of Path of Exile 2",
+    "video": "https://www.youtube.com/watch?v=udugd0ZMMds",
+    "guide": "https://mobalytics.gg/poe-2/profile/stone-dagger-zuckm8/builds/the-fastest-greatest-sword-build-in-the-game-poe2-1-0",
+    "planner": "https://poe.ninja/poe2/pob/2e7eb",
+    "profile": "https://poe.ninja/poe2/profile/Languidness-2416/conquerorsofwraeclast/character/dooliss",
+    "summary": "Start a map with Engage and Eviscerate to build Glory, then activate Sand Blast and Shock and Awe. Heavy stuns produce Sand of the Dunes discs for pack clear and extend Sand Blast. Eviscerate remains the main boss hit; a separate weapon set handles movement.",
+    "notes": [
+      "The video showcases a fast Skewer movement setup credited to Angelogre. Phylaris warns that this interaction could be hotfixed; that is a creator warning, not a confirmed patch. Check current behavior before investing in a movement weapon. The author discusses alternatives near the end of the video.",
+      "The linked PoB is the creator's snapshot, while the live character can change. The video description flags a display issue with the lower-right gain-as-extra-damage cluster in the snapshot."
+    ],
+    "chapters": [
+      {"seconds": 105, "title": "Build explanation"},
+      {"seconds": 219, "title": "Skewer movement"},
+      {"seconds": 488, "title": "Gear"},
+      {"seconds": 678, "title": "Skill gems"},
+      {"seconds": 1133, "title": "Passive tree"},
+      {"seconds": 1396, "title": "Leveling and fallback discussion"}
+    ]
+  }
+]

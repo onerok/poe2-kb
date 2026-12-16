@@ -235,7 +235,6 @@ source = coverage["source"]
 ranked = coverage["builds"]
 published = date.fromisoformat(source["published"])
 published_label = f"{published:%B} {published.day}, {published.year}"
-classes = sorted({b["class"] for b in ranked} | {b.base_class for b, _ in archived})
 assert [b["seconds"] for b in ranked] == sorted(b["seconds"] for b in ranked)
 assert [b["overall_rank"] for b in ranked] == sorted(b["overall_rank"] for b in ranked)
 assert len({b["class"] for b in ranked}) == len(ranked), (
@@ -285,10 +284,55 @@ for entry in ranked:
         "Builds",
     )
 
+references = []
+for entry in json.loads((src.parent / "references.json").read_text()):
+    slug = entry["slug"]
+    assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in slugs, slug
+    slugs.add(slug)
+    for key in ("video", "guide", "planner", "profile"):
+        uri = urlsplit(entry[key])
+        assert uri.scheme == "https" and uri.netloc, (slug, key)
+    posted = date.fromisoformat(entry["published"])
+    build = Build(
+        slug, entry["title"], entry["player"], entry["class"], entry["ascendancy"],
+        entry["patch"], "Creator reference", entry["stage"], entry["summary"],
+        " ".join([entry["character"], entry["video_title"], *entry["notes"]]),
+    )
+    references.append(build)
+    notes = "".join(f"<p>{escape(note)}</p>" for note in entry["notes"])
+    links = "".join(
+        f'<li><a href="{escape(entry[key])}">{escape(label)} ↗</a></li>'
+        for key, label in (
+            ("video", entry["video_title"]),
+            ("guide", "Creator's written guide"),
+            ("planner", "Creator's PoB snapshot"),
+            ("profile", "Live character: " + entry["character"]),
+        )
+    )
+    chapters = []
+    stamps = set()
+    for chapter in entry["chapters"]:
+        stamp = chapter["seconds"]
+        assert type(stamp) is int and stamp >= 0 and stamp not in stamps, (slug, stamp)
+        stamps.add(stamp)
+        link = escape(f"{entry['video']}&t={stamp}s")
+        chapters.append(f'<li><a href="{link}">{stamp // 60}:{stamp % 60:02d} · {escape(chapter["title"])} ↗</a></li>')
+    body = f"""<p><a href="index.html">Build library</a> / Creator reference</p>
+    {build_header(build)}
+    <h2 id="how-it-works">How it works</h2><p>{escape(build.summary)}</p>
+    <h2 id="before-you-invest">Before you invest</h2>{notes}
+    <h2 id="sources">Sources and planner status</h2>
+    <p>Guide video published <time datetime="{posted.isoformat()}">{posted:%B} {posted.day}, {posted.year}</time>.
+    The planner is linked externally; there is no local export for this entry.</p>
+    <ul class="source-links">{links}</ul>
+    <h2 id="video-chapters">Video chapters</h2><ul class="source-links">{"".join(chapters)}</ul>"""
+    article(build.url, f"{build.title} · {build.ascendancy}", BeautifulSoup(body, "html.parser"), "Builds")
+
 all_builds = sorted(
-    [b for b, _ in archived] + featured,
+    [b for b, _ in archived] + featured + references,
     key=lambda b: (b.base_class, b.ascendancy, b.title.casefold(), b.slug),
 )
+classes = sorted({b.base_class for b in all_builds})
 page(
     "index.html",
     "Build library",
@@ -301,7 +345,7 @@ page(
         "All builds",
         [build_card(b, b.base_class) for b in all_builds],
         classes,
-        "Archived guides include local planner exports. Leaderboard references link to the ranked character, a companion guide and the video chapter.",
+        "Archived guides include local planner exports. Reference entries link to their original videos, guides or character snapshots.",
     ),
 )
 page(
@@ -358,5 +402,5 @@ for path, doc in pages.items():
                 target = pages[url.path] if url.path else doc
                 assert target.find(id=url.fragment), (path, url.path, url.fragment)
 print(
-    f"Checked {len(archived)} archived guides, {len(ranked)} leaderboard builds, and all local links."
+    f"Checked {len(archived)} archived guides, {len(ranked)} leaderboard builds, {len(references)} creator references, and all local links."
 )
