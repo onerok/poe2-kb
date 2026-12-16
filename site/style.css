@@ -90,3 +90,4 @@ details ul{columns:1}td,th{padding:9px 6px}
 .row img,.row .arrow{grid-row:1}
 .row .creator,.row .stage{grid-column:2}
 }
+.actions a:first-child::after{content:" ↗"}

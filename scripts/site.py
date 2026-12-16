@@ -95,6 +95,14 @@ def article(file, title, doc, tab):
 
 
 index = (src / "README.md").read_text()
+downloads = src / "downloads/README.md"
+build_urls = {
+    slug: url
+    for url, slug in re.findall(
+        r"\[Source\]\((https://[^)]+)\) · \[Transcript\]\(\.\./([\w-]+)\.md\)",
+        downloads.read_text(),
+    )
+}
 cards = []
 options = []
 templates = []
@@ -110,7 +118,13 @@ for slug in re.findall(r"\(guides/([\w-]+)\.md\)", index):
     icon = icons.get(slug.split("-")[0], "MonkBreachWalk")
     doc = render(md.replace("<details>", '<details markdown="1">'), path)
     doc.select_one("h1").find_next_sibling("p").attrs["class"] = "meta"
-    doc.select_one("a[download]").parent.attrs["class"] = "actions"
+    actions = doc.select_one("a[download]").parent
+    actions["class"] = "actions"
+    url = build_urls[slug]
+    assert doc.find("a", href=url), f"Build source missing from {path}"
+    view = doc.new_tag("a", href=url, target="_blank", rel="noopener")
+    view.string = "View Build"
+    actions.insert(0, view)
     article(slug + ".html", title, doc, "Guides")
     search = escape(
         " ".join(
@@ -155,7 +169,6 @@ page(
     f"""<section class="sub"><small>Acolyte of Chayula / 1.0</small><h1>Compare builds</h1><p>Choose two snapshots. Gold highlights skills both builds use.</p></section><div class="pair">{"".join(f'<div><select aria-label="Build {i}">{"".join(options)}</select><div class="result"></div></div>' for i in [1, 2])}</div>{"".join(templates)}""",
     "Compare",
 )
-downloads = src / "downloads/README.md"
 article(
     "downloads.html", "Downloads", render(downloads.read_text(), downloads), "Downloads"
 )
