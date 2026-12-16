@@ -1,0 +1,1123 @@
+{
+  "name": "Moxsy's Decay Stacking Chayula - Decay Stacking Swap (Act 4)",
+  "author": "Moxsy",
+  "link": "https://maxroll.gg/poe2/planner/721fh10j",
+  "ascendancy": "Monk3",
+  "passives": [
+    {
+      "id": "attack_speed25",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #1}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack_speed27",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #2}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack_damage1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #3}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack_damage3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #4}}\r\n<s>{- }<i>{<s>{Next node: Flow Like Water}}"
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #5}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}"
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #6}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #7}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "attributes28",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #8}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #9}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "attributes41",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #10}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence25",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #11}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(134, 189, 163)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #12}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(134, 189, 163)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(134, 189, 163)>{Attribute} is recommended}"
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #13}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(134, 189, 163)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence67",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #14}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "attributes12",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #15}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence68",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #16}}\r\n<s>{- }<i>{<s>{Next node: Decay}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "decay7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #17}}\r\n<s>{- }<i>{<s>{Next node: Decay}}"
+    },
+    {
+      "id": "decay8_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #18}}\r\n<s>{- }<i>{<s>{Next node: Decay}}"
+    },
+    {
+      "id": "decay5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #19}}\r\n<s>{- }<i>{<s>{Next node: Apostle of Decay}}"
+    },
+    {
+      "id": "decay2_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #20}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(134, 189, 163)>{Attribute})}}"
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #21}}\r\n<s>{- }<i>{<s>{Next node: Dagger Damage}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(134, 189, 163)>{Attribute} is recommended}"
+    },
+    {
+      "id": "dagger4",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #22}}\r\n<s>{- }<i>{<s>{Next node: Dagger Damage}}"
+    },
+    {
+      "id": "dagger11",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #23}}\r\n<s>{- }<i>{<s>{Next node: Dagger Damage}}"
+    },
+    {
+      "id": "dagger10_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #24}}\r\n<s>{- }<i>{<s>{Next node: Dagger Damage}}"
+    },
+    {
+      "id": "dagger9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #25}}\r\n<s>{- }<i>{<s>{Next node: Perandus Heirloom}}"
+    },
+    {
+      "id": "dagger13",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #26}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack22",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #27}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack24",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #28}}\r\n<s>{- }<i>{<s>{Next node: Killer Instinct}}"
+    },
+    {
+      "id": "attack27",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #29}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}"
+    },
+    {
+      "id": "intelligence77",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #30}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence78",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #31}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence79",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #32}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(162, 207, 251)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence85",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #33}}\r\n<s>{- }<i>{<s>{Next node: Decay}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(162, 207, 251)>{Attribute} is recommended}"
+    },
+    {
+      "id": "decay4",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #34}}\r\n<s>{- }<i>{<s>{Next node: Decay}}"
+    },
+    {
+      "id": "decay3_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #35}}\r\n<s>{- }<i>{<s>{Next node: Decay}}"
+    },
+    {
+      "id": "decay6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #36}}\r\n<s>{- }<i>{<s>{Next node: Necrolyte}}"
+    },
+    {
+      "id": "decay1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #37}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage}}"
+    },
+    {
+      "id": "AscendancyMonk3Small9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #38}}\r\n<s>{- }<i>{<s>{Next node: Herald of the Dreamer}}"
+    },
+    {
+      "id": "AscendancyMonk3Notable9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #39}}\r\n<s>{- }<i>{<s>{Next node: Skill Speed}}"
+    },
+    {
+      "id": "AscendancyMonk3Small5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #40}}\r\n<s>{- }<i>{<s>{Next node: Waking Dream}}"
+    },
+    {
+      "id": "AscendancyMonk3Notable5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #41}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}"
+    },
+    {
+      "id": "attack_speed5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #1 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Tenfold Attacks}}"
+    },
+    {
+      "id": "attack_speed30",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #2 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Mana Regeneration}}"
+    },
+    {
+      "id": "intelligence66",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #42}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "attributes25",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #43}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "monkchakra1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #3 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Mana Regeneration and Attack Speed}}"
+    },
+    {
+      "id": "monkchakra2_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #4 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Mana Regeneration and Attack Speed}}"
+    },
+    {
+      "id": "monkchakra3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #5 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Chakra of Thought}}"
+    },
+    {
+      "id": "monkchakra6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #6 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Dagger Critical Damage}}"
+    },
+    {
+      "id": "dagger15",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #7 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Dagger Critical Damage}}"
+    },
+    {
+      "id": "dagger14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #8 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Sharpened Storm}}"
+    },
+    {
+      "id": "dagger18",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #9 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Blighted Blade}}"
+    },
+    {
+      "id": "dagger17",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #10 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Flow State}}"
+    },
+    {
+      "id": "chaos19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #44}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage}}"
+    },
+    {
+      "id": "chaos25",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #45}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage}}"
+    },
+    {
+      "id": "chaos26",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #46}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage}}"
+    },
+    {
+      "id": "chaos27",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #47}}\r\n<s>{- }<i>{<s>{Next node: Pure Chaos}}"
+    },
+    {
+      "id": "chaos30",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #48}}\r\n<s>{- }<i>{<s>{Next node: Critical Damage}}"
+    },
+    {
+      "id": "area_attacks44",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #1 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Area Damage}}"
+    },
+    {
+      "id": "area_attacks47",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #2 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Area Damage}}"
+    },
+    {
+      "id": "area_attacks48",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #3 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Dizzying Sweep}}"
+    },
+    {
+      "id": "area_attacks58",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #4 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack41__",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #5 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack42",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #6 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Damage}}"
+    },
+    {
+      "id": "attack43",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #7 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Concussive Attack}}"
+    },
+    {
+      "id": "attack45",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #8 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage and Duration}}"
+    },
+    {
+      "id": "chaos1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #9 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage and Duration}}"
+    },
+    {
+      "id": "chaos2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #10 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Chaos Damage and Duration}}"
+    },
+    {
+      "id": "chaos12",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #11 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Lingering Horror}}"
+    },
+    {
+      "id": "chaos37",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #12 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Area}}"
+    },
+    {
+      "id": "criticals12",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #49}}\r\n<s>{- }<i>{<s>{Next node: Crashing Wave}}"
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #50}}\r\n<s>{- }<i>{<s>{Next node: Critical Damage}}"
+    },
+    {
+      "id": "criticals11",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #51}}\r\n<s>{- }<i>{<s>{Next node: Evasion and Energy Shield}}"
+    },
+    {
+      "id": "attack_speed37",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #11 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Skill Speed}}"
+    },
+    {
+      "id": "attack_speed46",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #12 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}"
+    },
+    {
+      "id": "area_attacks53",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #13 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Area}}"
+    },
+    {
+      "id": "area_attacks54",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #14 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Frantic Reach}}"
+    },
+    {
+      "id": "area_attacks56",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #15 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Attack Area}}"
+    },
+    {
+      "id": "area_attacks55",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #16 (Weapon Set 2)}}\r\n<s>{- }<i>{<s>{Next node: Resolute Reach}}"
+    },
+    {
+      "id": "area_attacks57_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{Allocation Step #17 (Weapon Set 2)}}"
+    },
+    {
+      "id": "attributes76",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #13 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Attribute (<rgb(200, 103, 110)>{Attribute})}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "intelligence64",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #14 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Attack Speed}}\r\n\r\n<b>{<m>{Option:}}\r\n<s>{<rgb(200, 103, 110)>{Attribute} is recommended}"
+    },
+    {
+      "id": "attack_speed26",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #15 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Attack Speed}}"
+    },
+    {
+      "id": "attack_speed10",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #16 (Weapon Set 1)}}\r\n<s>{- }<i>{<s>{Next node: Deep Trance}}"
+    },
+    {
+      "id": "attack_speed36",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{Allocation Step #17 (Weapon Set 1)}}"
+    },
+    {
+      "id": "evasion_and_energy_shield26",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #52}}\r\n<s>{- }<i>{<s>{Next node: Mindful Awareness}}"
+    },
+    {
+      "id": "evasion_and_energy_shield35_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{Allocation Step #53}}"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfChayula",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyHeralds",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAscendancyIntoTheBreach",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemInterlude",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhirlingBlades",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemChainTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemImpale",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFork",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeVortex",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemDurabilityTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemFocusedCurse",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuity",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemResilientShadesTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "level_interval": [
+        0,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "level_interval": [
+        0,
+        100
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemTireless",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+      "level_interval": [
+        0,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemRitualisticCurse",
+          "level_interval": [
+            0,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            0,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Mail Breaker (Dex/Int Base)\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Physical Damage (local)\r\n2. Adds # to # Physical Damage (local)\r\n3. Adds # to # Lightning Damage (local)\r\n4. # to Accuracy Rating (local)\r\n5. Leeches #% of Physical Damage as Life (local)\r\n6. Causes #% increased Stun Buildup (local)\r\n7. #% increased Critical Hit Chance (local)}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Gargantuan Life Flask\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Amount Recovered (local)}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Solar Amulet\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to Accuracy Rating\r\n2. # to Spirit\r\n3. # to Strength\r\n4. #% to Lightning Resistance}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Linen Belt\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to maximum Life\r\n2. #% increased Flask Life Recovery rate\r\n3. # Life Regeneration per second\r\n4. Flasks gain # charges per Second}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Phantom Kris (Dex/Int Base)\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Physical Damage (local)\r\n2. Adds # to # Cold Damage (local)\r\n3. # to Accuracy Rating (local)\r\n4. #% increased Attack Speed (local)\r\n5. # to Intelligence\r\n6. Gain # Life per enemy killed}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<rgb(134, 189, 163)>{<b>{<m>{Corsair Vest (Dex Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to Evasion Rating (local)\r\n2. #% increased Evasion Rating (local)\r\n3. # to maximum Life\r\n4. # to Dexterity\r\n5. #% to Cold Resistance\r\n6. #% to Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "unique_name": "Bushwhack",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<rgb(134, 189, 163)>{<b>{<m>{Lizardscale Boots (Dex Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. (15-25)% increased Movement Speed\r\n2. (50-80)% increased Evasion Rating (local)\r\n3. +(10-20) to Dexterity\r\n4. Physical Damage is Pinning}"
+    },
+    {
+      "inventory_id": "Trinket1",
+      "slot_x": 2,
+      "slot_y": 0,
+      "unique_name": "For Utopia",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{For Utopia}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Defend with 200% of Armour during effect (local)}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Plate Gauntlets (Str/Dex Base)\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Armour and Evasion (local)\r\n2. # to maximum Life\r\n3. # to Dexterity\r\n4. #% to Cold Resistance\r\n5. #% to Lightning Resistance}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<rgb(162, 207, 251)>{<b>{<m>{Jade Tiara (Int Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to maximum Energy Shield (local)\r\n2. #% increased Energy Shield (local)\r\n3. # to maximum Life\r\n4. #% increased Rarity of Items found\r\n5. #% increased Energy Shield Recharge Rate}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Ruby Ring\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Lightning Damage\r\n2. #% to Cold Resistance\r\n3. Gain # Mana per enemy killed}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 1,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Giant Mana Flask\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Amount Recovered (local)\r\n2. #% increased Charges gained (local)}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "Ruby Ring\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Adds # to # Cold damage to Attacks\r\n2. #% increased Fire Damage\r\n3. #% increased Cast Speed\r\n4. #% to Fire Resistance\r\n5. Gain # Life per enemy killed}"
+    }
+  ]
+}

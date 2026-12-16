@@ -2,6 +2,8 @@
 
 Orhn · 2026-12-15 · [Watch on YouTube](https://www.youtube.com/watch?v=2tVxLk-_j88)
 
+**Build resources** · [CaptainLance9’s guide](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master) · [Orhn’s character](https://poe.ninja/poe2/profile/0rhn-4624/conquerorsofwraeclast/character/OrhnChay) (pinned comment)
+
 ## Transcript
 
 [0:00](https://www.youtube.com/watch?v=2tVxLk-_j88&t=0s) Shadow.

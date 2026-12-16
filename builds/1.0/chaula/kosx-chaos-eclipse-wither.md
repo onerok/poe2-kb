@@ -2,6 +2,8 @@
 
 KOSX_01 · 2026-12-14 · [Watch on YouTube](https://www.youtube.com/watch?v=R--Y8BA2tBU)
 
+**Build resources** · [poe.ninja character](https://poe.ninja/poe2/profile/Kos-8829/conquerorsofwraeclast/character/RaorasChaoticFeet)
+
 ## Transcript
 
 [0:18](https://www.youtube.com/watch?v=R--Y8BA2tBU&t=18s) Hello guys, this is the first update for the chaos acolyte of Chaula build. It's basically the end of day three and the

@@ -1,0 +1,733 @@
+{
+  "name": "OrhnChay",
+  "author": "poe.ninja",
+  "ascendancy": "Monk3",
+  "passives": [
+    {
+      "id": "AscendancyMonk3Start"
+    },
+    {
+      "id": "dexterity46"
+    },
+    {
+      "id": "shadow_stealth37"
+    },
+    {
+      "id": "AscendancyMonk3Small5"
+    },
+    {
+      "id": "attributes1"
+    },
+    {
+      "id": "dagger4"
+    },
+    {
+      "id": "attributes76"
+    },
+    {
+      "id": "intelligence64"
+    },
+    {
+      "id": "dagger17"
+    },
+    {
+      "id": "chaos25"
+    },
+    {
+      "id": "chaos26"
+    },
+    {
+      "id": "area_attacks44"
+    },
+    {
+      "id": "attack_damage1"
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo3"
+    },
+    {
+      "id": "attack25"
+    },
+    {
+      "id": "QuestFlagRewardPassiveNavaliCorpseActivated"
+    },
+    {
+      "id": "intelligence60"
+    },
+    {
+      "id": "attack_speed25"
+    },
+    {
+      "id": "attributes28"
+    },
+    {
+      "id": "AscendancyMonk3Small6"
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught2Used"
+    },
+    {
+      "id": "intelligence68"
+    },
+    {
+      "id": "attack_speed46"
+    },
+    {
+      "id": "evasion_and_energy_shield27"
+    },
+    {
+      "id": "attributes41"
+    },
+    {
+      "id": "intelligence66"
+    },
+    {
+      "id": "intelligence7"
+    },
+    {
+      "id": "shadow_stealth38"
+    },
+    {
+      "id": "evasion_and_energy_shield16"
+    },
+    {
+      "id": "QuestFlagRewardPassiveManorGargoyleUsed"
+    },
+    {
+      "id": "evasion_and_energy_shield36"
+    },
+    {
+      "id": "chaos5"
+    },
+    {
+      "id": "energy_shield_recovery6"
+    },
+    {
+      "id": "evasion_and_energy_shield26"
+    },
+    {
+      "id": "jewel_slot1996"
+    },
+    {
+      "id": "QuestFlagRewardPassiveMedallion"
+    },
+    {
+      "id": "energy_shield_recovery8"
+    },
+    {
+      "id": "dexterity44"
+    },
+    {
+      "id": "attack_speed30"
+    },
+    {
+      "id": "evasion_and_energy_shield5"
+    },
+    {
+      "id": "DeliriumAnoint_Dominion"
+    },
+    {
+      "id": "evasion_and_energy_shield34"
+    },
+    {
+      "id": "chaos29"
+    },
+    {
+      "id": "chaos24"
+    },
+    {
+      "id": "mana_regeneration11"
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo1_"
+    },
+    {
+      "id": "dagger11"
+    },
+    {
+      "id": "dexterity7"
+    },
+    {
+      "id": "mana_regeneration8"
+    },
+    {
+      "id": "attack_speed11"
+    },
+    {
+      "id": "chaos27"
+    },
+    {
+      "id": "attack_speed47"
+    },
+    {
+      "id": "jewel_slot2003"
+    },
+    {
+      "id": "AscendancyMonk3Small9"
+    },
+    {
+      "id": "attributes75"
+    },
+    {
+      "id": "attack_damage3"
+    },
+    {
+      "id": "attack_speed37"
+    },
+    {
+      "id": "mana_regeneration17"
+    },
+    {
+      "id": "evasion_and_energy_shield11"
+    },
+    {
+      "id": "chaos32"
+    },
+    {
+      "id": "AscendancyMonk3Notable10"
+    },
+    {
+      "id": "QuestFlagRewardPassiveCroneDropUsed"
+    },
+    {
+      "id": "AscendancyMonk3Notable9"
+    },
+    {
+      "id": "dagger15"
+    },
+    {
+      "id": "energy_shield_recovery7"
+    },
+    {
+      "id": "shadow_stealth26"
+    },
+    {
+      "id": "attack_speed36"
+    },
+    {
+      "id": "dexterity43"
+    },
+    {
+      "id": "evasion_and_energy_shield37"
+    },
+    {
+      "id": "attributes25"
+    },
+    {
+      "id": "jewel_slot1997"
+    },
+    {
+      "id": "evasion_and_energy_shield8"
+    },
+    {
+      "id": "attack_speed27"
+    },
+    {
+      "id": "QuestFlagRewardPassiveSpiritDraught1Used"
+    },
+    {
+      "id": "intelligence59"
+    },
+    {
+      "id": "jewel_slot1999"
+    },
+    {
+      "id": "attributes12"
+    },
+    {
+      "id": "shadow_monk_notable2"
+    },
+    {
+      "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed"
+    },
+    {
+      "id": "attributes86"
+    },
+    {
+      "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed"
+    },
+    {
+      "id": "shadow_monk_notable1"
+    },
+    {
+      "id": "QuestFlagRewardPassiveKinarhaShrineActivated"
+    },
+    {
+      "id": "dagger10_"
+    },
+    {
+      "id": "evasion_and_energy_shield31"
+    },
+    {
+      "id": "AscendancyMonk3Notable5"
+    },
+    {
+      "id": "attack_speed5"
+    },
+    {
+      "id": "intelligence25"
+    },
+    {
+      "id": "chaos33_"
+    },
+    {
+      "id": "dagger9"
+    },
+    {
+      "id": "AscendancyMonk3Notable6_Choice"
+    },
+    {
+      "id": "QuestFlagRewardPassiveSnakeLadyPotion_"
+    },
+    {
+      "id": "energy_shield_recovery13"
+    },
+    {
+      "id": "evasion_and_energy_shield15"
+    },
+    {
+      "id": "dagger14"
+    },
+    {
+      "id": "chaos21"
+    },
+    {
+      "id": "QuestFlagRewardPassiveGemcrustSkullUsed"
+    },
+    {
+      "id": "dexterity6"
+    },
+    {
+      "id": "dagger13"
+    },
+    {
+      "id": "evasion_and_energy_shield22"
+    },
+    {
+      "id": "chaos20_"
+    },
+    {
+      "id": "dexterity9"
+    },
+    {
+      "id": "chaos19"
+    },
+    {
+      "id": "evasion_and_energy_shield30"
+    },
+    {
+      "id": "passive_keystone_withering_disintegration"
+    },
+    {
+      "id": "intelligence67"
+    },
+    {
+      "id": "evasion_and_energy_shield28"
+    },
+    {
+      "id": "chaos23"
+    },
+    {
+      "id": "evasion_and_energy_shield32"
+    },
+    {
+      "id": "AscendancyMonk3Small10"
+    },
+    {
+      "id": "intelligence10"
+    },
+    {
+      "id": "intelligence69"
+    },
+    {
+      "id": "QuestFlagRewardPassiveTattoo2"
+    },
+    {
+      "id": "QuestFlagRewardPassiveAct4Totem"
+    },
+    {
+      "id": "evasion_and_energy_shield35_"
+    },
+    {
+      "id": "shadow_stealth36"
+    },
+    {
+      "id": "criticals45",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks58",
+      "weapon_set": 1
+    },
+    {
+      "id": "criticals11",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth4",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth20",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth5",
+      "weapon_set": 1
+    },
+    {
+      "id": "criticals29",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack42",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth21",
+      "weapon_set": 1
+    },
+    {
+      "id": "criticals3",
+      "weapon_set": 1
+    },
+    {
+      "id": "criticals10",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth19",
+      "weapon_set": 1
+    },
+    {
+      "id": "chaos22",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack45",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks48",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack41__",
+      "weapon_set": 1
+    },
+    {
+      "id": "chaos38",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_impale18",
+      "weapon_set": 1
+    },
+    {
+      "id": "area_attacks47",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_impale24",
+      "weapon_set": 1
+    },
+    {
+      "id": "attack43",
+      "weapon_set": 1
+    },
+    {
+      "id": "chaos30",
+      "weapon_set": 1
+    },
+    {
+      "id": "shadow_stealth11",
+      "weapon_set": 1
+    },
+    {
+      "id": "intelligence43",
+      "weapon_set": 2
+    },
+    {
+      "id": "intelligence57",
+      "weapon_set": 2
+    },
+    {
+      "id": "attributes57",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses18",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses4",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses5",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses12",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses11",
+      "weapon_set": 2
+    },
+    {
+      "id": "intelligence56",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses16",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses15",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses17",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses21",
+      "weapon_set": 2
+    },
+    {
+      "id": "intelligence44",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses10",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses19",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses13",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses20",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses1",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses2",
+      "weapon_set": 2
+    },
+    {
+      "id": "curses14",
+      "weapon_set": 2
+    },
+    {
+      "id": "intelligence45",
+      "weapon_set": 2
+    },
+    {
+      "id": "intelligence58",
+      "weapon_set": 2
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemAscendancyIntoTheBreach",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnant"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipateTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemInterlude"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemKhatalsRejuvenation"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfChayula",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosMastery"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemArchonOfChayula",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemImpale"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCrescendoTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRageThree"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemNightmare",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMomentum"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThiefThree"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemFocusedCurse"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeightenedCurse"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemReprieve"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemGloriousCarnage"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVolatileShades"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemJaggedEdge",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPowerSiphon"
+    }
+  ]
+}

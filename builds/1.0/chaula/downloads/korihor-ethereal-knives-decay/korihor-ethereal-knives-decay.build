@@ -1,0 +1,492 @@
+{
+  "name": "Unnamed Build",
+  "author": "poe.ninja",
+  "ascendancy": "Monk3",
+  "passives": [
+    {
+      "id": "AscendancyMonk3Start"
+    },
+    {
+      "id": "shadow_stealth23_"
+    },
+    {
+      "id": "criticals45"
+    },
+    {
+      "id": "dexterity46"
+    },
+    {
+      "id": "AscendancyMonk3Small5"
+    },
+    {
+      "id": "area_attacks58"
+    },
+    {
+      "id": "remnant14"
+    },
+    {
+      "id": "decay2_"
+    },
+    {
+      "id": "energy_shield35"
+    },
+    {
+      "id": "attributes1"
+    },
+    {
+      "id": "dagger4"
+    },
+    {
+      "id": "attributes23"
+    },
+    {
+      "id": "dagger17"
+    },
+    {
+      "id": "chaos9"
+    },
+    {
+      "id": "chaos25"
+    },
+    {
+      "id": "chaos26"
+    },
+    {
+      "id": "area_attacks44"
+    },
+    {
+      "id": "attack_damage1"
+    },
+    {
+      "id": "intelligence79"
+    },
+    {
+      "id": "intelligence6"
+    },
+    {
+      "id": "intelligence60"
+    },
+    {
+      "id": "attack_speed25"
+    },
+    {
+      "id": "attributes24"
+    },
+    {
+      "id": "attributes28"
+    },
+    {
+      "id": "intelligence84"
+    },
+    {
+      "id": "AscendancyMonk3Small6"
+    },
+    {
+      "id": "remnant1"
+    },
+    {
+      "id": "intelligence68"
+    },
+    {
+      "id": "attack_speed46"
+    },
+    {
+      "id": "decay1"
+    },
+    {
+      "id": "evasion_and_energy_shield27"
+    },
+    {
+      "id": "attributes41"
+    },
+    {
+      "id": "intelligence66"
+    },
+    {
+      "id": "intelligence7"
+    },
+    {
+      "id": "remnant18"
+    },
+    {
+      "id": "energy_shield44"
+    },
+    {
+      "id": "chaos10"
+    },
+    {
+      "id": "criticals29"
+    },
+    {
+      "id": "evasion_and_energy_shield26"
+    },
+    {
+      "id": "decay8_"
+    },
+    {
+      "id": "attack_speed30"
+    },
+    {
+      "id": "evasion_and_energy_shield5"
+    },
+    {
+      "id": "chaos29"
+    },
+    {
+      "id": "dagger11"
+    },
+    {
+      "id": "remnant2"
+    },
+    {
+      "id": "dexterity7"
+    },
+    {
+      "id": "intelligence78"
+    },
+    {
+      "id": "chaos27"
+    },
+    {
+      "id": "attack_speed47"
+    },
+    {
+      "id": "AscendancyMonk3Small9"
+    },
+    {
+      "id": "decay6"
+    },
+    {
+      "id": "attack_damage3"
+    },
+    {
+      "id": "criticals3"
+    },
+    {
+      "id": "attack_speed37"
+    },
+    {
+      "id": "evasion_and_energy_shield11"
+    },
+    {
+      "id": "criticals10"
+    },
+    {
+      "id": "AscendancyMonk3Notable9"
+    },
+    {
+      "id": "remnant3"
+    },
+    {
+      "id": "chaos22"
+    },
+    {
+      "id": "dagger15"
+    },
+    {
+      "id": "area_attacks48"
+    },
+    {
+      "id": "remnant7"
+    },
+    {
+      "id": "attack24"
+    },
+    {
+      "id": "intelligence86"
+    },
+    {
+      "id": "remnant4"
+    },
+    {
+      "id": "decay4"
+    },
+    {
+      "id": "jewel_slot1997"
+    },
+    {
+      "id": "attack22"
+    },
+    {
+      "id": "evasion_and_energy_shield8"
+    },
+    {
+      "id": "attack_speed27"
+    },
+    {
+      "id": "chaos7"
+    },
+    {
+      "id": "chaos38"
+    },
+    {
+      "id": "six704"
+    },
+    {
+      "id": "decay5"
+    },
+    {
+      "id": "intelligence59"
+    },
+    {
+      "id": "attributes21"
+    },
+    {
+      "id": "area_attacks47"
+    },
+    {
+      "id": "jewel_slot1999"
+    },
+    {
+      "id": "intelligence85"
+    },
+    {
+      "id": "shadow_stealth6"
+    },
+    {
+      "id": "attributes12"
+    },
+    {
+      "id": "energy_shield12"
+    },
+    {
+      "id": "shadow_monk_notable2"
+    },
+    {
+      "id": "attributes86"
+    },
+    {
+      "id": "shadow_monk_notable1"
+    },
+    {
+      "id": "dagger10_"
+    },
+    {
+      "id": "AscendancyMonk3Notable5"
+    },
+    {
+      "id": "shadow_stealth10"
+    },
+    {
+      "id": "attack_speed5"
+    },
+    {
+      "id": "intelligence103"
+    },
+    {
+      "id": "intelligence25"
+    },
+    {
+      "id": "dagger9"
+    },
+    {
+      "id": "AscendancyMonk3Notable6_Choice"
+    },
+    {
+      "id": "decay7"
+    },
+    {
+      "id": "dagger14"
+    },
+    {
+      "id": "criticals12"
+    },
+    {
+      "id": "chaos30"
+    },
+    {
+      "id": "dexterity6"
+    },
+    {
+      "id": "decay3_"
+    },
+    {
+      "id": "dagger13"
+    },
+    {
+      "id": "attack27"
+    },
+    {
+      "id": "evasion_and_energy_shield22"
+    },
+    {
+      "id": "intelligence16"
+    },
+    {
+      "id": "dexterity9"
+    },
+    {
+      "id": "chaos19"
+    },
+    {
+      "id": "intelligence77"
+    },
+    {
+      "id": "passive_keystone_withering_disintegration"
+    },
+    {
+      "id": "intelligence67"
+    },
+    {
+      "id": "shadow_stealth24"
+    },
+    {
+      "id": "remnant16_"
+    },
+    {
+      "id": "intelligence10"
+    },
+    {
+      "id": "intelligence69"
+    },
+    {
+      "id": "dagger18"
+    },
+    {
+      "id": "energy_shield33_"
+    },
+    {
+      "id": "energy_shield16"
+    },
+    {
+      "id": "evasion_and_energy_shield35_"
+    },
+    {
+      "id": "remnant6"
+    },
+    {
+      "id": "chaos31"
+    },
+    {
+      "id": "chaos11"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemAscendancyIntoTheBreach",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemInterludeTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipateTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfChayula",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLongshotTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyHeralds"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemEngulfInDarknessFromHitWithChaosSkills",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipateTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEtherealKnives",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemRicochetTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChainThree"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemGloriousCarnage"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhirlingBlades",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFork"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChainTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRicochetTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemPietysMercy"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer"
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeVortex",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemDurabilityTwo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfChayula"
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemPlayerDefaultDagger"
+    }
+  ]
+}

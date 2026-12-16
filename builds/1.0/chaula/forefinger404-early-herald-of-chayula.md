@@ -2,6 +2,8 @@
 
 Forefinger404 · 2026-12-13 · [Watch on YouTube](https://www.youtube.com/watch?v=hT40cxfp3MI)
 
+**Build resources** · [Leveling gems and tree](https://mobalytics.gg/poe-2/profile/forefinger404/builds/leveling-gems-tree) from the [earlier video’s pinned comment](https://www.youtube.com/watch?v=eKtXYVlujt4). Only leveling is confirmed.
+
 ## Transcript
 
 [0:01](https://www.youtube.com/watch?v=hT40cxfp3MI&t=1s) Hey guys, Forefinger here and I have some great news. That build idea I was working on before the league start is

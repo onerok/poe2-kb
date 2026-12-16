@@ -2,6 +2,8 @@
 
 Korihor · 2026-12-15 · [Watch on YouTube](https://www.youtube.com/watch?v=5foIDqPp0_8)
 
+**Build resources** · [PoB snapshot](https://poe.ninja/poe2/pob/2e317)
+
 ## Transcript
 
 [0:01](https://www.youtube.com/watch?v=5foIDqPp0_8&t=1s) Hey, it's Coralore, the ty little guy. I'm back and uh I'm

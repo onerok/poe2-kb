@@ -2,6 +2,8 @@
 
 Moxsy · 2026-12-14 · [Watch on YouTube](https://www.youtube.com/watch?v=CieokYQStAg)
 
+**Build resources** · [Maxroll planner](https://maxroll.gg/poe2/planner/721fh10j)
+
 ## Transcript
 
 [0:18](https://www.youtube.com/watch?v=CieokYQStAg&t=18s) They cross the line now. Can't you see?

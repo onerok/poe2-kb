@@ -2,6 +2,8 @@
 
 Firkz Gaming · 2026-12-12 · [Watch on YouTube](https://www.youtube.com/watch?v=HwXekH2LFFU)
 
+**Build resources** · [poe.ninja character](https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Firkz-7181/FirkzDagger)
+
 ## Transcript
 
 [0:01](https://www.youtube.com/watch?v=HwXekH2LFFU&t=1s) Yo, what's going on, guys? I want to talk about a little day one, day one and a halfish update to my Chayula dagger or

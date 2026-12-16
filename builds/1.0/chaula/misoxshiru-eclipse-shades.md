@@ -2,6 +2,8 @@
 
 MisoxShiru · 2026-12-12 · [Watch on YouTube](https://www.youtube.com/watch?v=oTZWJe-7uKQ)
 
+**Build resources** · [Mobalytics guide](https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter)
+
 ## Transcript
 
 [0:00](https://www.youtube.com/watch?v=oTZWJe-7uKQ&t=0s) Why hello there. I bet you guys are here to check on what my day one experience was on my Acolyte Fchula Eclipse

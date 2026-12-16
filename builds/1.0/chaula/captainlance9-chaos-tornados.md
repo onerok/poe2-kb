@@ -2,6 +2,8 @@
 
 CaptainLance9 · 2026-12-14 · [Watch on YouTube](https://www.youtube.com/watch?v=9pqkwcbJM4w)
 
+**Build resources** · [Mobalytics guide](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master) · [Solved Exile profile](https://app.solvedexile.com/u/captainlance9)
+
 ## Transcript
 
 [0:00](https://www.youtube.com/watch?v=9pqkwcbJM4w&t=0s) Hello and welcome exiles to the day three update for the Chaula Chaos Dagger, which today I was planning to do mostly a defensive upgrade, but it turns

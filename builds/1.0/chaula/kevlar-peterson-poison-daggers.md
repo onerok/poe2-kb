@@ -2,6 +2,8 @@
 
 Kevlar Peterson · 2026-12-13 · [Watch on YouTube](https://www.youtube.com/watch?v=nWqrfFdZleY)
 
+**Build resources** · [Mobalytics guide](https://mobalytics.gg/poe-2/builds/viper-strike-contagion-chayula-kevlar-peterson)
+
 ## Transcript
 
 [0:13](https://www.youtube.com/watch?v=nWqrfFdZleY&t=13s) Hey,
