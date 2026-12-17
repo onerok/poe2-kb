@@ -16,16 +16,35 @@
     "profile": "https://poe.ninja/poe2/profile/Languidness-2416/conquerorsofwraeclast/character/dooliss",
     "summary": "Start a map with Engage and Eviscerate to build Glory, then activate Sand Blast and Shock and Awe. Heavy stuns produce Sand of the Dunes discs for pack clear and extend Sand Blast. Eviscerate remains the main boss hit; a separate weapon set handles movement.",
     "notes": [
-      "The video showcases a fast Skewer movement setup credited to Angelogre. Phylaris warns that this interaction could be hotfixed; that is a creator warning, not a confirmed patch. Check current behavior before investing in a movement weapon. The author discusses alternatives near the end of the video.",
+      "Patch 1.0.0c fixes the long Skewer dash without a target. The original video credits Angelogre for that movement setup. Don't buy a weapon just to reproduce the empty-ground dash shown there. This change is to movement, not the Sandblast clear or Eviscerate bossing loop. The end of the video discusses alternatives, but they have not been verified here on 1.0.0c.",
       "The linked PoB is the creator's snapshot, while the live character can change. The video description flags a display issue with the lower-right gain-as-extra-damage cluster in the snapshot."
     ],
     "chapters": [
-      {"seconds": 105, "title": "Build explanation"},
-      {"seconds": 219, "title": "Skewer movement"},
-      {"seconds": 488, "title": "Gear"},
-      {"seconds": 678, "title": "Skill gems"},
-      {"seconds": 1133, "title": "Passive tree"},
-      {"seconds": 1396, "title": "Leveling and fallback discussion"}
-    ]
+      {
+        "seconds": 105,
+        "title": "Build explanation"
+      },
+      {
+        "seconds": 219,
+        "title": "Skewer movement"
+      },
+      {
+        "seconds": 488,
+        "title": "Gear"
+      },
+      {
+        "seconds": 678,
+        "title": "Skill gems"
+      },
+      {
+        "seconds": 1133,
+        "title": "Passive tree"
+      },
+      {
+        "seconds": 1396,
+        "title": "Leveling and fallback discussion"
+      }
+    ],
+    "patch_notes": "https://pathofexile2.com/es/community/post/12865"
   }
 ]

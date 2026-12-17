@@ -289,7 +289,11 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     slug = entry["slug"]
     assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in slugs, slug
     slugs.add(slug)
-    for key in ("video", "guide", "planner", "profile"):
+    linked_sources = [("video", entry["video_title"]), ("guide", "Creator’s written guide"),
+                      ("planner", "Creator’s PoB snapshot"), ("profile", "Live character: " + entry["character"])]
+    if entry.get("patch_notes"):
+        linked_sources.append(("patch_notes", "Official patch notes"))
+    for key, _ in linked_sources:
         uri = urlsplit(entry[key])
         assert uri.scheme == "https" and uri.netloc, (slug, key)
     posted = date.fromisoformat(entry["published"])
@@ -302,12 +306,7 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     notes = "".join(f"<p>{escape(note)}</p>" for note in entry["notes"])
     links = "".join(
         f'<li><a href="{escape(entry[key])}">{escape(label)} ↗</a></li>'
-        for key, label in (
-            ("video", entry["video_title"]),
-            ("guide", "Creator's written guide"),
-            ("planner", "Creator's PoB snapshot"),
-            ("profile", "Live character: " + entry["character"]),
-        )
+        for key, label in linked_sources
     )
     chapters = []
     stamps = set()
