@@ -51,3 +51,19 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Korihor](https://www.youtube.com/watch?v=5foIDqPp0_8) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/korihor-ethereal-knives-decay.md) |
 | [Moxsy](https://www.youtube.com/watch?v=CieokYQStAg) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/moxsy-decay-stacking.md) |
 | [Kevlar Peterson](https://www.youtube.com/watch?v=nWqrfFdZleY) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/kevlar-peterson-poison-daggers.md) |
+
+## 2026-12-17 sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [BOG Gaming: Whirling Assault Decay Stacker Chayula](https://www.youtube.com/watch?v=FXBQemDx568) | 2026-12-15 | Recommend | Non-minion 1.0 spin on Decay using Whirling Assault and Herald of Chayula, with gear, skills and T15 footage. Distinct entry point from the archived Blade Vortex version; still a work in progress. |
+| [P4wnyhof: Haemocrystals Perforate Master at Arms update](https://www.youtube.com/watch?v=tdm1m5E6DFE) | 2026-12-15 | Recommend | Perforate sets the bleed; Haemocrystals on Sandblast cashes it in with repeated hits. Not the same bossing setup as the Phylaris Eviscerate build. [Creator planner](https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist). |
+| [P4wnyhof: Bleed Duelist Day 3 boss damage](https://www.youtube.com/watch?v=jxYL2MaJeAY) | 2026-12-14 | Watchlist | Earlier Perforate, Sandblast and Malice update, with T15 and Kulemak footage. Prefer the later Haemocrystals guide for current bossing. |
+| [P4wnyhof: Bleed Duelist gear upgrades stream](https://www.youtube.com/watch?v=ftEEhleCh2w) | 2026-12-15 | Skip | Long stream of the same Master at Arms build with new gear and supports. Prefer the focused Haemocrystals update. |
+| [P4wnyhof: Five Duelist builds](https://www.youtube.com/watch?v=j955VjOjKx8) | — | Watchlist | Roundup for comparing Duelist styles; not a distinct new guide. Prefer the original creator guides when picking a setup. |
+| [CaptainLance9: Chayula leveling and mid-game dagger craft](https://www.youtube.com/watch?v=DI97aD13I-U) | 2026-12-15 | Watchlist | Gearing companion to the existing Chaos Dagger build, not a separate setup. Mid-game example starts at 12:01; use a spare base for experiments. |
+| [Zizaran / Scry: Hit-based Eclipse Assassin endgame](https://www.youtube.com/watch?v=jv05etNesQM) | 2026-12-15 | Watchlist | Dagger alternative with Belmund’s Bane and a Winter’s Bite swap; direct watch page did not reopen in this sweep. Do not conflate with the archived Chayula variants. |
+| [Plunder: SSF Sand Disk Duelist leveling](https://www.youtube.com/watch?v=wujOw4hFTOU) | — | Watchlist | [Creator guide](https://mobalytics.gg/poe-2/builds/plunders-ssf-sand-disk-duelist) verifies the Sand Scour and Perforate setup from level 14; direct watch page did not reopen. |
+| [Plunder: SSF Sand Disk Duelist mapping](https://www.youtube.com/watch?v=s61P4tau3ZA) | — | Watchlist | Mapping lead for the same single-sword route, not a separate build; direct YouTube metadata unavailable in this sweep. |
+| [Nova Gaming: 1.0 post-launch class roundup](https://www.youtube.com/watch?v=VOrSxc45d6w) | 2026-12-14 | Watchlist | Use Assassin daggers and Duelist chapters as guide indexes; skip trap and minion recommendations. Not a single new setup. |
+| [Fubgun: Shadow trap league-start plan](https://www.youtube.com/watch?v=B0ZDPKvdfjo) | 2026-12-09 | Skip | Prelaunch plan built around traps for campaign and mapping, with only a planned dagger transition. |
