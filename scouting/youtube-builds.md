@@ -68,3 +68,15 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Nova Gaming: 1.0 post-launch class roundup](https://www.youtube.com/watch?v=VOrSxc45d6w) | 2026-12-14 | Watchlist | Use Assassin daggers and Duelist chapters as guide indexes; skip trap and minion recommendations. Not a single new setup. |
 | [Fubgun: Shadow trap league-start plan](https://www.youtube.com/watch?v=B0ZDPKvdfjo) | 2026-12-09 | Skip | Prelaunch plan built around traps for campaign and mapping, with only a planned dagger transition. |
 | [Path of Dan: 1.0 launch build roundup](https://www.youtube.com/watch?v=sxliiRk8FG4) | 2026-12-10 | Skip | Prelaunch balance overview, not a new live build or update. The poison dagger and bow chapters are leads only; skip the undead minion chapter. |
+
+## 2026-12-17 afternoon follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [CyclonDefinitiv: Eviscerate Master at Arms update](https://www.youtube.com/watch?v=vcTBcLF6Zps) | 2026-12-16 | Watchlist | Separate creator setup, not a Phylaris update. Gem changes at 01:51; gem level and Giant’s Blood at 06:55. Verify the changes against [the creator’s written guide](https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/definitiv-guide-to-eviscerate-master-at-arms-1-0) before recommending a switch. |
+| [FGKorbyn21: Greentusk weapon-set setup](https://www.youtube.com/watch?v=ybPzW0GJGYw) | 2026-12-15 | Watchlist | Greentusk at 00:58 and weapon sets at 04:04. Useful reference, but not a verified upgrade over the archived setup. |
+| [Fervor: Eviscerate Bleed update](https://www.youtube.com/watch?v=wZvc-_Ma5ts) | 2026-12-16 | Watchlist | Eviscerate Bleed, distinct from P4wnyhof’s Perforate setup. Gems at 06:16; verify the bossing setup before recommending it. |
+| [cArn: Master at Arms Eviscerate follow-up](https://www.youtube.com/watch?v=yDnJYSggGjo) | 2026-12-16 | Watchlist | Same build family as the prior cArn bossing update; confirm what changed before treating it as a separate recommendation. |
+| [cArn: Master at Arms Eviscerate bossing update](https://www.youtube.com/watch?v=9Uge4VCA2QY) | 2026-12-15 | Watchlist | Bossing chapter at 08:03. Compare its setup with the newer follow-up; not a separate build. |
+| [Volta’s Grimoire: Winter’s Bite / Benevolence Decay Chayula](https://www.youtube.com/watch?v=XExEx95sWpY) | 2026-12-15 | Skip | Ladder roundup overlaps the archived Moxsy Decay route; the Benevolence interaction is unconfirmed. Not a gearing recommendation. |
+| [Eviscerate: Frenzy Charges without manual Parry](https://www.youtube.com/watch?v=10y69Tg5L3k) | — | Watchlist | Short two-Greentusk Engage demonstration. Useful for troubleshooting the level 16 breakpoint, not a separate build. |
