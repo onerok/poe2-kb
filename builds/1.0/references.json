@@ -2,6 +2,7 @@
   {
     "slug": "phylaris-sand-blast-eviscerate",
     "title": "Sand Blast / Eviscerate",
+    "aliases": ["Phylaris Zoomy", "Zoomy Sword Starter", "Sandblast"],
     "player": "Phylaris POE",
     "character": "dooliss",
     "class": "Duelist",
@@ -14,10 +15,39 @@
     "guide": "https://mobalytics.gg/poe-2/profile/stone-dagger-zuckm8/builds/the-fastest-greatest-sword-build-in-the-game-poe2-1-0",
     "planner": "https://poe.ninja/poe2/pob/2e7eb",
     "profile": "https://poe.ninja/poe2/profile/Languidness-2416/conquerorsofwraeclast/character/dooliss",
-    "summary": "Start a map with Engage and Eviscerate to build Glory, then activate Sand Blast and Shock and Awe. Heavy stuns produce Sand of the Dunes discs for pack clear and extend Sand Blast. Eviscerate remains the main boss hit; a separate weapon set handles movement.",
+    "summary": "Start a map with Engage and Eviscerate to build Glory. When both skills are charged, activate Shock and Awe before casting Sandblast. Heavy stuns produce Sand of the Dunes disks for pack clear and extend Sandblast. Eviscerate remains the main boss hit; a separate weapon set handles movement.",
     "notes": [
-      "Patch 1.0.0c fixes the long Skewer dash without a target. The original video credits Angelogre for that movement setup. Don't buy a weapon just to reproduce the empty-ground dash shown there. This change is to movement, not the Sandblast clear or Eviscerate bossing loop. The end of the video discusses alternatives, but they have not been verified here on 1.0.0c.",
+      "Patch 1.0.0c fixes the long Skewer dash without a target. Don't buy a weapon just to reproduce the empty-ground dash in the original video. The fix changes travel, not the Sandblast clear or Eviscerate bossing loop. See Latest from Discord for the creator's Shroud alternative.",
       "The linked PoB is the creator's snapshot, while the live character can change. The video description flags a display issue with the lower-right gain-as-extra-damage cluster in the snapshot."
+    ],
+    "discord_updates": [
+      {
+        "date": "2026-12-17",
+        "title": "Charge Shock and Awe first, then cast Sandblast",
+        "summary": "With both skills charged, activate Shock and Awe, then use your warcry and Engage before casting Sandblast on the damage sword set. Phylaris reports that casting in this order carries those buffs for the life of the ring; using them afterward doesn't boost a ring that's already out. Keep Shock and Awe first, but skip the warcry and Engage on easy packs if you don't need them. Replace Prolonged Duration on Shock and Awe with Glorious Carnage to help fill its Glory first through kills. That's separate from applying Shock: Sandstorm on Sandblast supplies the extra lightning damage for that.",
+        "sources": [
+          {"label": "Shock and Awe and compatible supports", "url": "https://poe2db.tw/us/Shock_and_Awe"},
+          {"label": "Sandstorm support", "url": "https://poe2db.tw/us/Sandstorm"}
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "Shroud replaces the old Skewer travel trick",
+        "summary": "Keep your damage swords and put Shroud on a separate dagger-and-shield set for travel. The suggested budget weapon is a magic Simple Dagger (1.90 base attacks per second) with a Greater Essence of Haste to add attack speed; there's no need to buy a premium dagger. Try Rapid Attacks II, Rage III and Deatheater on Shroud. Its kill-based cooldown resets help in packs, not across empty ground.",
+        "sources": [
+          {"label": "Shroud tooltip", "url": "https://poe2db.tw/us/Shroud"},
+          {"label": "Simple Dagger base stats", "url": "https://poe2db.tw/us/Daggers"},
+          {"label": "Greater Essence of Haste", "url": "https://poe2db.tw/us/Greater_Essence_of_Haste"}
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "title": "The live character is still a work in progress",
+        "summary": "Use dooliss to see what Phylaris is currently testing, not as a finalized gem or passive tree setup. The original video and PoB still explain the core damage loop.",
+        "sources": [
+          {"label": "Live Mobalytics character", "url": "https://mobalytics.gg/poe-2/profile/stone-dagger-zuckm8/characters/dooliss"}
+        ]
+      }
     ],
     "chapters": [
       {
@@ -45,6 +75,6 @@
         "title": "Leveling and fallback discussion"
       }
     ],
-    "patch_notes": "https://pathofexile2.com/es/community/post/12865"
+    "patch_notes": "https://pathofexile2.com/en/community/post/12865"
   }
 ]

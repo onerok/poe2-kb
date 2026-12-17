@@ -300,10 +300,34 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     build = Build(
         slug, entry["title"], entry["player"], entry["class"], entry["ascendancy"],
         entry["patch"], "Creator reference", entry["stage"], entry["summary"],
-        " ".join([entry["character"], entry["video_title"], *entry["notes"]]),
+        " ".join([entry["character"], entry["video_title"], *entry.get("aliases", []), *entry["notes"]]),
     )
     references.append(build)
     notes = "".join(f"<p>{escape(note)}</p>" for note in entry["notes"])
+    discord_updates = []
+    for update in sorted(entry.get("discord_updates", []), key=lambda item: item["date"], reverse=True):
+        update_date = date.fromisoformat(update["date"])
+        public_sources = []
+        for public_source in update.get("sources", []):
+            uri = urlsplit(public_source["url"])
+            assert uri.scheme == "https" and uri.netloc, (slug, public_source)
+            public_sources.append(
+                f'<li><a href="{escape(public_source["url"])}">{escape(public_source["label"])} ↗</a></li>'
+            )
+        source_list = (
+            f'<ul class="source-links">{"".join(public_sources)}</ul>' if public_sources else ""
+        )
+        discord_updates.append(
+            f'<h3>{escape(update["title"])}</h3>'
+            f'<small><time datetime="{update_date.isoformat()}">{update_date:%B} {update_date.day}, {update_date.year}</time></small>'
+            f'<p>{escape(update["summary"])}</p>{source_list}'
+        )
+    discord_section = (
+        '<h2 id="latest-from-discord">Latest from Discord</h2>'
+        '<p>Gameplay takeaways from the community. Experimental setups may change before they make it into the written guide.</p>'
+        + "".join(discord_updates)
+        if discord_updates else ""
+    )
     links = "".join(
         f'<li><a href="{escape(entry[key])}">{escape(label)} ↗</a></li>'
         for key, label in linked_sources
@@ -320,6 +344,7 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     {build_header(build)}
     <h2 id="how-it-works">How it works</h2><p>{escape(build.summary)}</p>
     <h2 id="before-you-invest">Before you invest</h2>{notes}
+    {discord_section}
     <h2 id="sources">Sources and planner status</h2>
     <p>Guide video published <time datetime="{posted.isoformat()}">{posted:%B} {posted.day}, {posted.year}</time>.
     The planner is linked externally; there is no local export for this entry.</p>
@@ -332,6 +357,16 @@ all_builds = sorted(
     key=lambda b: (b.base_class, b.ascendancy, b.title.casefold(), b.slug),
 )
 classes = sorted({b.base_class for b in all_builds})
+builds_by_slug = {build.slug: build for build in all_builds}
+favorite_slugs = json.loads((src.parent / "favorites.json").read_text())
+assert len(favorite_slugs) == len(set(favorite_slugs)), "Duplicate favorite build"
+favorites = (
+    '<section class="favorites" id="favorite-builds" aria-labelledby="favorite-builds-title">'
+    '<h2 id="favorite-builds-title">Favorite Builds</h2>'
+    + "".join(build_card(builds_by_slug[slug], builds_by_slug[slug].base_class) for slug in favorite_slugs)
+    + "</section>"
+    if favorite_slugs else ""
+)
 page(
     "index.html",
     "Build library",
@@ -340,6 +375,7 @@ page(
 <div class="library-links"><a href="chayula.html">Chayula dagger collection →</a>
 <a href="leaderboard.html">Leaderboard spotlight →</a>
 <a href="crafting.html">League Crafting →</a></div>"""
+    + favorites
     + catalog(
         "All builds",
         [build_card(b, b.base_class) for b in all_builds],

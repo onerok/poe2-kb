@@ -35,6 +35,8 @@ Every build gets a catalog card and its own detail page with the same title, cla
 
 - For a build from the December leaderboard video, add a source-backed entry to `builds/1.0/leaderboard.json`. Use a unique stable slug; keep the rank and timestamp tied to this source. Identify variant or leveling guides instead of implying they're the ranked character's own guide.
 - For a standalone creator guide without a local export, add a source-backed entry to `builds/1.0/references.json`.
+- To pin an existing build on the home page, add its slug to `builds/1.0/favorites.json`. Favorites use the existing detail pages and do not change catalog counts.
+- To add a dated Latest from Discord update on a creator reference, use its `discord_updates` list (`date`, `title`, `summary`, and optional public `sources`). Publish only paraphrased gameplay takeaways suitable for a public guide; never add private messages, user identifiers, or Discord links.
 - For archival, follow the existing guide format and index/export conventions in the collection. Before promoting a discovery, check the player and snapshot against the original and preserve its existing public URL rather than creating a second entry.
 
 ## GitHub Pages

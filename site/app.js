@@ -2,7 +2,7 @@ const all = selector => Array.from(document.querySelectorAll(selector));
 const search = document.querySelector('input[type=search]');
 if (search) {
   const filters = all('.filters button');
-  const rows = all('.row');
+  const rows = all('.library .row');
   function refresh() {
     const active = filters.find(button => button.ariaPressed === 'true').textContent;
     const words = search.value.trim().toLowerCase().split(/\s+/);

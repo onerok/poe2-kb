@@ -99,6 +99,9 @@ details ul{columns:1}td,th{padding:9px 6px}
 .source-links{list-style:none;padding:0}
 .build-header{overflow-wrap:anywhere}
 .build-header .meta{color:var(--gold)}
+.favorites{margin:32px 0 0}
+.favorites h2{margin:0 0 16px}
+.favorites .row:last-child{border-bottom:1px solid var(--line)}
 @media(max-width:380px){header nav{gap:10px}header nav a{font-size:13px}}
 
 article blockquote{margin:24px 0;padding:4px 18px;border-left:3px solid var(--gold);background:var(--panel)}
