@@ -136,3 +136,9 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | --- | --- | --- | --- |
 | [Jungroan: Wildfire Crit Decay Chayula endgame update](https://www.youtube.com/watch?v=EwYnMA932A0) | 2026-12-17 | Recommend | [Creator guide](https://mobalytics.gg/poe-2/profile/jungroan/builds/1-0-acolyte-of-decay-endgame-build-guide) confirms Whirling Blades stacks Decay for Dreamer's Wrath, and the high-budget version replaces Benevolence with Weaving Fire plus Blackflame. Not the trap starter or evidence of Hax's setup. |
 | [SlayerWins: 1.0 life-stacking Herald of Chayula Bleed/Ignite](https://www.youtube.com/watch?v=p40VZ-C7yeU) | 2026-12-16 | Watchlist | Separate life-stacking reference with a [creator-linked level 90 PoB](https://poe.ninja/poe2/pob/2e66b); detailed gear and support links have not been verified. Not evidence for Hax or the Cultivation roll. |
+
+## 2026-12-18 Sandblast follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Skadoosh: The Roaming Sandstorm](https://www.youtube.com/watch?v=GnoxRNwiULY) | — | Watchlist | Separate 1.0 Master at Arms reference, not a Phylaris update. The [creator's written changelog](https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms#changelog) links the overview and documents a later change: Armour Implosion on Sand of the Dunes for pack clear can consume Full Armour Break needed against rares and bosses. Video transcript and upload date not independently verified. |
