@@ -7,7 +7,7 @@ Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani ma
 ## Start here: T15 Grand Expedition without max juice
 
 - Run six-mod Tier 15 waystones you can finish regularly. Use three **Irradiated Tablets** once you have the slots.
-- Open a Grand Expedition with a Logbook on **Uncharted Waters**. Fubgun favors Logbooks with three or more Rumours when available to spend less time traveling; three is not a requirement. [Logbook setup, 7:21](https://www.youtube.com/watch?v=dhq32DLp5wM&t=441s)
+- Open a Grand Expedition with a Logbook on **Uncharted Waters**. Fubgun uses Logbooks on Uncharted Waters nodes with three or more Rumours when available to spend less time traveling. Three is not a requirement. [Logbook setup, 7:21](https://www.youtube.com/watch?v=dhq32DLp5wM&t=441s)
 - Look for monster rarity, more rare monsters, or item rarity. For your first batch, skip the extra random map modifier and monster effectiveness so you can judge the farm without the extra difficulty.
 - **Jado** is the lower-investment alternative shown by Fubgun: **Unexpected Missions**, **Eastern Knowledge**, **Partial Translations**, and **Keen Appraisal**. [Alternate master, 5:02](https://www.youtube.com/watch?v=dhq32DLp5wM&t=302s)
 - Try a small batch. Track maps finished per hour and rewards after waystone and tablet costs. A creator's profit on their character isn't a forecast for yours.
