@@ -47,6 +47,7 @@ def page(file, title, body, tab="Builds"):
             ("index.html", "Builds"),
             ("leaderboard.html", "Leaderboard"),
             ("crafting.html", "Crafting"),
+            ("atlas.html", "Atlas"),
             ("compare.html", "Compare"),
             ("downloads.html", "Downloads"),
         ]
@@ -374,7 +375,8 @@ page(
 <h1>Build library</h1><p>Find builds by class or ascendancy. Every entry has a build page and links back to its sources.</p></div></section>
 <div class="library-links"><a href="chayula.html">Chayula dagger collection →</a>
 <a href="leaderboard.html">Leaderboard spotlight →</a>
-<a href="crafting.html">League Crafting →</a></div>"""
+<a href="crafting.html">League Crafting →</a>
+<a href="atlas.html">Suggested Atlas setup →</a></div>"""
     + favorites
     + catalog(
         "All builds",
@@ -424,6 +426,8 @@ article(
     render(crafting.read_text(), crafting),
     "Crafting",
 )
+atlas = root / "atlas/1.0/suggested-atlas.md"
+article("atlas.html", "Suggested Atlas Setup", render(atlas.read_text(), atlas), "Atlas")
 pages = {
     path.name: BeautifulSoup(path.read_text(), "html.parser")
     for path in out.glob("*.html")

@@ -1,6 +1,6 @@
 # Path of Exile 2 build library
 
-[Open the website](https://onerok.github.io/poe2-kb/) · [Leaderboard spotlight](https://onerok.github.io/poe2-kb/leaderboard.html) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [League Crafting](https://onerok.github.io/poe2-kb/crafting.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
+[Open the website](https://onerok.github.io/poe2-kb/) · [Leaderboard spotlight](https://onerok.github.io/poe2-kb/leaderboard.html) · [Compare builds](https://onerok.github.io/poe2-kb/compare.html) · [League Crafting](https://onerok.github.io/poe2-kb/crafting.html) · [Suggested Atlas Setup](https://onerok.github.io/poe2-kb/atlas.html) · [Downloads](https://onerok.github.io/poe2-kb/downloads.html)
 
 ## 1.0
 
@@ -20,6 +20,10 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 ## League crafting
 
 [Conquerors of Wraeclast crafting guide](crafting/1.0/league-crafting.md): currency by slot, bench steps, and worked ring and dagger examples. Edit this guide to update the Crafting tab.
+
+## Atlas
+
+[Suggested Atlas setup for juiced maps](atlas/1.0/suggested-atlas.md): 1.0 mapping recommendations and their sources.
 
 ## Game data
 
