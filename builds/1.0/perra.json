@@ -1,0 +1,145 @@
+{
+  "tag": "from Perra",
+  "video": "https://www.youtube.com/watch?v=9ZM-AIMk0H8",
+  "published": "2026-12-18",
+  "builds": [
+    {
+      "slug": "screamheart-whirling-blades-infiltrator",
+      "title": "Whirling Blades Infiltrator",
+      "player": "Screamheart",
+      "class": "Shadow",
+      "ascendancy": "Infiltrator",
+      "seconds": 30,
+      "summary": "Whirling Blades applies Impales as you move through packs; Blade Vortex helps extract them for area damage, and Viper Strike is the boss burst. Prioritize physical damage on the daggers and budget for mana sustain.",
+      "guide": "https://mobalytics.gg/poe-2/builds/screamhearts-shadow-daggers-build-guide",
+      "sources": [
+        {
+          "label": "Screamheart’s build video",
+          "url": "https://www.youtube.com/watch?v=ehacva3dUZw"
+        }
+      ]
+    },
+    {
+      "slug": "carn-eviscerate-master-at-arms",
+      "title": "Eviscerate Master at Arms",
+      "player": "cArn",
+      "class": "Duelist",
+      "ascendancy": "Master at Arms",
+      "seconds": 190,
+      "summary": "Use Engage with Greentusk on a charge-generation weapon set, then spend the Frenzy Charges on Eviscerate with the damage set. This is cArn’s Eviscerate-first version, not Phylaris’s Sandblast mapper.",
+      "guide": "https://maxroll.gg/poe2/build-guides/eviscerate-master-at-arms-build-guide",
+      "sources": [
+        {
+          "label": "cArn’s build update",
+          "url": "https://www.youtube.com/watch?v=yDnJYSggGjo"
+        },
+        {
+          "label": "Maxroll planner linked in the roundup",
+          "url": "https://maxroll.gg/poe2/planner/jr1ndh02"
+        }
+      ]
+    },
+    {
+      "slug": "byankuu-ice-nova-stormweaver",
+      "title": "Ice Nova Stormweaver",
+      "player": "Byankuu",
+      "class": "Sorcerer",
+      "ascendancy": "Stormweaver",
+      "seconds": 345,
+      "summary": "Frost Bomb and Orb of Storms provide elemental remnants for infusions. Ice Nova clears packs and shatters Frost Walls for boss damage; the featured later setup adds Cast on Elemental Ailment with Comet once it has enough Spirit.",
+      "sources": [
+        {
+          "label": "Byankuu’s day-three update",
+          "url": "https://www.youtube.com/watch?v=0IRczPTm4uc"
+        },
+        {
+          "label": "Mobalytics planner linked in the roundup",
+          "url": "https://mobalytics.gg/poe-2/profile/silent-robot-v6x0uc/builds/36ae8971-69af-48c7-847f-27e1ba0ae3ca"
+        }
+      ]
+    },
+    {
+      "slug": "maroje-shield-wall-titan",
+      "title": "Shield Wall Titan",
+      "player": "Maroje Pavlovic",
+      "class": "Warrior",
+      "ascendancy": "Titan",
+      "seconds": 465,
+      "summary": "Place Shield Walls and break them with Shield Charge, using warcries and Sunder as needed. Armour on the shield improves both damage and defense. Perra credits Angormis for the idea and notes that the showcased setup uses lineage supports.",
+      "sources": [
+        {
+          "label": "Maroje’s Xesht showcase",
+          "url": "https://www.youtube.com/watch?v=4zMSyM6WyqA"
+        }
+      ]
+    },
+    {
+      "slug": "jrad-companion-spirit-walker",
+      "title": "Companion Spirit Walker",
+      "player": "Jrad",
+      "class": "Huntress",
+      "ascendancy": "Spirit Walker",
+      "seconds": 570,
+      "summary": "Jrad combines a tamed beast and Wild Protector with Explosive Spear. Companions keep attacking while you move, but their positioning and attack patterns affect clear. Included as part of the roundup; the main damage setup uses companions.",
+      "sources": [
+        {
+          "label": "Jrad’s 1.0 SSF showcase",
+          "url": "https://www.youtube.com/watch?v=PQ7NUj0hFs4"
+        },
+        {
+          "label": "Path of Building snapshot linked in the roundup",
+          "url": "https://pobb.in/nGdkLbDAdCCC"
+        }
+      ]
+    },
+    {
+      "slug": "infernal-bear-shaman",
+      "title": "Infernal Bear Shaman",
+      "player": "Path of Exile Builds",
+      "class": "Druid",
+      "ascendancy": "Shaman",
+      "seconds": 660,
+      "summary": "Level with Maul and Furious Slam, then move through packs with Rampage. Herald of Ash helps clear and Walking Calamity adds meteor damage. Sustaining Rage is what keeps the mapping loop going.",
+      "sources": [
+        {
+          "label": "Path of Exile Builds’ league-starter guide",
+          "url": "https://www.youtube.com/watch?v=ii1TKwwv064"
+        }
+      ]
+    },
+    {
+      "slug": "malagant-poisonburst-arrow-chayula",
+      "title": "Poisonburst Arrow Acolyte of Chayula",
+      "player": "Malagant",
+      "class": "Monk",
+      "ascendancy": "Acolyte of Chayula",
+      "seconds": 725,
+      "summary": "Poisonburst Arrow applies poison and Herald of Plague spreads it through packs. Scale the damage that feeds poison rather than just the hit tooltip. This is a bow build, distinct from the archived poison daggers and Ice Shot Chayula.",
+      "sources": [
+        {
+          "label": "Malagant’s endgame setup and boss rotation",
+          "url": "https://www.youtube.com/watch?v=GzepA2PgSMc"
+        },
+        {
+          "label": "Malagant’s day-three progression",
+          "url": "https://www.youtube.com/watch?v=rN4c5sxbO0g"
+        }
+      ]
+    },
+    {
+      "slug": "chem-permafrost-tactician",
+      "title": "Permafrost Bolts / Fragmentation Rounds Tactician",
+      "player": "Chem",
+      "class": "Mercenary",
+      "ascendancy": "Tactician",
+      "seconds": 785,
+      "summary": "Freeze with Permafrost Bolts, then consume that freeze with Fragmentation Rounds for burst. Herald of Ice helps with pack clear and Freezing Mark supports the tougher-target setup. The core two-skill loop is available in Act 1.",
+      "sources": [
+        {
+          "label": "Chem’s SSF progression and build update",
+          "url": "https://www.youtube.com/watch?v=zqiBHViIkwo"
+        }
+      ]
+    }
+  ]
+}

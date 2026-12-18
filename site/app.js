@@ -8,7 +8,7 @@ if (search) {
     const words = search.value.trim().toLowerCase().split(/\s+/);
     let count = 0;
     for (const row of rows) {
-      row.hidden = (active !== 'All' && active !== row.dataset.group) ||
+      row.hidden = (active !== 'All' && active !== row.dataset.group && active !== row.dataset.tag) ||
         words.some(word => !row.dataset.search.includes(word));
       if (!row.hidden) count++;
     }
@@ -19,6 +19,11 @@ if (search) {
     for (const other of filters) other.ariaPressed = String(other === button);
     refresh();
   };
+  const requestedTag = new URLSearchParams(location.search).get('tag');
+  if (requestedTag && rows.some(row => row.dataset.tag === requestedTag)) {
+    const matching = filters.find(button => button.textContent === requestedTag);
+    if (matching) matching.click();
+  }
   search.oninput = refresh;
   window.addEventListener('pageshow', refresh);
 }

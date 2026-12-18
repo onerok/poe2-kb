@@ -76,7 +76,7 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [CyclonDefinitiv: Eviscerate Master at Arms update](https://www.youtube.com/watch?v=vcTBcLF6Zps) | 2026-12-16 | Watchlist | Separate creator setup, not a Phylaris update. Gem changes at 01:51; gem level and Giant’s Blood at 06:55. Verify the changes against [the creator’s written guide](https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/definitiv-guide-to-eviscerate-master-at-arms-1-0) before recommending a switch. |
 | [FGKorbyn21: Greentusk weapon-set setup](https://www.youtube.com/watch?v=ybPzW0GJGYw) | 2026-12-15 | Watchlist | Greentusk at 00:58 and weapon sets at 04:04. Useful reference, but not a verified upgrade over the archived setup. |
 | [Fervor: Eviscerate Bleed update](https://www.youtube.com/watch?v=wZvc-_Ma5ts) | 2026-12-16 | Watchlist | Eviscerate Bleed, distinct from P4wnyhof’s Perforate setup. Gems at 06:16; verify the bossing setup before recommending it. |
-| [cArn: Master at Arms Eviscerate follow-up](https://www.youtube.com/watch?v=yDnJYSggGjo) | 2026-12-16 | Watchlist | Same build family as the prior cArn bossing update; confirm what changed before treating it as a separate recommendation. |
+| [cArn: Master at Arms Eviscerate follow-up](https://www.youtube.com/watch?v=yDnJYSggGjo) | 2026-12-16 | Already cataloged | Exact creator update linked by the Perra roundup. Now on cArn’s Eviscerate reference page with the guide and planner; not the Phylaris Sandblast or Erdo ladder snapshot. |
 | [cArn: Master at Arms Eviscerate bossing update](https://www.youtube.com/watch?v=9Uge4VCA2QY) | 2026-12-15 | Watchlist | Bossing chapter at 08:03. Compare its setup with the newer follow-up; not a separate build. |
 | [Volta’s Grimoire: Winter’s Bite / Benevolence Decay Chayula](https://www.youtube.com/watch?v=XExEx95sWpY) | 2026-12-15 | Skip | Ladder roundup overlaps the archived Moxsy Decay route; the Benevolence interaction is unconfirmed. Not a gearing recommendation. |
 | [Eviscerate: Frenzy Charges without manual Parry](https://www.youtube.com/watch?v=10y69Tg5L3k) | — | Watchlist | Short two-Greentusk Engage demonstration. Useful for troubleshooting the level 16 breakpoint, not a separate build. |
@@ -97,3 +97,17 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Peuget2: Low-life Whirling Blades Infiltrator](https://www.youtube.com/watch?v=gGR5h4JuZ_I) | 2026-12-17 | Recommend | Endgame update to the previously tracked Shadow starter. The [creator’s 1.0 guide](https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter) confirms the Coward’s Legacy low-life variant with armour break and explosions. Whirling Blades clears, but tough single targets still use Blade of Night and Eclipse. |
 | [ds lily: Instant Snipe Gemling](https://www.youtube.com/watch?v=lqDzhroNxLo) | 2026-12-17 | Watchlist | 1.0 guide with gear, gems and tree chapters; exact changes vs. the prior iteration not independently checked. |
 | [xRoGeSx: Mana-stacking Infernalist](https://www.youtube.com/watch?v=ECjMF4dRNzY) | 2026-12-17 | Watchlist | Creator identifies mana stacking and the 1.0 ascendancy rework; main skill and planner not yet verified. |
+
+## 2026-12-18 Perra roundup intake
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Perra Gaming: Eight 1.0 builds by weapon type](https://www.youtube.com/watch?v=9ZM-AIMk0H8) | 2026-12-18 | Already cataloged | Added all eight chapters as a requested catalog collection, with creator credits and chapter links. The Companion Spirit Walker is included for this collection, not recommended through daily scouting. |
+| [Screamheart: Whirling Blades Infiltrator](https://www.youtube.com/watch?v=ehacva3dUZw) | — | Already cataloged | Creator source for the Impale-focused dagger setup, distinct from the other Whirling Blades variants. |
+| [Byankuu: Ice Nova Stormweaver day-three update](https://www.youtube.com/watch?v=0IRczPTm4uc) | — | Already cataloged | Creator update for the featured Ice Nova/Frost Wall setup, not the earlier ranked Ice Nova character. |
+| [Maroje Pavlovic: Shield Wall Titan vs. Xesht](https://www.youtube.com/watch?v=4zMSyM6WyqA) | — | Already cataloged | Showcase of the Titan variant, not the existing Smith of Kitava reference. |
+| [Jrad: Spirit Walker SSF launch highlights](https://www.youtube.com/watch?v=PQ7NUj0hFs4) | — | Already cataloged | Creator evidence for the explicit roundup addition; skip for daily scouting because companions are the main engine. |
+| [Path of Exile Builds: Infernal Bear Shaman](https://www.youtube.com/watch?v=ii1TKwwv064) | — | Already cataloged | Bear Rampage league-starter guide linked from the roundup’s Shaman reference. |
+| [Malagant: Poisonburst Chayula endgame setup](https://www.youtube.com/watch?v=GzepA2PgSMc) | — | Already cataloged | Endgame and boss-rotation source for the Poisonburst Arrow reference. |
+| [Malagant: Poison Burst Arrow Chayula day-three update](https://www.youtube.com/watch?v=rN4c5sxbO0g) | — | Already cataloged | Progression companion source on the same Poisonburst Arrow page, not a separate build. |
+| [Chem: Permafrost Bolts / Fragmentation Rounds](https://www.youtube.com/watch?v=zqiBHViIkwo) | — | Already cataloged | Creator progression video for the Tactician reference, not the ranked Incendiary Shot Gemling. |

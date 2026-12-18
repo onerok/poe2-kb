@@ -89,7 +89,40 @@ def render(md, path):
     return doc
 
 
+roundup_path = src.parent / "perra.json"
+roundup = json.loads(roundup_path.read_text()) if roundup_path.exists() else None
+roundup_entries = {}
+roundup_tag = ""
+if roundup:
+    roundup_tag = roundup["tag"]
+    date.fromisoformat(roundup["published"])
+    assert re.fullmatch(r"https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}", roundup["video"]), "Invalid roundup video"
+    for entry in roundup["builds"]:
+        slug = entry["slug"]
+        assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in roundup_entries, slug
+        assert type(entry["seconds"]) is int and entry["seconds"] >= 0, slug
+        roundup_entries[slug] = entry
+
+
 def article(file, title, doc, tab):
+    entry = roundup_entries.get(Path(file).stem)
+    if entry:
+        stamp = entry["seconds"]
+        url = escape(f"{roundup['video']}&t={stamp}s")
+        sources = []
+        for source_link in entry.get("sources", []):
+            uri = urlsplit(source_link["url"])
+            assert uri.scheme == "https" and uri.netloc, source_link
+            sources.append(
+                f'<li><a href="{escape(source_link["url"])}">{escape(source_link["label"])} ↗</a></li>'
+            )
+        extra = f'<ul class="source-links">{"".join(sources)}</ul>' if sources else ""
+        doc.append(BeautifulSoup(
+            f'<h2 id="roundup-source">{escape(roundup_tag)}</h2>'
+            f'<p><a href="{url}">Watch video chapter ({stamp // 60}:{stamp % 60:02d}) ↗</a> · '
+            f'<time datetime="{roundup["published"]}">{roundup["published"]}</time></p>{extra}',
+            "html.parser",
+        ))
     sections = "".join(
         f'<a href="#{h["id"]}">{h.get_text().split(" · ")[0]}</a>'
         for h in doc.select("h2")
@@ -131,6 +164,8 @@ def build_header(build):
 
 def build_card(build, group, id_attr=""):
     details = " / ".join((build.base_class, build.ascendancy))
+    tag = roundup_tag if build.slug in roundup_entries else ""
+    badge = f'<span class="build-tag">{escape(tag)}</span>' if tag else ""
     terms = " ".join(
         (
             build.title,
@@ -142,6 +177,7 @@ def build_card(build, group, id_attr=""):
             build.summary,
             build.search,
             group,
+            tag,
         )
     ).lower()
     icon = (
@@ -149,8 +185,8 @@ def build_card(build, group, id_attr=""):
         if build.icon
         else '<span class="build-icon" aria-hidden="true">◇</span>'
     )
-    return f'''<a class="row" {id_attr} data-group="{escape(group)}" data-search="{escape(terms)}" href="{escape(build.url)}">
-{icon}<span><small>{escape(details)}</small><b>{escape(build.title)}</b></span>
+    return f'''<a class="row" {id_attr} data-group="{escape(group)}" data-tag="{escape(tag)}" data-search="{escape(terms)}" href="{escape(build.url)}">
+{icon}<span><small>{escape(details)}</small><b>{escape(build.title)}</b>{badge}</span>
 <span class="creator">{escape(build.player)}</span><span class="stage">{escape(build.status)}<br>{escape(build.snapshot)}</span><span class="arrow" aria-hidden="true">→</span></a>'''
 
 
@@ -353,8 +389,36 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     <h2 id="video-chapters">Video chapters</h2><ul class="source-links">{"".join(chapters)}</ul>"""
     article(build.url, f"{build.title} · {build.ascendancy}", BeautifulSoup(body, "html.parser"), "Builds")
 
+roundup_builds = []
+for slug, entry in roundup_entries.items():
+    if slug in slugs:
+        continue
+    guide = entry.get("guide")
+    if guide:
+        uri = urlsplit(guide)
+        assert uri.scheme == "https" and uri.netloc, (slug, guide)
+    links = (
+        f'<p><a href="{escape(guide)}">Creator’s guide ↗</a></p>' if guide else ""
+    )
+    build = Build(
+        slug, entry["title"], entry["player"],
+        entry["class"], entry["ascendancy"], entry.get("patch", "1.0"),
+        "Roundup reference", roundup["published"], entry["summary"],
+    )
+    roundup_builds.append(build)
+    slugs.add(slug)
+    body = (
+        '<p><a href="index.html">Build library</a> / Roundup reference</p>'
+        + build_header(build)
+        + f'<h2 id="how-it-works">How it works</h2><p>{escape(build.summary)}</p>'
+        + '<h2 id="sources">Sources and planner status</h2>'
+        + '<p>This entry is a video reference. There is no local planner export.</p>'
+        + links
+    )
+    article(build.url, f"{build.title} · {build.ascendancy}", BeautifulSoup(body, "html.parser"), "Builds")
+
 all_builds = sorted(
-    [b for b, _ in archived] + featured + references,
+    [b for b, _ in archived] + featured + references + roundup_builds,
     key=lambda b: (b.base_class, b.ascendancy, b.title.casefold(), b.slug),
 )
 classes = sorted({b.base_class for b in all_builds})
@@ -381,7 +445,7 @@ page(
     + catalog(
         "All builds",
         [build_card(b, b.base_class) for b in all_builds],
-        classes,
+        classes + ([roundup_tag] if roundup_entries else []),
         "Archived guides include local planner exports. Reference entries link to their original videos, guides or character snapshots.",
     ),
 )
@@ -441,5 +505,5 @@ for path, doc in pages.items():
                 target = pages[url.path] if url.path else doc
                 assert target.find(id=url.fragment), (path, url.path, url.fragment)
 print(
-    f"Checked {len(archived)} archived guides, {len(ranked)} leaderboard builds, {len(references)} creator references, and all local links."
+    f"Checked {len(archived)} archived guides, {len(ranked)} leaderboard builds, {len(references)} creator references, {len(roundup_builds)} roundup references, and all local links."
 )
