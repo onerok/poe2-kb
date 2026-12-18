@@ -9,6 +9,10 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 - Use one row per canonical YouTube video ID. Record every build-focused candidate evaluated, including skips, overlaps, and items needing verification. Update the same row when evidence changes. Use upload dates only when verified.
 - Decisions: **Recommend**, **Watchlist**, **Skip**, or **Already cataloged**. A recommendation isn't an instruction to publish a build. For a requested catalog addition, follow the [add-build skill](../.agents/skills/add-build/SKILL.md).
 
+## Community reference
+
+Check [r/pathofexile2builds](https://www.reddit.com/r/pathofexile2builds/) alongside YouTube for the daily brief and when researching builds, crafting, or mechanics. Start with recent 1.0 posts; prefer reproducible tests, demonstrations, or actual planners. Cross-check mechanical claims against current game text or official notes, and label theorycraft and unverified reports. Use direct thread links for Reddit-only findings; keep them distinct from the video decision rows below.
+
 ## 2026-12-16 sweep
 
 | Video | Uploaded | Decision | Reason |
