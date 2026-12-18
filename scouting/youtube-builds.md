@@ -118,3 +118,10 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | --- | --- | --- | --- |
 | [Screamheart: Whirling Blades Infiltrator T15 update](https://www.youtube.com/watch?v=RZ63Htg5UqY) | 2026-12-15 | Recommend | Follow-up to the cataloged Screamheart build, not a new setup. Weapon sets at 03:02 and Shroud at 07:19. The creator’s written guide corroborates the Whirling Blades application and Viper Strike/Blade Vortex extraction roles. |
 | [Screamheart: Belmund’s Bane / Batwing Brume experiment](https://www.youtube.com/watch?v=LhZh3kTO1cw) | 2026-12-16 | Watchlist | Creator theorycraft for the same Infiltrator. The unique and granted skill have different Impale rules; do not assume this is a verified replacement or a gearing recommendation. |
+
+## 2026-12-18 Hax replay check
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Hax: Life-stacking Chayula stream](https://www.youtube.com/watch?v=9dT8Yrbxni4) | 2026-12-17 | Watchlist | Creator title confirms life-stacking Chayula. Replay stalled and no planner was linked; skill, gear and damage engine are unverified. |
+| [Hax: Longer life-stacking Chayula stream](https://www.youtube.com/watch?v=IOPVQ0vvPL0) | — | Watchlist | Same creator and title, longer follow-up session. No planner or verified build change; do not count as a separate build. |
