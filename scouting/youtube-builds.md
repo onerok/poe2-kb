@@ -127,5 +127,12 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
-| [Hax: Life-stacking Chayula stream](https://www.youtube.com/watch?v=9dT8Yrbxni4) | 2026-12-17 | Watchlist | Creator title confirms life-stacking Chayula. Replay stalled and no planner was linked; skill, gear and damage engine are unverified. |
+| [Hax: Life-stacking Chayula stream](https://www.youtube.com/watch?v=9dT8Yrbxni4) | 2026-12-17 | Watchlist | Creator title confirms life-stacking Chayula. Replay stalled and no planner was linked; skill, gear and damage engine are unverified. The life-scaling Cultivation modifier is only a hypothesis here; [the actual modifier](https://poe2db.tw/us/Vaal_Cultivation_Orb) also drains 4% maximum Life per second. |
 | [Hax: Longer life-stacking Chayula stream](https://www.youtube.com/watch?v=IOPVQ0vvPL0) | — | Watchlist | Same creator and title, longer follow-up session. No planner or verified build change; do not count as a separate build. |
+
+## 2026-12-18 Decay build follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Jungroan: Wildfire Crit Decay Chayula endgame update](https://www.youtube.com/watch?v=EwYnMA932A0) | 2026-12-17 | Recommend | [Creator guide](https://mobalytics.gg/poe-2/profile/jungroan/builds/1-0-acolyte-of-decay-endgame-build-guide) confirms Whirling Blades stacks Decay for Dreamer's Wrath, and the high-budget version replaces Benevolence with Weaving Fire plus Blackflame. Not the trap starter or evidence of Hax's setup. |
+| [SlayerWins: 1.0 life-stacking Herald of Chayula Bleed/Ignite](https://www.youtube.com/watch?v=p40VZ-C7yeU) | 2026-12-16 | Watchlist | Separate life-stacking reference with a [creator-linked level 90 PoB](https://poe.ninja/poe2/pob/2e66b); detailed gear and support links have not been verified. Not evidence for Hax or the Cultivation roll. |
