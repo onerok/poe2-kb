@@ -6,3 +6,8 @@ Track useful official changes and community discoveries shared in the daily brie
 
 - [GGG 1.0.0c patch notes](https://pathofexile2.com/en/community/post/12865): Corrects long no-target Skewer dashes, the specific movement trick in the Phylaris video. Sand Disk-specific supports now work with Sand of the Dunes. Eviscerate’s dual-wield description change is tooltip-only.
 - [GGG Conquerors of Wraeclast API announcement](https://pathofexile2.com/fr/news/13210): GGG exposed current castle ownership and state for third-party trackers.
+
+## 2026-12-18
+
+- [Exile Nexus War Atlas](https://exilenexus.com/poe2/conquerors): Verified a populated live community tracker for Conquerors castles. Select the league and faction, shortlist with Frontline or Under 25%, and confirm siege eligibility in-game.
+- [Dreamcore’s Pale Sovereign’s Demand breakdown](https://www.youtube.com/watch?v=ZE4BTHOUKf8&t=608s) and [extracted jewel data](https://poe2db.tw/us/Pale_Sovereigns_Demand): Greater Assault Affinity grants +1 to all Attack Skill levels at seven equipped items with Attack-tagged modifiers. Count items, not individual modifier lines.
