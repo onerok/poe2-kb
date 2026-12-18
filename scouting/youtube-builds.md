@@ -111,3 +111,10 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Malagant: Poisonburst Chayula endgame setup](https://www.youtube.com/watch?v=GzepA2PgSMc) | — | Already cataloged | Endgame and boss-rotation source for the Poisonburst Arrow reference. |
 | [Malagant: Poison Burst Arrow Chayula day-three update](https://www.youtube.com/watch?v=rN4c5sxbO0g) | — | Already cataloged | Progression companion source on the same Poisonburst Arrow page, not a separate build. |
 | [Chem: Permafrost Bolts / Fragmentation Rounds](https://www.youtube.com/watch?v=zqiBHViIkwo) | — | Already cataloged | Creator progression video for the Tactician reference, not the ranked Incendiary Shot Gemling. |
+
+## 2026-12-18 Screamheart follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Screamheart: Whirling Blades Infiltrator T15 update](https://www.youtube.com/watch?v=RZ63Htg5UqY) | 2026-12-15 | Recommend | Follow-up to the cataloged Screamheart build, not a new setup. Weapon sets at 03:02 and Shroud at 07:19. The creator’s written guide corroborates the Whirling Blades application and Viper Strike/Blade Vortex extraction roles. |
+| [Screamheart: Belmund’s Bane / Batwing Brume experiment](https://www.youtube.com/watch?v=LhZh3kTO1cw) | 2026-12-16 | Watchlist | Creator theorycraft for the same Infiltrator. The unique and granted skill have different Impale rules; do not assume this is a verified replacement or a gearing recommendation. |
