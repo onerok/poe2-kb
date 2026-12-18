@@ -80,12 +80,20 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [cArn: Master at Arms Eviscerate bossing update](https://www.youtube.com/watch?v=9Uge4VCA2QY) | 2026-12-15 | Watchlist | Bossing chapter at 08:03. Compare its setup with the newer follow-up; not a separate build. |
 | [Volta’s Grimoire: Winter’s Bite / Benevolence Decay Chayula](https://www.youtube.com/watch?v=XExEx95sWpY) | 2026-12-15 | Skip | Ladder roundup overlaps the archived Moxsy Decay route; the Benevolence interaction is unconfirmed. Not a gearing recommendation. |
 | [Eviscerate: Frenzy Charges without manual Parry](https://www.youtube.com/watch?v=10y69Tg5L3k) | — | Watchlist | Short two-Greentusk Engage demonstration. Useful for troubleshooting the level 16 breakpoint, not a separate build. |
-| [Kevlar Peterson: experimental two-handed sword Chayula](https://www.youtube.com/watch?v=VwNXQqdKJWc) | 2026-12-17 | Watchlist | Early sword experiment after the dagger phase. Exact sword and skill not confirmed from the source description; no matching planner verified. Not a dagger update. |
+| [Kevlar Peterson: experimental two-handed sword Chayula](https://www.youtube.com/watch?v=VwNXQqdKJWc) | 2026-12-17 | Watchlist | Early sword experiment after the dagger phase. Creator identifies Flicker Strike in the video description; exact sword and finished planner still unverified. Not a dagger update. |
 | [CaptainLance9: Castle capture and army update](https://www.youtube.com/watch?v=xNhFAtmDCIQ) | 2026-12-17 | Skip | Links the existing Chaos Dagger guide, but the video description does not identify any build changes. League content, not a dagger build update. |
 
 ## 2026-12-17 evening follow-up
 
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
-| [Phylaris POE: post-hotfix Sandblast / Eviscerate update](https://www.youtube.com/watch?v=XGdrwj17JuU) | 2026-12-17 | Recommend | Update to the existing Zoomy Master at Arms, not a new build. Creator shows Shroud replacing Skewer, confirms Shock and Awe must precede the ring (3:21), adds tree duration and optional Prolonged Duration on Sandblast (6:36), and uses Glorious Carnage on Shock and Awe to build Glory on kills instead of depending on Sandblast shocks (13:04). Not yet covered in the daily brief. |
+| [Phylaris POE: post-hotfix Sandblast / Eviscerate update](https://www.youtube.com/watch?v=XGdrwj17JuU) | 2026-12-17 | Recommend | Update to the existing Zoomy Master at Arms, not a new build. Creator shows Shroud replacing Skewer, confirms Shock and Awe must precede the ring (3:21), adds tree duration and optional Prolonged Duration on Sandblast (6:36), and uses Glorious Carnage on Shock and Awe to build Glory on kills instead of depending on Sandblast shocks (13:04). Selected for the December 18 brief. |
 | [FGKorbyn21: Flash Step Eviscerate follow-up](https://www.youtube.com/watch?v=IVPeXBKNT2A) | 2026-12-17 | Watchlist | Separate creator's follow-up to the tracked Eviscerate setup. Chapters cover Impaling Blade / Flesh Chunks (05:34), skill links (06:51), and a pinnacle demo (26:20); exact changes not independently transcript-verified. |
+
+## 2026-12-18 daily sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Peuget2: Low-life Whirling Blades Infiltrator](https://www.youtube.com/watch?v=gGR5h4JuZ_I) | 2026-12-17 | Recommend | Endgame update to the previously tracked Shadow starter. The [creator’s 1.0 guide](https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter) confirms the Coward’s Legacy low-life variant with armour break and explosions. Whirling Blades clears, but tough single targets still use Blade of Night and Eclipse. |
+| [ds lily: Instant Snipe Gemling](https://www.youtube.com/watch?v=lqDzhroNxLo) | 2026-12-17 | Watchlist | 1.0 guide with gear, gems and tree chapters; exact changes vs. the prior iteration not independently checked. |
+| [xRoGeSx: Mana-stacking Infernalist](https://www.youtube.com/watch?v=ECjMF4dRNzY) | 2026-12-17 | Watchlist | Creator identifies mana stacking and the 1.0 ascendancy rework; main skill and planner not yet verified. |
