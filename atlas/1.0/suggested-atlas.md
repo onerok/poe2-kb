@@ -1,8 +1,127 @@
 # Suggested Atlas setup for juiced maps
 
-**Conquerors of Wraeclast · 1.0.0c · verified December 17, 2026**
+**Conquerors of Wraeclast · 1.0.0c · Core route verified December 18, 2026**
 
-Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani maps only when you can finish them reliably. This is a sourced setup, not a claim that Expedition beats every farm: there isn't comparable 1.0.0c data to name a universal winner.
+**[Copy the complete 75-point Main Atlas route](https://onerok.github.io/poe2-kb/atlas.html#core-atlas-exact-nodes-to-click)**, including what to click and where each branch connects. Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani maps only when you can finish them reliably. This is a sourced setup, not a claim that Expedition beats every farm: there isn't comparable 1.0.0c data to name a universal winner.
+
+## Core Atlas: exact nodes to click
+
+**75 points. Main Atlas tab only.** This is a complete allocation, not a list of notables to find yourself. The numbers below include every starting and connecting passive. Take them in order from **Atlas Start**; the **Connect from** column tells you which branch to follow. If a milestone node is still locked, finish its unlock or spend points farther down the list on a branch you can already reach.
+
+**Start on six-mod T15s:** use **The Journey Ahead → Rarity**, **Nemesis Rising → Rarity**, and **Desert Mastery → Alchemy**. These avoid the three optional Effectiveness increases while you test clear. When ready to juice Desert maps, set those three to **Effectiveness**: **25% for monsters**, **25% for rare monsters**, and **10% for monsters in Desert**, respectively. Leave **Grass Mastery → Greater Currency** in both versions so unwanted Grass Effectiveness is not part of the setup. For Grand Expedition, make Ocean and Island count as Desert via **Cultivate the Sea → Desert** in the separate Expedition tree.
+
+**Unlocks:** The Journey Ahead and Nemesis Rising need the Eastern or Western Gateway and apply in level 70+ areas. Desert Mastery needs the Burning Monolith and applies in level 75+ Desert areas. Core points come from Fortress maps with point icons and quest objectives. The five optional Unique Map passives are not paid connecting points: **Greater Gifts**, **Shattered Questions**, **Verdant Growth**, **Mysteries of Silence**, and **Distant Origins** are outside the 75-step route.
+
+<details markdown="1">
+<summary>Show the numbered tree diagram</summary>
+
+![Numbered main Atlas tree, from Atlas Start at the bottom to Divine Power at the top](atlas-core-route.svg)
+
+[Open the full-size numbered tree](https://onerok.github.io/poe2-kb/atlas-core-route.svg) · [Fubgun's 75-point mapping reference](https://poeatlasplanner.com/poe2/best-atlas-tree#fubgun-core-priorities) · [1.0.0c tree and node text](https://vaal.tools/atlas-tree/)
+
+</details>
+
+### 1–9. White maps: Shrines, then Essences and the Desert branch
+
+| # | Take this node | Connect from | Exact choice (six-mod → full juice if different) |
+| --- | --- | --- | --- |
+| 1 | Scattered Relics | Atlas Start | — |
+| 2 | Seasonal Blessing | 1. Scattered Relics | — |
+| 3 | Divined Blessing | 2. Seasonal Blessing | **Seeking Shrine** |
+| 4 | Edict's Aftermath | Atlas Start | — |
+| 5 | Multi-Dimensional Lattice | 4. Edict's Aftermath | — |
+| 6 | Essence Dowsing | 5. Multi-Dimensional Lattice | **Abrasion** |
+| 7 | Eons of Escalation | 5. Multi-Dimensional Lattice | — |
+| 8 | Desert Adept | 7. Eons of Escalation | — |
+| 9 | Mutating Monsters | 8. Desert Adept | — |
+
+### 10–15. Yellow and red unlocks: finish the three main choices
+
+| # | Take this node | Connect from | Exact choice (six-mod → full juice if different) |
+| --- | --- | --- | --- |
+| 10 | The Journey Ahead | 9. Mutating Monsters | **Rarity → Effectiveness** |
+| 11 | Nemesis Rising | 9. Mutating Monsters | **Rarity → Effectiveness** |
+| 12 | Crystalline Overgrowth | 11. Nemesis Rising | — |
+| 13 | Overlord's Domain | 12. Crystalline Overgrowth | **Essence** |
+| 14 | Cataclysm's Wake | 13. Overlord's Domain | — |
+| 15 | Desert Mastery | 14. Cataclysm's Wake | **Alchemy → Effectiveness** |
+
+### 16–38. Fill the encounter branches
+
+| # | Take this node | Connect from | Exact choice (six-mod → full juice if different) |
+| --- | --- | --- | --- |
+| 16 | Serle's Legacy | Atlas Start | — |
+| 17 | Fellow Outcasts | Atlas Start | — |
+| 18 | Delwyn's Tracking | Atlas Start | — |
+| 19 | Treasured Caches | Atlas Start | — |
+| 20 | Energised Runes | 16. Serle's Legacy | — |
+| 21 | Dressed in Fineries | 17. Fellow Outcasts | — |
+| 22 | Light of the Draíocht | 18. Delwyn's Tracking | — |
+| 23 | Bardiyan Craftsmanship | 19. Treasured Caches | — |
+| 24 | Eons of Domination | 21. Dressed in Fineries | — |
+| 25 | Blood on the Stones | 20. Energised Runes | **Bosses** |
+| 26 | Well-equipped Opponents | 21. Dressed in Fineries | **Dexterity** |
+| 27 | Unseen Rivers | 22. Light of the Draíocht | **Vivid** |
+| 28 | Eons of Contamination | 23. Bardiyan Craftsmanship | — |
+| 29 | Craftsman's Creed | 23. Bardiyan Craftsmanship | **Starkness of Heart** |
+| 30 | Grass Adept | 7. Eons of Escalation | — |
+| 31 | Swamp Adept | 24. Eons of Domination | — |
+| 32 | Forest Adept | 24. Eons of Domination | — |
+| 33 | Water Adept | 28. Eons of Contamination | — |
+| 34 | Mountain Adept | 28. Eons of Contamination | — |
+| 35 | Adaptive Biology | 34. Mountain Adept | — |
+| 36 | Evolving Throngs | 35. Adaptive Biology | **Swarm** |
+| 37 | Irregular Stones | 13. Overlord's Domain | — |
+| 38 | Uncommon Alliances | 13. Overlord's Domain | — |
+
+### 39–58. Fill remaining masteries and city routes
+
+| # | Take this node | Connect from | Exact choice (six-mod → full juice if different) |
+| --- | --- | --- | --- |
+| 39 | Viridi's Sacrifice | 11. Nemesis Rising | — |
+| 40 | Symbiotic Strongboxes | 36. Evolving Throngs | — |
+| 41 | Curious Spirits | 36. Evolving Throngs | — |
+| 42 | Legendary Duels | 38. Uncommon Alliances | **Renowned Jewelry** |
+| 43 | On the Wind | 39. Viridi's Sacrifice | **Stability** |
+| 44 | Overlord's Influence | 41. Curious Spirits | **Shrine** |
+| 45 | Crystalline Patterns | 12. Crystalline Overgrowth | **Sorcery** |
+| 46 | Fabled Showdown | 41. Curious Spirits | **Favour the Hero** |
+| 47 | The Chosen Path | 44. Overlord's Influence | **Shrines** |
+| 48 | Healing the Land | 44. Overlord's Influence | — |
+| 49 | Swamp Mastery | 14. Cataclysm's Wake | **Pack Size** |
+| 50 | Forest Mastery | 14. Cataclysm's Wake | **Rare Monsters** |
+| 51 | Environment of the Exceptional | 48. Healing the Land | — |
+| 52 | Heart of Corruption | 14. Cataclysm's Wake | **Rogue Exiles** |
+| 53 | Mountain Mastery | 48. Healing the Land | **Rarity** |
+| 54 | Water Mastery | 48. Healing the Land | **Currency** |
+| 55 | Grass Mastery | 48. Healing the Land | **Greater Currency** |
+| 56 | Gift of the Cleansed | 48. Healing the Land | **Shrines** |
+| 57 | Civil Contentment | 50. Forest Mastery | — |
+| 58 | Civil Turmoil | 55. Grass Mastery | — |
+
+### 59–75. Finish the outer branches
+
+| # | Take this node | Connect from | Exact choice (six-mod → full juice if different) |
+| --- | --- | --- | --- |
+| 59 | History of the Precursors | 58. Civil Turmoil | **Outskirts** |
+| 60 | Intensifying Energies | 57. Civil Contentment | — |
+| 61 | Lord of the Runes | 57. Civil Contentment | — |
+| 62 | Famous Locals | 57. Civil Contentment | — |
+| 63 | Precursor Influence | 57. Civil Contentment | — |
+| 64 | Adversary's Hoard | 58. Civil Turmoil | — |
+| 65 | Gathered Masses | 58. Civil Turmoil | — |
+| 66 | Spirit-Touched Spoils | 58. Civil Turmoil | — |
+| 67 | Spires of the Precursors | 58. Civil Turmoil | — |
+| 68 | History of the Ezomytes | 59. History of the Precursors | **Eastern Phaaryl** |
+| 69 | History of the Vaal | 59. History of the Precursors | **Reign of the First Queen** |
+| 70 | History of the Faridun | 59. History of the Precursors | **Vastiri Woes** |
+| 71 | Patriarch's Power | 62. Famous Locals | — |
+| 72 | Corrupted Lattices | 60. Intensifying Energies | **Duplication** |
+| 73 | Matriarch's Power | 66. Spirit-Touched Spoils | — |
+| 74 | Sacred Sap | 66. Spirit-Touched Spoils | **Purified** |
+| 75 | Divine Power | 73. Matriarch's Power | — |
+
+**Source and scope:** The 75 paid nodes come from Fubgun's December 15 filled mapping tree as transcribed by PoE Atlas Planner, cross-checked against the extracted **1.0.0c** Atlas graph and menu labels. The spend order and the six-mod/full-juice changes are this guide's recommendations, not a claim that Fubgun clicked each node in this order. His December 17 video explains the [Desert and Effectiveness choices at 5:22](https://www.youtube.com/watch?v=dhq32DLp5wM&t=322s). [GGG's 1.0 notes](https://pathofexile2.com/community/post/683/comment/1831) explain the 75-point budget and Fortress/quest rewards.
 
 ## Start here: T15 Grand Expedition without max juice
 
@@ -12,7 +131,7 @@ Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani ma
 - **Jado** is the lower-investment alternative shown by Fubgun: **Unexpected Missions**, **Eastern Knowledge**, **Partial Translations**, and **Keen Appraisal**. [Alternate master, 5:02](https://www.youtube.com/watch?v=dhq32DLp5wM&t=302s)
 - Try a small batch. Track maps finished per hour and rewards after waystone and tablet costs. A creator's profit on their character isn't a forecast for yours.
 
-[Fubgun's tablet explanation, 1:46](https://www.youtube.com/watch?v=dhq32DLp5wM&t=106s) · [Atlas planner: select Expedition](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C1)
+[Fubgun's tablet explanation, 1:46](https://www.youtube.com/watch?v=dhq32DLp5wM&t=106s) · [Atlas planner: select Expedition](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C7#5f85bc12-8746-45f9-b3a6-cbd55d07e03d-atlas-tree-1)
 
 ## High investment: Doryani Grand Expedition
 
@@ -26,15 +145,6 @@ Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani ma
 [Fubgun: waystones, 3:19](https://www.youtube.com/watch?v=dhq32DLp5wM&t=199s) · [Atlas Master, 4:09](https://www.youtube.com/watch?v=dhq32DLp5wM&t=249s) · [Core tree, 5:22](https://www.youtube.com/watch?v=dhq32DLp5wM&t=322s) · [Expedition tree, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s)
 
 
-## Core Atlas: exact nodes to click
-
-1. **The Journey Ahead → Rarity** while getting comfortable on six-mod T15s. For the full monster-loot setup, switch it to **25% increased Effectiveness of Monsters in your Maps**. Keep Rarity if you're mainly opening chests or the added toughness slows down your clear.
-2. **Nemesis Rising → 25% increased Effectiveness of Rare Monsters in your Maps** for the full setup. For a lower-juice start, select **15% increased Rarity of Items Dropped by Rare Monsters** instead so you're not adding rare-monster effectiveness. These two Core Atlas notables unlock after completing the Eastern or Western Gateway and apply in level 70+ areas.
-3. **Desert Mastery → 10% increased Effectiveness of Monsters** for the fully juiced Desert route. Take **Desert Adept** on that same route, but it no longer doubles rare effectiveness. These Desert bonuses apply to Grand Expeditions when you select **Desert** on **Cultivate the Sea** in the Expedition tree. **Desert Mastery** requires completing the Burning Monolith and applies in level 75+ Desert areas.
-4. **Forest alternative:** If choosing **Forest** on **Cultivate the Sea**, take **Forest Adept** and select **18% increased Rare Monsters** on **Forest Mastery** instead of the Desert picks. This adds rare monsters rather than the Desert Mastery effectiveness bonus. Fubgun hadn't tested Forest enough to rank it against Desert after the patch.
-
-[Fubgun’s core-tree walkthrough, 5:22](https://www.youtube.com/watch?v=dhq32DLp5wM&t=322s) · [1.0 Atlas node text](https://poe2db.tw/us/Atlas_passive_skill)
-
 ## Expedition tree: exact choices
 
 | Node | Pick this option |
@@ -45,7 +155,7 @@ Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani ma
 | **Expanding Territory** | **10% chance for an additional Verisium Remnant Encounter**, not generic Expedition encounter chance. |
 | **Calculated Investment** | **1% increased Quantity of Items dropped by Monsters per Runic Modifier**. |
 
-**The Quest Continues** has no choice to make: it gives Grand Expeditions +1 area level and lets them roll up to three modifiers. **Strategic Advantage** is a flex choice in Fubgun’s setup, not a requirement for the loot strategy. Use the [Expedition planner](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C1) for connecting nodes; the choices above are the ones that define this setup. [Fubgun’s Expedition-tree walkthrough, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s) · [Expedition node text](https://poe2db.tw/us/Expedition)
+**The Quest Continues** has no choice to make: it gives Grand Expeditions +1 area level and lets them roll up to three modifiers. **Strategic Advantage** is a flex choice in Fubgun’s setup, not a requirement for the loot strategy. Use the [Expedition planner](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C7#5f85bc12-8746-45f9-b3a6-cbd55d07e03d-atlas-tree-1) for connecting nodes; the choices above are the ones that define this setup. [Fubgun’s Expedition-tree walkthrough, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s) · [Expedition node text](https://poe2db.tw/us/Expedition)
 
 ## What changed in 1.0.0c
 
