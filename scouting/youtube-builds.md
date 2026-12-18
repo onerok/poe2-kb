@@ -142,3 +142,9 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Skadoosh: The Roaming Sandstorm](https://www.youtube.com/watch?v=GnoxRNwiULY) | — | Watchlist | Separate 1.0 Master at Arms reference, not a Phylaris update. The [creator's written changelog](https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms#changelog) links the overview and documents a later change: Armour Implosion on Sand of the Dunes for pack clear can consume Full Armour Break needed against rares and bosses. Video transcript and upload date not independently verified. |
+
+## 2026-12-18 Moxsy follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Moxsy: Decay Chayula follow-up](https://www.youtube.com/watch?v=8ZF6JhzVwTw) | — | Watchlist | Follow-up lead for the [cataloged Moxsy Decay build](../builds/1.0/chaula/guides/moxsy-decay-stacking.md), not a new build or a replacement for CaptainLance's. Weapon-set and Herald notes and the updated planner are pending direct verification. |
