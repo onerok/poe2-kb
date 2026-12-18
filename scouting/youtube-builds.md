@@ -82,3 +82,10 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Eviscerate: Frenzy Charges without manual Parry](https://www.youtube.com/watch?v=10y69Tg5L3k) | — | Watchlist | Short two-Greentusk Engage demonstration. Useful for troubleshooting the level 16 breakpoint, not a separate build. |
 | [Kevlar Peterson: experimental two-handed sword Chayula](https://www.youtube.com/watch?v=VwNXQqdKJWc) | 2026-12-17 | Watchlist | Early sword experiment after the dagger phase. Exact sword and skill not confirmed from the source description; no matching planner verified. Not a dagger update. |
 | [CaptainLance9: Castle capture and army update](https://www.youtube.com/watch?v=xNhFAtmDCIQ) | 2026-12-17 | Skip | Links the existing Chaos Dagger guide, but the video description does not identify any build changes. League content, not a dagger build update. |
+
+## 2026-12-17 evening follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Phylaris POE: post-hotfix Sandblast / Eviscerate update](https://www.youtube.com/watch?v=XGdrwj17JuU) | 2026-12-17 | Recommend | Update to the existing Zoomy Master at Arms, not a new build. Creator shows Shroud replacing Skewer, confirms Shock and Awe must precede the ring (3:21), adds tree duration and optional Prolonged Duration on Sandblast (6:36), and uses Glorious Carnage on Shock and Awe to build Glory on kills instead of depending on Sandblast shocks (13:04). Not yet covered in the daily brief. |
+| [FGKorbyn21: Flash Step Eviscerate follow-up](https://www.youtube.com/watch?v=IVPeXBKNT2A) | 2026-12-17 | Watchlist | Separate creator's follow-up to the tracked Eviscerate setup. Chapters cover Impaling Blade / Flesh Chunks (05:34), skill links (06:51), and a pinnacle demo (26:20); exact changes not independently transcript-verified. |
