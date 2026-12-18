@@ -148,3 +148,9 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Moxsy: Decay Chayula follow-up](https://www.youtube.com/watch?v=8ZF6JhzVwTw) | — | Watchlist | Follow-up lead for the [cataloged Moxsy Decay build](../builds/1.0/chaula/guides/moxsy-decay-stacking.md), not a new build or a replacement for CaptainLance's. Weapon-set and Herald notes and the updated planner are pending direct verification. |
+
+## 2026-12-18 banner follow-up
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Ruetoo: Auto-Banners Tactician full guide](https://www.youtube.com/watch?v=1AR4DbG89w0) | 2026-12-17 | Recommend | Verified 1.0 creator transcript: [4:09](https://www.youtube.com/watch?v=1AR4DbG89w0&t=249s) covers Enduring Legacy with War, Defiance and Dread; [7:14](https://www.youtube.com/watch?v=1AR4DbG89w0&t=434s) explains Inspiring Leader resistance scaling. [Skadoosh's Sandblast Master at Arms](https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms#changelog) uses a separate two-banner version (War and Defiance). Treat as transferable tech, not a Phylaris build update. |
