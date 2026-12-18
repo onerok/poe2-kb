@@ -322,12 +322,17 @@ for entry in ranked:
     )
 
 references = []
-for entry in json.loads((src.parent / "references.json").read_text()):
+reference_entries = json.loads((src.parent / "references.json").read_text())
+reference_by_slug = {entry["slug"]: entry for entry in reference_entries}
+for entry in reference_entries:
     slug = entry["slug"]
     assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in slugs, slug
     slugs.add(slug)
-    linked_sources = [("video", entry["video_title"]), ("guide", "Creator’s written guide"),
-                      ("planner", "Creator’s PoB snapshot"), ("profile", "Live character: " + entry["character"])]
+    linked_sources = [("video", entry["video_title"]), ("guide", "Creator’s written guide")]
+    if entry.get("planner"):
+        linked_sources.append(("planner", "Creator’s PoB snapshot"))
+    if entry.get("profile"):
+        linked_sources.append(("profile", "Live character: " + entry["character"]))
     if entry.get("patch_notes"):
         linked_sources.append(("patch_notes", "Official patch notes"))
     for key, _ in linked_sources:
@@ -337,7 +342,7 @@ for entry in json.loads((src.parent / "references.json").read_text()):
     build = Build(
         slug, entry["title"], entry["player"], entry["class"], entry["ascendancy"],
         entry["patch"], "Creator reference", entry["stage"], entry["summary"],
-        " ".join([entry["character"], entry["video_title"], *entry.get("aliases", []), *entry["notes"]]),
+        " ".join([entry.get("character", ""), entry["video_title"], *entry.get("aliases", []), *entry["notes"]]),
     )
     references.append(build)
     notes = "".join(f"<p>{escape(note)}</p>" for note in entry["notes"])
@@ -377,14 +382,34 @@ for entry in json.loads((src.parent / "references.json").read_text()):
         stamps.add(stamp)
         link = escape(f"{entry['video']}&t={stamp}s")
         chapters.append(f'<li><a href="{link}">{stamp // 60}:{stamp % 60:02d} · {escape(chapter["title"])} ↗</a></li>')
+    comparison_source = src.parent / "comparisons" / f"{slug}.md"
+    comparison = (
+        str(render(comparison_source.read_text(), comparison_source))
+        if comparison_source.is_file() else ""
+    )
+    related = ""
+    if other := entry.get("comparison_with"):
+        counterpart = reference_by_slug[other]
+        label = (
+            f"Compare against {counterpart['player']} · {counterpart['title']}"
+            if comparison else f"Compare with {counterpart['player']} · {counterpart['title']}"
+        )
+        related = f'<p><a href="{escape(other)}.html">{escape(label)} →</a></p>'
+    planner_status = (
+        "The planner is linked externally; there is no local export for this entry."
+        if entry.get("planner")
+        else "Use the external written guide’s variant planners. There is no local planner export for this entry."
+    )
     body = f"""<p><a href="index.html">Build library</a> / Creator reference</p>
     {build_header(build)}
     <h2 id="how-it-works">How it works</h2><p>{escape(build.summary)}</p>
+    {related}
     <h2 id="before-you-invest">Before you invest</h2>{notes}
+    {comparison}
     {discord_section}
     <h2 id="sources">Sources and planner status</h2>
     <p>Guide video published <time datetime="{posted.isoformat()}">{posted:%B} {posted.day}, {posted.year}</time>.
-    The planner is linked externally; there is no local export for this entry.</p>
+    {planner_status}</p>
     <ul class="source-links">{links}</ul>
     <h2 id="video-chapters">Video chapters</h2><ul class="source-links">{"".join(chapters)}</ul>"""
     article(build.url, f"{build.title} · {build.ascendancy}", BeautifulSoup(body, "html.parser"), "Builds")
@@ -440,7 +465,8 @@ page(
 <div class="library-links"><a href="chayula.html">Chayula dagger collection →</a>
 <a href="leaderboard.html">Leaderboard spotlight →</a>
 <a href="crafting.html">League Crafting →</a>
-<a href="atlas.html">Suggested Atlas setup →</a></div>"""
+<a href="atlas.html">Suggested Atlas setup →</a>
+<a href="skadoosh-roaming-sandstorm.html">Sandblast: Skadoosh vs. Phylaris →</a></div>"""
     + favorites
     + catalog(
         "All builds",

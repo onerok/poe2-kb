@@ -75,6 +75,57 @@
         "title": "Leveling and fallback discussion"
       }
     ],
-    "patch_notes": "https://pathofexile2.com/en/community/post/12865"
+    "patch_notes": "https://pathofexile2.com/en/community/post/12865",
+    "comparison_with": "skadoosh-roaming-sandstorm"
+   },
+  {
+    "slug": "skadoosh-roaming-sandstorm",
+    "title": "The Roaming Sandstorm",
+    "aliases": [
+      "Skadoosh Sandblast",
+      "Eviscerate",
+      "Banner Sandblast",
+      "Phylaris comparison"
+    ],
+    "player": "Skadoosh",
+    "class": "Duelist",
+    "ascendancy": "Master at Arms",
+    "patch": "1.0",
+    "published": "2026-12-14",
+    "stage": "Endgame mapping",
+    "video_title": "The Roaming Sandstorm, Build Overview",
+    "video": "https://www.youtube.com/watch?v=GnoxRNwiULY",
+    "guide": "https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms",
+    "summary": "A physical Sandblast mapper that uses Eviscerate for hard targets. The advanced version charges Sandblast by spending Life on Intimidate and runs two passive banners.",
+    "notes": [
+      "The December 14 video predates the December 18 passive-banner update. Use the written guide to choose the regular Endgame or Uber Endgame variant."
+    ],
+    "chapters": [
+      {
+        "seconds": 103,
+        "title": "Shared Sandblast mechanics"
+      },
+      {
+        "seconds": 171,
+        "title": "Original mapping rotation"
+      },
+      {
+        "seconds": 238,
+        "title": "Original boss rotation"
+      },
+      {
+        "seconds": 292,
+        "title": "Skill gems"
+      },
+      {
+        "seconds": 777,
+        "title": "Passives"
+      },
+      {
+        "seconds": 1037,
+        "title": "Items"
+      }
+    ],
+    "comparison_with": "phylaris-sand-blast-eviscerate"
   }
 ]

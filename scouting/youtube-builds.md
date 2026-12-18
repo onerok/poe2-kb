@@ -141,7 +141,7 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
-| [Skadoosh: The Roaming Sandstorm](https://www.youtube.com/watch?v=GnoxRNwiULY) | — | Watchlist | Separate 1.0 Master at Arms reference, not a Phylaris update. The [creator's written changelog](https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms#changelog) links the overview and documents a later change: Armour Implosion on Sand of the Dunes for pack clear can consume Full Armour Break needed against rares and bosses. Video transcript and upload date not independently verified. |
+| [Skadoosh: The Roaming Sandstorm](https://www.youtube.com/watch?v=GnoxRNwiULY) | 2026-12-14 | Already cataloged | Separate 1.0 Master at Arms guide, with a [side-by-side Phylaris comparison](https://onerok.github.io/poe2-kb/skadoosh-roaming-sandstorm.html). Original video covers the earlier Glory loop at 2:51 and bossing at 3:58; the later two-banner setup is from the creator’s December 18 written guide. |
 
 ## 2026-12-18 Moxsy follow-up
 
