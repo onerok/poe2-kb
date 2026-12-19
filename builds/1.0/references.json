@@ -127,5 +127,61 @@
       }
     ],
     "comparison_with": "phylaris-sand-blast-eviscerate"
+  },
+  {
+    "slug": "ccs-infernal-step-eviscerate",
+    "title": "Infernal Step / Eviscerate",
+    "aliases": [
+      "100 Max Rage",
+      "Oro’s Sacrifice",
+      "GrimRobot",
+      "Fast & Furious",
+      "Sandblast"
+    ],
+    "player": "ccs",
+    "class": "Duelist",
+    "ascendancy": "Master at Arms",
+    "patch": "1.0",
+    "published": "2026-12-18",
+    "stage": "Endgame mapping and bossing",
+    "video_title": "100 Max Rage: Ultimate Infernal Step / Eviscerate",
+    "video": "https://www.youtube.com/watch?v=JWXCjJbsnFY",
+    "guide": "https://mobalytics.gg/poe-2/profile/grim-robot-i8az9k/builds/93367fb0-cac8-473c-a42a-4979a12f79ec",
+    "summary": "A high-Rage three-weapon-set hybrid. Infernal Step on Oro’s Sacrifice handles travel and pack clear; a separate physical sword set runs Eviscerate for burst. Sandblast sits on the third set as an armour-break and clear aid, not the primary mapping engine.",
+    "notes": [
+      "Set I is for Infernal Step: Oro’s Sacrifice grants the skill and supplies Frenzy charges at maximum Sacrificial Flame. The showcased off-hand adds melee skill levels and maximum Rage. Set II is for Eviscerate, with separate physical weapons; Set III shares a sword from Set II and uses Eroding Sands and duration on Sandblast. See Skills for the set-by-set explanation.",
+      "This is an endgame gear target, not a promise of 100 Rage on starter gear. Infernal Step deals Fire damage to you as Sacrificial Flames build. Medved’s Felling adds a separate Life payment that scales with Rage. The creator pairs this with Master at Arms leech/overflow and an actual source of Life leech; check sustain before copying the high-Rage version, especially on bosses with no kills.",
+      "Unlike Phylaris’s Zoomy setup, this build uses a targeted attack to move through packs. Sandblast is support for damage and armour break, not the main reason the build clears."
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "title": "Intro and gameplay highlight"
+      },
+      {
+        "seconds": 112,
+        "title": "Skill setup"
+      },
+      {
+        "seconds": 397,
+        "title": "Life leech and Infernal Step sustain"
+      },
+      {
+        "seconds": 476,
+        "title": "Eviscerate weapon set"
+      },
+      {
+        "seconds": 651,
+        "title": "Sandblast weapon set"
+      },
+      {
+        "seconds": 918,
+        "title": "Gear"
+      },
+      {
+        "seconds": 1510,
+        "title": "Passives and weapon-set trees"
+      }
+    ]
   }
 ]

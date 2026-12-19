@@ -161,3 +161,9 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | --- | --- | --- | --- |
 | [ZiggyD: Dagger Assassin with Sandblast Impale extraction](https://www.youtube.com/watch?v=hwgFRur4V4Q) | 2026-12-16 | Recommend | Endgame tech: Shadow Assault applies Impales via the Assassin coin; sword-set Sandblast uses Excision and Eroding Sands to extract and break Armour. [Endgame skill notes](https://poebuilds.app/builds/dagger-shadow-levelling-ziggyd/#skills). The separate application/extraction roles transfer; the coin does not. Not the earlier trap leveling variant. |
 | [FastAF: Explosive Whirling Blades Chayula](https://www.youtube.com/watch?v=g_7L_zWQ2E8) | 2026-12-18 | Watchlist | Expensive, positioning-sensitive 1.0 showcase. The [creator guide](https://mobalytics.gg/poe-2/builds/fastaf-explosive-chayula-blades) gives Shroud → Eclipse → point-blank Whirling Blades but prose and gem panel diverge on Ricochet tier. Not a gearing recommendation. |
+
+## 2026-12-18 requested Infernal Step addition
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [ccs: 100 Max Rage Infernal Step / Eviscerate](https://www.youtube.com/watch?v=JWXCjJbsnFY) | 2026-12-18 | Already cataloged | Requested addition under Duelist → Master at Arms. Verified creator video: Oro’s Sacrifice on Set I for clear, physical Eviscerate on II for burst, and Eroding Sands Sandblast on III. Separate from Phylaris’s Sandblast-first mapper and FGKorbyn21’s guide. |
