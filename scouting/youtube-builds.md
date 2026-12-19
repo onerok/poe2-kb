@@ -154,3 +154,10 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Ruetoo: Auto-Banners Tactician full guide](https://www.youtube.com/watch?v=1AR4DbG89w0) | 2026-12-17 | Recommend | Verified 1.0 creator transcript: [4:09](https://www.youtube.com/watch?v=1AR4DbG89w0&t=249s) covers Enduring Legacy with War, Defiance and Dread; [7:14](https://www.youtube.com/watch?v=1AR4DbG89w0&t=434s) explains Inspiring Leader resistance scaling. [Skadoosh's Sandblast Master at Arms](https://mobalytics.gg/poe-2/profile/skadoosh/builds/sand-disk-master-at-arms#changelog) uses a separate two-banner version (War and Defiance). Treat as transferable tech, not a Phylaris build update. |
+
+## 2026-12-18 dagger endgame follow-ups
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [ZiggyD: Dagger Assassin with Sandblast Impale extraction](https://www.youtube.com/watch?v=hwgFRur4V4Q) | 2026-12-16 | Recommend | Endgame tech: Shadow Assault applies Impales via the Assassin coin; sword-set Sandblast uses Excision and Eroding Sands to extract and break Armour. [Endgame skill notes](https://poebuilds.app/builds/dagger-shadow-levelling-ziggyd/#skills). The separate application/extraction roles transfer; the coin does not. Not the earlier trap leveling variant. |
+| [FastAF: Explosive Whirling Blades Chayula](https://www.youtube.com/watch?v=g_7L_zWQ2E8) | 2026-12-18 | Watchlist | Expensive, positioning-sensitive 1.0 showcase. The [creator guide](https://mobalytics.gg/poe-2/builds/fastaf-explosive-chayula-blades) gives Shroud → Eclipse → point-blank Whirling Blades but prose and gem panel diverge on Ricochet tier. Not a gearing recommendation. |
