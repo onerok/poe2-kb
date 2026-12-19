@@ -1,0 +1,25 @@
+<small>Conquerors of Wraeclast / Path of Exile 2 · 1.0 · Trade league</small>
+
+# Expensive: High-Hit Eviscerate Sword
+
+For a high-tier base, controlled hybrid attempts and a full suffix finish.
+
+[All sword budgets](physical-swords.md)
+
+## Starting item and materials
+
+**Starting item:** An uncorrupted, unfractured **magic two-handed sword** with a strong natural local **% increased Physical Damage** prefix, no flat physical prefix or essence-crafted mod, and preferably one disposable suffix. Shop for the exact Greatsword or Tyrant Blade you want to equip.
+
+**Materials:** Greater Essence of Abrasion, Astrid's Creativity, Omen of Dextral Crystallisation, Perfect Essence of Battle, Omen of Sinistral Necromancy and Ancient Jawbone per attempt, regular Exalted Orbs, Whetstones, Artificer's Orbs and an Iron Rune. As needed: Dextral Exaltation, Greater Exaltation, Abyssal Echoes, or Omen of Light plus Annulment. Optional suffix mark: Bloodvial of Komaki or the appropriate weapon Forgemark.
+
+## Step by step
+
+1. **Buy the base and use Greater Essence of Abrasion.** cArn starts from roughly 150% or better in his example. Abrasion makes the sword rare and adds flat physical without removing the original line. A premium version of this recipe pays for the first prefix and hunts the **hybrid** roll in the third. Don't start with flat or hybrid alone and budget as though high pure % physical will reveal easily. Compare the finished trade alternative before buying.
+2. **Set a cap and decide what hybrid is good enough.** With two good physical prefixes and one open, use **Sinistral Necromancy + Ancient Jawbone** if its price makes sense. Ancient has a **minimum modifier level of 40**, not a guaranteed tier or a guaranteed hybrid. If paying for **Omen of Abyssal Echoes**, use it for one reroll of the reveal options **before choosing**. If you already accepted a dud and your one designated desecrated line is the only eligible one, **active Omen of Light + Orb of Annulment** removes that line; then you can desecrate the open prefix again. A plain Annul can remove one of your good rolls. When you hit your cap, stop paying for resets. Accept the best reveal and finish the rest with additive rolls, or buy the upgrade instead.
+3. **Secure +3 before rolling good suffixes.** Check for exactly one removable junk suffix. If you have none, use Dextral Exaltation with one regular Exalted Orb to add one. Add a socket if needed and socket Astrid's Creativity (equipment limit: one); otherwise the Abrasion craft already uses the crafted-mod allowance. Activate **Dextral Crystallisation** and confirm it's active; then apply **Perfect Essence of Battle**. The essence removes a suffix and adds **+3 to Level of all Attack Skills**. With one removable junk suffix, that's what it replaces. Don't use the essence on a valuable suffix you can't afford to lose. cArn used Perfect Battle **after** rolling attack speed and lost that speed on camera. Do the replacement first. Then fill both open suffixes. If the prefixes are full and you have two suffix openings, use two regular Exalts or one Exalt with **Omen of Greater Exaltation** if it makes sense for your budget. If you're saving a prefix for a planned reveal, use **Dextral Exaltation** to restrict the next Exalt to suffixes and come back to finish that prefix. Neither omen guarantees attack speed.
+4. **Only mark a line you are willing to lose permanently.** For a real Sandblast/Heavy Stun reason, **Bloodvial of Komaki** can replace one unwanted weapon suffix with a random Bloodmarked result. **Sanguine Iron** or **Sovereign Iron** can replace a selected normal line with a random fracture; the higher grade sets a higher minimum modifier level, not a target stat. If using two marks, apply both before reforging at Varric's bench; once fractured, you cannot add more Forgemarks. Leave your good damage, +3 and speed unmarked. If the sword already has the stats you want, skip this.
+5. **Check for 3 prefixes / 3 suffixes, then finish quality and sockets.** If anything is still open after your planned crafts, fill it with regular Exalts. Stop chasing perfect tiers, not filling slots. Add quality and use an Iron Rune in the other socket. Do quality and the intended sockets before any corruption. The default is **leave it uncorrupted**. For two equipped physical swords on the same setup, don't price both around Astrid: buy the second with the actual level or damage rolls you need and no conflicting socket-bound limit.
+
+[cArn: base selection, 0:13](https://www.youtube.com/watch?v=kojdIeVmnG8&t=13s) · [Perfect Battle removes attack speed, 3:37](https://www.youtube.com/watch?v=kojdIeVmnG8&t=217s) · [FGKorbyn21: marks, 13:13](https://www.youtube.com/watch?v=wafCJ84cEL0&t=793s) · [Ancient Jawbone](https://poe2db.tw/us/Ancient_Jawbone) · [Abyssal Echoes](https://poe2db.tw/us/Omen_of_Abyssal_Echoes) · [Omen of Light](https://poe2db.tw/us/Omen_of_Light) · [Bloodmarks](https://poe2db.tw/us/Bloodmarks) · [Forgemarks](https://poe2db.tw/us/Forgemarks)
+
+[All sword budgets](physical-swords.md) · [League Crafting](league-crafting.md)

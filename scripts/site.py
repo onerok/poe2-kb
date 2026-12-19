@@ -27,9 +27,15 @@ crafting_guides = {
         "and a high-end hybrid finish.",
     ),
 }
+crafting_recipes = {
+    "physical-swords-cheap": "Cheap: Two Guaranteed Physical Prefixes",
+    "physical-swords-mid": "Mid: Two Physical Prefixes and +3 Attack Skills",
+    "physical-swords-expensive": "Expensive: High-Hit Eviscerate Sword",
+}
+crafting_articles = {**{slug: title for slug, (title, _) in crafting_guides.items()}, **crafting_recipes}
 crafting_pages = {
     crafting_root / "league-crafting.md": "crafting.html",
-    **{crafting_root / f"{slug}.md": f"crafting-{slug}.html" for slug in crafting_guides},
+    **{crafting_root / f"{slug}.md": f"crafting-{slug}.html" for slug in crafting_articles},
 }
 icons = dict(
     captainlance9="MonkBreachWalk",
@@ -535,7 +541,7 @@ crafting_doc.h1.insert_after(BeautifulSoup(
     "html.parser",
 ))
 article("crafting.html", "League Crafting", crafting_doc, "Crafting")
-for slug, (title, _) in crafting_guides.items():
+for slug, title in crafting_articles.items():
     guide = crafting_root / f"{slug}.md"
     article(crafting_pages[guide], title, render(guide.read_text(), guide), "Crafting")
 atlas = root / "atlas/1.0/suggested-atlas.md"
