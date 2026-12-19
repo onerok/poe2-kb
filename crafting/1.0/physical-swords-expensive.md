@@ -10,6 +10,8 @@ For a high-tier base, controlled hybrid attempts and a full suffix finish.
 
 **Starting item:** An uncorrupted, unfractured **magic two-handed sword** with a strong natural local **% increased Physical Damage** prefix, no flat physical prefix or essence-crafted mod, and preferably one disposable suffix. Shop for the exact Greatsword or Tyrant Blade you want to equip.
 
+**Check item level before buying:** For a natural T1 hybrid physical/accuracy roll (Dictator's), use **item level 81+**. If you are shopping for native T1 pure % physical (Merciless), use **82+**. These are item levels, not equip levels. An Ancient Jawbone's modifier-level floor does not unlock an ineligible tier. [1.0 sword modifier levels](https://pathofmuffins.com/items/class/two-hand-sword).
+
 **Materials:** Greater Essence of Abrasion, Astrid's Creativity, Omen of Dextral Crystallisation, Perfect Essence of Battle, Omen of Sinistral Necromancy and Ancient Jawbone per attempt, regular Exalted Orbs, Whetstones, Artificer's Orbs and an Iron Rune. As needed: Dextral Exaltation, Greater Exaltation, Abyssal Echoes, or Omen of Light plus Annulment. Optional suffix mark: Bloodvial of Komaki or the appropriate weapon Forgemark.
 
 ## Step by step
