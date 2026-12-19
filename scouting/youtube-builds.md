@@ -181,3 +181,9 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [Lexyu: Elemental Lich trigger update](https://www.youtube.com/watch?v=x8sW7PsY-NY) | 2026-12-17 | Watchlist | 1.0 Ice Nova and Snap Cast on Elemental Ailment update; exact links and setup changes not verified. |
 | [Lexyu: Winter’s Bite Ice Nova testing](https://www.youtube.com/watch?v=K2SBANzKIps) | 2026-12-16 | Watchlist | Creator tests Winter’s Bite and Blueflame Bracers on Chronomancer and Lich. No recommendation on the interaction until exact mechanics are checked. |
 | [CaptainLance: Chaos Daggers week-one update](https://www.youtube.com/watch?v=JxOu0RJJbfM) | — | Watchlist | Follow-up from the [creator’s existing Chayula guide](https://mobalytics.gg/poe-2/builds/chaos-dagger-chayula-shade-master); exact video claims and upload date not verified. |
+
+## 2026-12-19 requested Titan addition
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Mordy: Stealth Sunder Titan](https://www.youtube.com/watch?v=jt0RX_KNwDk) | 2026-12-15 | Already cataloged | Requested 1.0 Warrior → Titan reference. Verified a distinct Shroud Shade–echo Sunder build with Blood Price and Atalui’s Bloodletting, the fixed creator PoB, and the BonkusBonke character profile. No local planner archive. |

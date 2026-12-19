@@ -183,5 +183,82 @@
         "title": "Passives and weapon-set trees"
       }
     ]
+  },
+  {
+    "slug": "mordy-stealth-sunder-titan",
+    "title": "Stealth Sunder Titan",
+    "aliases": [
+      "BonkusBonke",
+      "Life-cost Sunder",
+      "Shroud Sunder",
+      "Blood Price",
+      "Atalui’s Bloodletting",
+      "Giant’s Blood"
+    ],
+    "player": "Mordy",
+    "class": "Warrior",
+    "ascendancy": "Titan",
+    "patch": "1.0",
+    "published": "2026-12-15",
+    "stage": "Endgame mapping and bossing",
+    "video_title": "Stealth Sunder Titan is giga broken | Build Showcase PoE2 1.0 Conquest",
+    "video": "https://www.youtube.com/watch?v=jt0RX_KNwDk",
+    "profile": "https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Laurinp-2514/BonkusBonke",
+    "character": "BonkusBonke",
+    "planner": "https://poe.ninja/poe2/pob/2e152",
+    "guide": "https://www.reddit.com/r/pathofexile2builds/comments/1yluhsz/stealth_sunder_titan_build_showcase_poe2_10/",
+    "summary": "A physical mace Titan that uses dagger Shroud for travel and to leave a Shade. The Shade echoes the ambushing Sunder and aims independently. Blood Price and Atalui’s Bloodletting turn the Life cost of attacking into physical damage.",
+    "notes": [
+      "Mordy demonstrates Shroud into Sunder at 4:45. His setup uses a dagger for Shroud and a mace for the slam. If the Shade does not echo, his first check is that Shroud is enabled on both weapon sets. He uses Giant’s Blood to run a two-handed mace with a shield on the damage set.",
+      "The fixed level 96 PoB links Sunder to Atalui’s Bloodletting, Fist of War III, Rageforged II, Brutality II and Heavy Swing. Its Shroud links are Cooldown Recovery II, Rapid Attacks II, Rage III and Resilient Shades II. Treat this as the video’s snapshot; the latest BonkusBonke profile can change.",
+      "Blood Price supplies Blood Magic and adds flat physical based on Life cost; Atalui’s adds extra physical damage. The showcased Sunder costs about 520 Life per use in the creator’s example, so secure real physical attack leech before copying it. Mageblood is part of the high-end footage, not a requirement. The video shows an earlier mana-based rare-gear variant and discusses the non-Mageblood option at the end.",
+      "For single targets he discusses Armour Breaker before Sunder and demos Forge Hammer or Earthshatter for boss damage. Don’t read the clear footage as a claim that a lone boss will refill Shroud as often as packs do."
+    ],
+    "chapters": [
+      {
+        "seconds": 0,
+        "title": "Delirium Abyss mapping showcase"
+      },
+      {
+        "seconds": 110,
+        "title": "Forge Hammer map boss"
+      },
+      {
+        "seconds": 240,
+        "title": "Conquest boss"
+      },
+      {
+        "seconds": 285,
+        "title": "Shroud into Sunder and weapon sets"
+      },
+      {
+        "seconds": 409,
+        "title": "Life-cost damage setup"
+      },
+      {
+        "seconds": 475,
+        "title": "Gear and Life leech"
+      },
+      {
+        "seconds": 720,
+        "title": "Jewels"
+      },
+      {
+        "seconds": 958,
+        "title": "Passive tree"
+      },
+      {
+        "seconds": 1015,
+        "title": "Gems"
+      },
+      {
+        "seconds": 1210,
+        "title": "Single-target rotation"
+      },
+      {
+        "seconds": 1250,
+        "title": "Earlier variants and lower-budget notes"
+      }
+    ]
   }
 ]
