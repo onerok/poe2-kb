@@ -6,6 +6,56 @@ For a finished +3 sword with two protected physical rolls and one optional hybri
 
 [All sword budgets](physical-swords.md)
 
+## Workflow visual
+
+<figure class="craft-flow" aria-labelledby="mid-sword-flow-caption">
+<figcaption id="mid-sword-flow-caption">Follow one sword through the craft. The boxes show the affixes <strong>after</strong> each step. Gold marks the roll you just added.</figcaption>
+<ol class="flow-steps" role="list">
+<li class="flow-step">
+  <span class="flow-number" aria-hidden="true">01</span>
+  <div class="flow-action"><small>Magic base</small><h3>Start with % physical</h3>
+    <p>Buy a magic two-handed sword with local % physical and one disposable suffix. No flat physical prefix yet.</p>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-replace">Junk</li></ul></div></div>
+</li>
+<li class="flow-step">
+  <span class="flow-number" aria-hidden="true">02</span>
+  <div class="flow-action"><small>Add · Magic → Rare</small><h3>Greater Essence of Abrasion</h3>
+    <p>Adds flat physical. If you started without a suffix, add one with a regular Exalt + Dextral Exaltation; stop if it rolls something you want to keep.</p>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li><li class="flow-slot flow-added">Flat phys</li><li class="flow-slot flow-open">Open</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-replace">Junk</li><li class="flow-slot flow-open">Open</li><li class="flow-slot flow-open">Open</li></ul></div></div>
+</li>
+<li class="flow-step">
+  <span class="flow-number" aria-hidden="true">03</span>
+  <div class="flow-action"><small>Socket · Affixes unchanged</small><h3>Astrid’s Creativity</h3>
+    <p>Put it in an empty socket so the sword can hold both essence-crafted mods. This step does not spend a prefix or suffix.</p>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li><li class="flow-slot flow-kept">Flat phys</li><li class="flow-slot flow-open">Open</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-replace">Junk</li><li class="flow-slot flow-open">Open</li><li class="flow-slot flow-open">Open</li></ul></div></div>
+</li>
+<li class="flow-step flow-swap">
+  <span class="flow-number" aria-hidden="true">04</span>
+  <div class="flow-action"><small>Replace one suffix</small><h3>Dextral Crystallisation + Perfect Battle</h3>
+    <p>Activate the omen first. With exactly one removable junk suffix, the essence replaces it with +3 to all Attack Skills. Both physical prefixes stay.</p>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li><li class="flow-slot flow-kept">Flat phys</li><li class="flow-slot flow-open">Open</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-added">+3 Attack</li><li class="flow-slot flow-open">Open</li><li class="flow-slot flow-open">Open</li></ul></div></div>
+</li>
+<li class="flow-step">
+  <span class="flow-number" aria-hidden="true">05</span>
+  <div class="flow-action"><small>Optional · Last prefix</small><h3>Try hybrid physical, or skip</h3>
+    <dl class="flow-options"><div><dt>Try</dt><dd>Activate Sinistral Necromancy, use a Preserved Jawbone, then reveal. Hybrid is not guaranteed.</dd></div><div><dt>Skip</dt><dd>Leave the prefix open for an Exalt in the next step.</dd></div></dl>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li><li class="flow-slot flow-kept">Flat phys</li><li class="flow-slot flow-choice">Reveal / Open</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-kept">+3 Attack</li><li class="flow-slot flow-open">Open</li><li class="flow-slot flow-open">Open</li></ul></div></div>
+</li>
+<li class="flow-step">
+  <span class="flow-number" aria-hidden="true">06</span>
+  <div class="flow-action"><small>Add · 3 prefixes / 3 suffixes</small><h3>Fill every remaining slot</h3>
+    <p>Regular Exalts add random affixes without removing any. Finish quality and put an Iron Rune in the other socket.</p>
+  </div>
+  <div class="flow-affixes"><div class="flow-lane"><span>Prefixes</span><ul><li class="flow-slot flow-kept">% phys</li><li class="flow-slot flow-kept">Flat phys</li><li class="flow-slot flow-filled">Filled</li></ul></div><div class="flow-lane"><span>Suffixes</span><ul><li class="flow-slot flow-kept">+3 Attack</li><li class="flow-slot flow-filled">Filled</li><li class="flow-slot flow-filled">Filled</li></ul></div></div>
+</li>
+</ol>
+</figure>
+
 ## Price estimate: about 4.5–6.5 Divines on a 2–3 Divine base
 
 **Price check: Dec. 19, 2026 · Softcore Conquerors of Wraeclast.** Materials use rounded [Currency Exchange rates](https://poe2economy.com/economy/conquerors-of-wraeclast/exchange/) (~275–280 Exalted or ~19–20 Chaos per Divine). Sword-base figures are dated examples from creator footage, not current listings or completed sales unless noted.

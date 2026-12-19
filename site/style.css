@@ -110,3 +110,32 @@ article blockquote{margin:24px 0;padding:4px 18px;border-left:3px solid var(--go
 .build-tag{display:inline-block;margin-top:6px;padding:1px 7px;border:1px solid #715b41;border-radius:4px;color:var(--gold);font-size:12px}
 
 article img[src="atlas-core-route.svg"]{display:block;width:100%;max-width:516px;height:auto;margin:12px 0 16px}
+
+/* Crafting flow: the slot states belong to the item after the action. */
+.craft-flow{margin:0 0 24px}
+.craft-flow figcaption{margin-bottom:16px;font-size:.94rem}
+.craft-flow .flow-steps,.craft-flow .flow-lane ul{margin:0;padding:0;list-style:none}
+.craft-flow .flow-steps{display:grid;gap:16px}
+.craft-flow .flow-step{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(11rem,.82fr);column-gap:14px;align-items:start;margin:0;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.craft-flow .flow-step:not(:last-child)::after{content:"";position:absolute;left:27px;top:100%;height:16px;border-left:1px solid #826b47}
+.craft-flow .flow-swap{border-color:#997745;background:#241f20}
+.craft-flow .flow-number{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;border:1px solid #826b47;color:var(--gold);font:700 11px/1 system-ui}
+.craft-flow .flow-action small{letter-spacing:.09em}
+.craft-flow .flow-action h3{font:650 16px/1.3 system-ui;margin:3px 0 5px;text-wrap:initial}
+.craft-flow .flow-action p,.craft-flow .flow-options{margin:0;font-size:.88rem;line-height:1.45}
+.craft-flow .flow-options div{margin-top:5px}
+.craft-flow .flow-options dt{display:inline;color:var(--gold);font-weight:650}
+.craft-flow .flow-options dd{display:inline;margin:0 0 0 5px}
+.craft-flow .flow-affixes{display:grid;gap:6px}
+.craft-flow .flow-lane>span{display:block;font-size:.72rem;font-weight:650;color:var(--text);margin-bottom:3px}
+.craft-flow .flow-lane ul{display:flex;flex-wrap:wrap;gap:4px}
+.craft-flow .flow-slot{font-size:.72rem;line-height:1.25;padding:4px 6px;border:1px solid #535162;border-radius:4px;margin:0;background:#22222c;color:var(--text)}
+.craft-flow .flow-open{border-style:dashed;background:transparent;color:var(--dim)}
+.craft-flow .flow-replace{border-color:#935f54;background:#352423;color:#ffceba}
+.craft-flow .flow-added{border-color:#a3824d;background:#41311b;color:#ffdf9f}
+.craft-flow .flow-choice{border-style:dashed;border-color:#958057;color:var(--gold)}
+.craft-flow .flow-filled{border-color:#637e6c;background:#22332c;color:#cce4d4}
+@media(max-width:760px){
+  .craft-flow .flow-step{grid-template-columns:auto minmax(0,1fr);row-gap:10px}
+  .craft-flow .flow-affixes{grid-column:2}
+}
