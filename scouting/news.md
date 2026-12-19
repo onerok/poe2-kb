@@ -15,4 +15,4 @@ Track useful official changes and community discoveries shared in the daily brie
 
 ## 2026-12-19
 
-- [Meginord’s Girdle game text](https://poe2db.tw/us/Meginords_Girdle): The 1.0 version grants 10 Glory per second during a Life Flask effect. That can help charge an inactive Shock and Awe without a shock or kill; it does not let that skill refill while its buff is active. Check for the mod on the actual belt; a Divine cannot add it to an older copy.
+- [Meginord’s Girdle game text](https://poe2db.tw/us/Meginords_Girdle): The 1.0 version grants 10 Glory per second if you have used a Life Flask in the past four seconds, per the current item text. The original patch notes described it as during the flask effect; this timing has not been independently tested in the client. That can help charge an inactive Shock and Awe without a shock or kill; it does not let that skill refill while its buff is active. Check for the mod on the actual belt; a Divine cannot add it to an older copy.
