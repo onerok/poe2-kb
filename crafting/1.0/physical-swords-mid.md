@@ -18,6 +18,8 @@ For a finished +3 sword with two protected physical rolls and one optional hybri
 | Abrasion, regular Exalts, quality, sockets and one Greater Iron Rune | **Up to ~0.2 Div** on this budget finish. If the base has no suffix, add **~1 Chaos** for Dextral Exaltation. |
 | Optional: one Preserved Jawbone + Sinistral Necromancy | **Add ~0.3–0.4 Div.** You're buying one prefix reveal, not a guaranteed hybrid. |
 
+**Video cross-check:** [Diztoh reports about 4 Div invested at 1:20](https://www.youtube.com/watch?v=2mrbDno6WT8&t=80s), just after getting Astrid's Creativity for about 20 Chaos and **before** he adds Perfect Battle and finishes the affixes. That is a checkpoint, not the final total. [Kondyss reports roughly 7 Div on his two-essence example](https://www.youtube.com/watch?v=X5k3MpD6wro&t=376s), which includes his different base and finishing choices.
+
 **Materials alone: ~2.3–3 Div** before the optional reveal. The **~4.5–6.5 Div** band covers the pictured class of base with the six-affix finish, allowing for the optional cheap reveal toward the upper end. Don't budget an Omen of Light reset here. If you choose a 6 Div base instead, expect **~8.3–9.5 Div** all-in; compare to a finished +3 sword first.
 
 [Essences](https://poe2economy.com/economy/conquerors-of-wraeclast/essences/) · [Runes](https://poe2economy.com/economy/conquerors-of-wraeclast/runes/) · [Omens](https://poe2economy.com/economy/conquerors-of-wraeclast/omens/) · [Jawbones](https://poe2economy.com/economy/conquerors-of-wraeclast/abyssal-bones/)
