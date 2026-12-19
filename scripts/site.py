@@ -21,6 +21,10 @@ out = root / "dist"
 repo = "https://github.com/onerok/poe2-kb"
 crafting_root = root / "crafting/1.0"
 crafting_guides = {
+    "melee-gloves": (
+        "+2 Melee Skill Gloves",
+        "Campaign Sanguar Thread upgrade, endgame Life finish, and +2 with attack speed.",
+    ),
     "physical-swords": (
         "Physical Two-Handed Swords",
         "Three budgets, from two physical prefixes to +3 Attack Skills "
@@ -28,6 +32,9 @@ crafting_guides = {
     ),
 }
 crafting_recipes = {
+    "melee-gloves-cheap": "Cheap: Upgrade +1 Melee to +2",
+    "melee-gloves-mid": "Mid: Endgame +2 Melee and Guaranteed Life",
+    "melee-gloves-expensive": "Expensive: +2 Melee and Attack Speed",
     "physical-swords-cheap": "Cheap: Two Guaranteed Physical Prefixes",
     "physical-swords-mid": "Mid: Two Physical Prefixes and +3 Attack Skills",
     "physical-swords-expensive": "Expensive: High-Hit Eviscerate Sword",

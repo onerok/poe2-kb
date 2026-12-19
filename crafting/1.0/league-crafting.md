@@ -17,7 +17,7 @@ League materials come from [castle treasuries](https://pathofexile2.com/communit
 
 | What you want | Weapon or quiver | Armour or belt | Ring or amulet |
 | --- | --- | --- | --- |
-| Improve the **same** mod by one tier · item level ≤35 | Crimson Copper | Crimson Leather | Crimson Silver |
+| Improve the **same** mod by one tier · item level ≤35 | Sanguar Resin | Sanguar Thread | Sanguar Oil |
 | Replace a mod with a random fracture · item level ≤64 | Crimson Iron | Scarlet Hide | Vermilion Gold |
 | Replace it · minimum **modifier** level 35 | Sanguine Iron | Incurable Hide | Auric Gold |
 | Replace it · minimum **modifier** level 50 | Sovereign Iron | Undying Hide | Eternal Gold |
@@ -32,7 +32,7 @@ League materials come from [castle treasuries](https://pathofexile2.com/communit
 
 ## Dagger: upgrade or replace?
 
-- **Leveling dagger with a good damage roll and item level 35 or lower:** Use **Crimson Copper** on an existing damage line that has a higher tier. This is the one that improves the **same** stat by one tier. Don't use Crimson Iron for this job.
+- **Leveling dagger with a good damage roll and item level 35 or lower:** Use **Sanguar Resin** (called Crimson Copper in older guides) on an existing damage line that has a higher tier. This is the one that improves the **same** stat by one tier. Don't use Crimson Iron for this job.
 - **Endgame dagger with good damage and a bad side stat:** Leave the damage, attack speed or crit lines you actually want unmarked. Consider **Sanguine Iron** for a disposable line on a spare dagger; compare the eligible pool and price before paying for **Sovereign Iron**. If the dagger is already your best weapon, I'd leave it alone. See [an in-game two-mark weapon example](https://www.youtube.com/watch?v=iBMfg-L-vyg).
 
 ## Bloodmarks: chase an exclusive mod
