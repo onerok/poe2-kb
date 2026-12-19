@@ -19,7 +19,7 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 
 ## League crafting
 
-[Conquerors of Wraeclast crafting guide](crafting/1.0/league-crafting.md): currency by slot, bench steps, and worked ring and dagger examples. Edit this guide to update the Crafting tab.
+[Conquerors of Wraeclast crafting guide](crafting/1.0/league-crafting.md): currency by slot, bench steps, and worked ring and dagger examples. See the [Physical Two-Handed Swords guide](crafting/1.0/physical-swords.md) and the [item guide format](crafting/README.md) for adding other gear.
 
 ## Atlas
 

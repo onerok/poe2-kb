@@ -19,6 +19,18 @@ root = Path(__file__).resolve().parents[1]
 src = root / "builds/1.0/chaula"
 out = root / "dist"
 repo = "https://github.com/onerok/poe2-kb"
+crafting_root = root / "crafting/1.0"
+crafting_guides = {
+    "physical-swords": (
+        "Physical Two-Handed Swords",
+        "Three budgets, from two physical prefixes to +3 Attack Skills "
+        "and a high-end hybrid finish.",
+    ),
+}
+crafting_pages = {
+    crafting_root / "league-crafting.md": "crafting.html",
+    **{crafting_root / f"{slug}.md": f"crafting-{slug}.html" for slug in crafting_guides},
+}
 icons = dict(
     captainlance9="MonkBreachWalk",
     kosx="MonkVoidIllusion",
@@ -79,6 +91,8 @@ def render(md, path):
             a["href"] = "downloads.html"
         elif dst == src / "README.md":
             a["href"] = "chayula.html"
+        elif dst in crafting_pages:
+            a["href"] = crafting_pages[dst]
         elif dst == root / "README.md":
             a["href"] = "index.html"
         else:
@@ -509,13 +523,21 @@ page(
 article(
     "downloads.html", "Downloads", render(downloads.read_text(), downloads), "Downloads"
 )
-crafting = root / "crafting/1.0/league-crafting.md"
-article(
-    "crafting.html",
-    "League Crafting",
-    render(crafting.read_text(), crafting),
-    "Crafting",
+crafting = crafting_root / "league-crafting.md"
+crafting_doc = render(crafting.read_text(), crafting)
+guide_links = "".join(
+    f'<li><a href="{crafting_pages[crafting_root / (slug + ".md")]}">'
+    f'{escape(title)}</a>: {escape(summary)}</li>'
+    for slug, (title, summary) in crafting_guides.items()
 )
+crafting_doc.h1.insert_after(BeautifulSoup(
+    f'<h2 id="item-guides">Item guides</h2><ul>{guide_links}</ul>',
+    "html.parser",
+))
+article("crafting.html", "League Crafting", crafting_doc, "Crafting")
+for slug, (title, _) in crafting_guides.items():
+    guide = crafting_root / f"{slug}.md"
+    article(crafting_pages[guide], title, render(guide.read_text(), guide), "Crafting")
 atlas = root / "atlas/1.0/suggested-atlas.md"
 article("atlas.html", "Suggested Atlas Setup", render(atlas.read_text(), atlas), "Atlas")
 pages = {
