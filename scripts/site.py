@@ -25,6 +25,10 @@ crafting_guides = {
         "+2 Melee Skill Gloves",
         "Campaign Sanguar Thread upgrade, endgame Life finish, and +2 with attack speed.",
     ),
+    "physical-daggers": (
+        "Budget Physical Dagger",
+        "Lolcohol’s two-prefix Forgemark route, with dated costs and video timestamps.",
+    ),
     "physical-swords": (
         "Physical Two-Handed Swords",
         "Three budgets, from two physical prefixes to +3 Attack Skills "
