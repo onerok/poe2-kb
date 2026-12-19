@@ -6,13 +6,13 @@
 
 This is for rare **two-handed physical swords** for Eviscerate, Sandblast, or similar attacks. It is not a recipe for Oro's Sacrifice, elemental swords, or Greentusk utility swaps.
 
-| Budget | Buy first | What you're paying for | What a finished sword has |
+| Budget | Buy first | Dec. 19 estimated spend | What a finished sword has |
 | --- | --- | --- | --- |
-| **[Cheap](physical-swords-cheap.md)** | One reasonably priced magic sword with local increased Physical Damage | One Greater Abrasion, basic finish | Two physical prefixes and all six affixes; finish with regular Exalts |
-| **[Mid](physical-swords-mid.md)** | Magic sword with that physical prefix and a disposable suffix | Greater Abrasion + Astrid's Creativity + Dextral Crystallisation + Perfect Battle | Two physical prefixes, +3 Attack Skills and all six affixes; try for hybrid before filling the last prefix |
-| **[Expensive](physical-swords-expensive.md)** | High-tier local physical prefix on the exact base you want, or price a finished sword first | Better base, focused hybrid rolls, then suffixes | Your budgeted damage and speed with all six affixes filled; not six perfect rolls |
+| **[Cheap](physical-swords-cheap.md)** | One reasonably priced magic sword with local increased Physical Damage | **20–60 Ex + base**; ~50–90 Ex all-in if you buy the base for 30 Ex | Two physical prefixes and all six affixes; finish with regular Exalts |
+| **[Mid](physical-swords-mid.md)** | Magic sword with that physical prefix and a disposable suffix | **~4.5–6.5 Div** on a 2–3 Div base; ~2.3–3 Div in core materials | Two physical prefixes, +3 Attack Skills and all six affixes; try for hybrid before filling the last prefix |
+| **[Expensive](physical-swords-expensive.md)** | High-tier local physical prefix on the exact base you want, or price a finished sword first | **~15–16 Div** on a 7 Div base; ~8–9 Div in materials. One accepted-roll reset adds ~15–18 Div | Your budgeted damage and speed with all six affixes filled; not six perfect rolls |
 
-Prices are relative, not live quotes. Diztoh's [Dec. 18 example](https://www.youtube.com/watch?v=2mrbDno6WT8&t=11s) started with a roughly 2–3 Divine base; cArn's [Dec. 18 example](https://www.youtube.com/watch?v=kojdIeVmnG8&t=13s) paid 7 Divines for the base alone. Compare **base + materials + allowed misses** to the current price of a finished sword with the stats you actually want.
+**Price check: Dec. 19, 2026 · Softcore Conquerors of Wraeclast.** Materials use rounded [Currency Exchange rates](https://poe2economy.com/economy/conquerors-of-wraeclast/exchange/) (~275–280 Exalted or ~19–20 Chaos per Divine). Sword-base figures are dated examples from creator footage, not current listings or completed sales unless noted. The expensive estimate buys one Ancient reveal, not a guaranteed T1 roll. Compare **base + materials + allowed misses** to the current price of a comparable finished sword. Each recipe has its own itemized budget.
 
 ## Pick the base and the rolls
 

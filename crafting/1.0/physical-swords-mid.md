@@ -6,6 +6,22 @@ For a finished +3 sword with two protected physical rolls and one optional hybri
 
 [All sword budgets](physical-swords.md)
 
+## Price estimate: about 4.5–6.5 Divines on a 2–3 Divine base
+
+**Price check: Dec. 19, 2026 · Softcore Conquerors of Wraeclast.** Materials use rounded [Currency Exchange rates](https://poe2economy.com/economy/conquerors-of-wraeclast/exchange/) (~275–280 Exalted or ~19–20 Chaos per Divine). Sword-base figures are dated examples from creator footage, not current listings or completed sales unless noted.
+
+| Buy | Budget |
+| --- | --- |
+| Magic sword with local % physical and a disposable suffix | **2–3 Div** in [Diztoh's Dec. 18 example](https://www.youtube.com/watch?v=2mrbDno6WT8&t=19s) for a T4 % physical starting roll. |
+| Astrid’s Creativity ×1 | **1.7–2.2 Div** |
+| Dextral Crystallisation + Perfect Battle ×1 each | **0.5–0.6 Div** together (~5.5–6 Chaos for the omen, ~4.5–5 Chaos for the essence). |
+| Abrasion, regular Exalts, quality, sockets and one Greater Iron Rune | **Up to ~0.2 Div** on this budget finish. If the base has no suffix, add **~1 Chaos** for Dextral Exaltation. |
+| Optional: one Preserved Jawbone + Sinistral Necromancy | **Add ~0.3–0.4 Div.** You're buying one prefix reveal, not a guaranteed hybrid. |
+
+**Materials alone: ~2.3–3 Div** before the optional reveal. The **~4.5–6.5 Div** band covers the pictured class of base with the six-affix finish, allowing for the optional cheap reveal toward the upper end. Don't budget an Omen of Light reset here. If you choose a 6 Div base instead, expect **~8.3–9.5 Div** all-in; compare to a finished +3 sword first.
+
+[Essences](https://poe2economy.com/economy/conquerors-of-wraeclast/essences/) · [Runes](https://poe2economy.com/economy/conquerors-of-wraeclast/runes/) · [Omens](https://poe2economy.com/economy/conquerors-of-wraeclast/omens/) · [Jawbones](https://poe2economy.com/economy/conquerors-of-wraeclast/abyssal-bones/)
+
 ## Starting item and materials
 
 **Starting item:** An uncorrupted, unfractured **magic two-handed sword** with natural local **% increased Physical Damage**. No flat physical prefix or essence-crafted mod. Prefer exactly one disposable suffix. Check the base's attributes and price before buying.

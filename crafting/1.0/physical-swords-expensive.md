@@ -6,6 +6,23 @@ For a high-tier base, controlled hybrid attempts and a full suffix finish.
 
 [All sword budgets](physical-swords.md)
 
+## Price estimate: about 15–16 Divines on a 7 Divine base
+
+**Price check: Dec. 19, 2026 · Softcore Conquerors of Wraeclast.** Materials use rounded [Currency Exchange rates](https://poe2economy.com/economy/conquerors-of-wraeclast/exchange/) (~275–280 Exalted or ~19–20 Chaos per Divine). Sword-base figures are dated examples from creator footage, not current listings or completed sales unless noted.
+
+| Buy | Budget |
+| --- | --- |
+| Premium magic sword | **7 Div** paid in [cArn's Dec. 18 T3 % physical example](https://www.youtube.com/watch?v=kojdIeVmnG8&t=21s). This is **not** a price quote for an item-level-82/T1 base. |
+| Guaranteed core and six-affix finish | **~2.3–3 Div**: Astrid **1.7–2.2**, Dextral Crystallisation + Perfect Battle **0.5–0.6**, plus Abrasion and regular Exalts, sockets, one Greater Iron Rune and quality. |
+| First Ancient Jawbone + Sinistral Necromancy | **~4.5–5.7 Div**: Jawbone ~4.25–5.35, omen ~0.3. |
+| Optional: Abyssal Echoes, before accepting | **Add ~2.4–2.7 Div** for one reroll of the displayed options. |
+| Optional: one accepted-roll reset and another Ancient reveal | **Add ~15–18 Div**, not just another Jawbone: Light was ~10–11.5 Div, Annulment ~0.25 Div, then another Jawbone + prefix omen. |
+| Optional: one suffix mark | **~0.8–1 Div** for Komaki or Sanguine Iron, or **~3.5–4.3 Div** for Sovereign Iron. A chosen line is replaced; no desired result guaranteed. |
+
+**Use your actual base price + ~8–9 Div** for one Ancient attempt and the finish. On a 7 Div base that's **~15–16 Div** before any Echo or mark, or **~30–34 Div** with one accepted-roll reset. That's a spending scenario, not odds of hitting T1. Price a comparable finished sword before the first reset. For two open suffixes, **two regular Exalts cost 2 Ex**; the Greater Exaltation omen alone was about **8 Ex**, so skip it here if you're only trying to save currency.
+
+[Runes](https://poe2economy.com/economy/conquerors-of-wraeclast/runes/) · [Essences](https://poe2economy.com/economy/conquerors-of-wraeclast/essences/) · [Omens](https://poe2economy.com/economy/conquerors-of-wraeclast/omens/) · [Jawbones](https://poe2economy.com/economy/conquerors-of-wraeclast/abyssal-bones/) · [Forgemarks](https://poe2economy.com/economy/conquerors-of-wraeclast/forgemarks/)
+
 ## Starting item and materials
 
 **Starting item:** An uncorrupted, unfractured **magic two-handed sword** with a strong natural local **% increased Physical Damage** prefix, no flat physical prefix or essence-crafted mod, and preferably one disposable suffix. Shop for the exact Greatsword or Tyrant Blade you want to equip.

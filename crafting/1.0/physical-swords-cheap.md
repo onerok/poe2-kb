@@ -6,6 +6,21 @@ For a cheap finished sword. No Astrid, Perfect Essence, Jawbone, or marks.
 
 [All sword budgets](physical-swords.md)
 
+## Price estimate: 20–60 Exalted plus the base
+
+**Price check: Dec. 19, 2026 · Softcore Conquerors of Wraeclast.** Materials use rounded [Currency Exchange rates](https://poe2economy.com/economy/conquerors-of-wraeclast/exchange/) (~275–280 Exalted or ~19–20 Chaos per Divine). Sword-base figures are dated examples from creator footage, not current listings or completed sales unless noted.
+
+| Buy | Budget |
+| --- | --- |
+| Eligible magic sword | **0 Ex** if you already have it. Add the actual asking price if you buy it. |
+| Greater Essence of Abrasion ×1 | **4–5 Ex** |
+| Regular Exalts to finish | **3–4 Ex**: after Abrasion, a two-mod magic base becomes a three-mod rare; a one-mod base becomes a two-mod rare. |
+| Quality, sockets and runes | **~12–50 Ex**: up to two Artificer's Orbs (~1 Ex each), two Greater Iron Runes (~5–6 Ex each), and up to 20 Whetstones (~2 Ex each) if starting at zero quality. Existing quality and sockets lower the spend. |
+
+**All-in example: ~50–90 Ex** if you buy a suitable magic sword for **30 Ex**. That's a shopping cap example, not a verified listing. In [FGKorbyn21’s Dec. 16 video](https://www.youtube.com/watch?v=wafCJ84cEL0&t=38s), his **white** bases were about 1–30 Ex, before rolling for a useful magic prefix. If you go that route, add the cost of every base that misses; ordinary Transmutes were cheap (roughly 50 for 1 Ex), but the bases aren't free. Compare against a finished six-mod sword before paying a premium for the magic base.
+
+[Essences](https://poe2economy.com/economy/conquerors-of-wraeclast/essences/) · [Runes](https://poe2economy.com/economy/conquerors-of-wraeclast/runes/) · [Whetstones and Artificer's Orbs](https://poe2economy.com/economy/conquerors-of-wraeclast/currency/)
+
 ## Starting item and materials
 
 **Starting item:** An uncorrupted, unfractured **magic two-handed sword** with natural local **% increased Physical Damage**, no flat physical prefix and no essence-crafted mod. Price a Greatsword and Tyrant Blade; either works.
