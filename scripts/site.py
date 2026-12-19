@@ -531,9 +531,22 @@ article(
 )
 crafting = crafting_root / "league-crafting.md"
 crafting_doc = render(crafting.read_text(), crafting)
+
+
+def crafting_guide_link(slug, title, summary):
+    page_url = crafting_pages[crafting_root / f"{slug}.md"]
+    recipe_links = []
+    for recipe_slug, recipe_title in crafting_recipes.items():
+        if recipe_slug.rpartition("-")[0] == slug:
+            recipe_url = crafting_pages[crafting_root / f"{recipe_slug}.md"]
+            label = recipe_title.partition(":")[0]
+            recipe_links.append(f'<li><a href="{recipe_url}">{escape(label)}</a></li>')
+    recipes = f'<ul>{"".join(recipe_links)}</ul>' if recipe_links else ""
+    return f'<li><a href="{page_url}">{escape(title)}</a>: {escape(summary)}{recipes}</li>'
+
+
 guide_links = "".join(
-    f'<li><a href="{crafting_pages[crafting_root / (slug + ".md")]}">'
-    f'{escape(title)}</a>: {escape(summary)}</li>'
+    crafting_guide_link(slug, title, summary)
     for slug, (title, summary) in crafting_guides.items()
 )
 crafting_doc.h1.insert_after(BeautifulSoup(
