@@ -167,3 +167,4 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [ccs: 100 Max Rage Infernal Step / Eviscerate](https://www.youtube.com/watch?v=JWXCjJbsnFY) | 2026-12-18 | Already cataloged | Requested addition under Duelist → Master at Arms. Verified creator video: Oro’s Sacrifice on Set I for clear, physical Eviscerate on II for burst, and Eroding Sands Sandblast on III. Separate from Phylaris’s Sandblast-first mapper and FGKorbyn21’s guide. |
+| [Moss GameDev: Infernal Step Master at Arms](https://www.youtube.com/watch?v=xMlM7kNu3fo) | 2026-12-16 | Watchlist | Separate 1.0 shield/block approach, not an update to ccs’s three-set build. Creator chapters cover [gloves and leech](https://www.youtube.com/watch?v=xMlM7kNu3fo&t=86s), Fire Resistance versus self-damage, and Life recovery. Exact support setup and isolated-target sustain are unverified. |
