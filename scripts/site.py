@@ -92,7 +92,12 @@ def render(md, path):
     )
     for a in doc.select("a[href]"):
         href = a["href"]
-        if urlsplit(href).scheme:
+        parsed = urlsplit(href)
+        if parsed.scheme:
+            continue
+        crafting_dst = (path.parent / parsed.path).resolve()
+        if crafting_dst in crafting_pages:
+            a["href"] = parsed._replace(path=crafting_pages[crafting_dst]).geturl()
             continue
         dst = (path.parent / href).resolve()
         if dst.suffix in (".xml", ".build"):
@@ -104,8 +109,6 @@ def render(md, path):
             a["href"] = "downloads.html"
         elif dst == src / "README.md":
             a["href"] = "chayula.html"
-        elif dst in crafting_pages:
-            a["href"] = crafting_pages[dst]
         elif dst == root / "README.md":
             a["href"] = "index.html"
         else:

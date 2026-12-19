@@ -32,14 +32,58 @@ For a finished +3 sword with two protected physical rolls and one optional hybri
 
 For a high-tier base, controlled hybrid attempts and a full suffix finish. [Open the expensive recipe](physical-swords-expensive.md).
 
-## How the videos differ
+## Related links
 
-| 1.0 creator guide | What to take from it |
-| --- | --- |
-| [Diztoh · Dec. 18](https://www.youtube.com/watch?v=2mrbDno6WT8) | Demonstrates the suffix-only Perfect Battle route and a cheap base. His hybrid reveal was low tier at [3:18](https://www.youtube.com/watch?v=2mrbDno6WT8&t=198s); budget for that outcome. |
-| [cArn · Dec. 18](https://www.youtube.com/watch?v=kojdIeVmnG8) | Start from local % physical for Eviscerate. At [5:29](https://www.youtube.com/watch?v=kojdIeVmnG8&t=329s) he explains why he wouldn't pay to chase that prefix from a flat/hybrid base. |
-| [FGKorbyn21 · Dec. 16](https://www.youtube.com/watch?v=wafCJ84cEL0) | Batch transmute/regal and inspect the results at each step. Useful if you have piles of bases, but the rolls and the later Bloodmark are not guarantees. |
-| [Kondyss · Dec. 16](https://www.youtube.com/watch?v=X5k3MpD6wro) | Shows a [cheaper rare-base gamble](https://www.youtube.com/watch?v=X5k3MpD6wro&t=74s) and a [two-essence route](https://www.youtube.com/watch?v=X5k3MpD6wro&t=220s). The rare-base shortcut is not this guide's default: it gives up control over the starting stats. |
-| [StarGazr44 · Dec. 18](https://www.youtube.com/watch?v=luO_XMIxVhQ) | Walks through Abrasion and Astrid, but the title's 600 pDPS is not a recipe guarantee. His own [results comparison](https://www.youtube.com/watch?v=luO_XMIxVhQ&t=702s) is roughly 595 versus 551 DPS. The controlled part is the essence mods, not the final DPS or Bloodmark. |
+The original PoE 2 1.0 videos behind the sword recipes. Each timestamp jumps straight to the relevant step. The creators' optional gambles aren't required to finish the site's recipes.
+
+### [FGKorbyn21: Batch-crafting physical swords](https://www.youtube.com/watch?v=wafCJ84cEL0)
+
+Shows how to turn a pile of cheap white bases into viable starts. The later Desecration and Bloodmark steps are optional gambles, not part of the cheap recipe.
+
+- [0:14](https://www.youtube.com/watch?v=wafCJ84cEL0&t=14s) choose and price bases
+- [1:27](https://www.youtube.com/watch?v=wafCJ84cEL0&t=87s) roll magic bases with Transmute/Augment
+- [2:24](https://www.youtube.com/watch?v=wafCJ84cEL0&t=144s) Regal the promising bases
+- [5:05](https://www.youtube.com/watch?v=wafCJ84cEL0&t=305s) Desecration
+- [10:02](https://www.youtube.com/watch?v=wafCJ84cEL0&t=602s) Perfect Battle
+- [13:13](https://www.youtube.com/watch?v=wafCJ84cEL0&t=793s) Forgemark and Bloodvial
+- [16:31](https://www.youtube.com/watch?v=wafCJ84cEL0&t=991s) sockets and quality
+
+### [Diztoh: Two-handed swords, step by step](https://www.youtube.com/watch?v=2mrbDno6WT8)
+
+Closest match for the mid-tier recipe: start with local % physical, add flat physical, then force +3 Attack Skills without sacrificing either prefix. The first hybrid reveal ends up low tier.
+
+- [0:19](https://www.youtube.com/watch?v=2mrbDno6WT8&t=19s) base and starting budget
+- [0:43](https://www.youtube.com/watch?v=2mrbDno6WT8&t=43s) Greater Abrasion
+- [1:20](https://www.youtube.com/watch?v=2mrbDno6WT8&t=80s) Astrid and spend so far
+- [1:39](https://www.youtube.com/watch?v=2mrbDno6WT8&t=99s) Dextral + Perfect Battle
+- [1:46](https://www.youtube.com/watch?v=2mrbDno6WT8&t=106s) prefix-only Desecration
+- [3:18](https://www.youtube.com/watch?v=2mrbDno6WT8&t=198s) low-tier hybrid reveal
+- [5:25](https://www.youtube.com/watch?v=2mrbDno6WT8&t=325s) finishing with a Greater Iron Rune
+
+### [Kondyss: Two ways to craft a +3 sword](https://www.youtube.com/watch?v=X5k3MpD6wro)
+
+Compares a cheaper rare-base gamble with a more controlled two-essence route. Use the second method as a cross-check for the mid-tier plan; the first is an alternative, not the cheap recipe on this site.
+
+- [1:14](https://www.youtube.com/watch?v=X5k3MpD6wro&t=74s) cheaper rare-base method
+- [3:40](https://www.youtube.com/watch?v=X5k3MpD6wro&t=220s) more controlled two-essence method
+- [6:16](https://www.youtube.com/watch?v=X5k3MpD6wro&t=376s) reported spend on the two-essence example
+- [6:27](https://www.youtube.com/watch?v=X5k3MpD6wro&t=387s) favorite trade search result
+
+### [StarGazr44: Budget +3 sword comparison](https://www.youtube.com/watch?v=luO_XMIxVhQ)
+
+Another Abrasion and Astrid walkthrough. Watch the comparison for the difference between forcing specific affixes and guaranteeing final DPS: the two examples finish around 595 and 551 DPS.
+
+- [11:42](https://www.youtube.com/watch?v=luO_XMIxVhQ&t=702s) compare the two finished swords
+
+### [cArn: Endgame Eviscerate sword](https://www.youtube.com/watch?v=kojdIeVmnG8)
+
+Builds around a strong local % physical prefix and shows the cost of this example. He fills suffixes before using Perfect Battle and loses attack speed; the site's controlled route does the +3 swap on the disposable suffix first.
+
+- [0:21](https://www.youtube.com/watch?v=kojdIeVmnG8&t=21s) base price and % physical target
+- [0:36](https://www.youtube.com/watch?v=kojdIeVmnG8&t=36s) Greater Abrasion then prefix Desecration
+- [1:44](https://www.youtube.com/watch?v=kojdIeVmnG8&t=104s) Astrid equip restriction
+- [3:52](https://www.youtube.com/watch?v=kojdIeVmnG8&t=232s) Perfect Battle removes attack speed
+- [5:05](https://www.youtube.com/watch?v=kojdIeVmnG8&t=305s) reported total cost
+- [5:29](https://www.youtube.com/watch?v=kojdIeVmnG8&t=329s) why he starts from % physical
 
 [Back to League Crafting](league-crafting.md)

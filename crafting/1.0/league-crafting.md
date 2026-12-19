@@ -33,7 +33,7 @@ League materials come from [castle treasuries](https://pathofexile2.com/communit
 ## Dagger: upgrade or replace?
 
 - **Leveling dagger with a good damage roll and item level 35 or lower:** Use **Sanguar Resin** (called Crimson Copper in older guides) on an existing damage line that has a higher tier. This is the one that improves the **same** stat by one tier. Don't use Crimson Iron for this job.
-- **Endgame dagger with good damage and a bad side stat:** Leave the damage, attack speed or crit lines you actually want unmarked. Consider **Sanguine Iron** for a disposable line on a spare dagger; compare the eligible pool and price before paying for **Sovereign Iron**. If the dagger is already your best weapon, I'd leave it alone. See [an in-game two-mark weapon example](https://www.youtube.com/watch?v=iBMfg-L-vyg).
+- **Endgame dagger with good damage and a bad side stat:** Leave the damage, attack speed or crit lines you actually want unmarked. Consider **Sanguine Iron** for a disposable line on a spare dagger; compare the eligible pool and price before paying for **Sovereign Iron**. If the dagger is already your best weapon, I'd leave it alone. See [Belton's Forgemark walkthrough](https://www.youtube.com/watch?v=IA2DFEFVfP4&t=0s).
 
 ## Bloodmarks: chase an exclusive mod
 
@@ -46,3 +46,16 @@ A Bloodvial trades one chosen **suffix** for a random, locked **Bloodforged** mo
 - **Chaos or Essence + Desecration loops:** The [original thread](https://www.reddit.com/r/PathOfExile2/comments/1ym8hqy/the_most_op_part_of_the_new_league_mechanic/) proposes leaving just one eligible, unfractured mod for later currency to replace. That's a community experiment, not a guaranteed recipe. A fracture doesn't free a slot. Check the exact currency, which side it can remove, and whether Desecration has room to add a mod. Don't aim for five fractures or spend expensive Omens before the initial fractures are worth keeping.
 
 *Mechanics checked against 1.0 tooltips and referenced gameplay on December 16, 2026. The examples are decision guides, not guaranteed outcomes.*
+
+## Related links
+
+### [Belton: Bloodmark crafting and modifier review](https://www.youtube.com/watch?v=IA2DFEFVfP4)
+
+Explains how Forgemarks and Bloodmarks differ and shows the modifier pools to check before committing a line. Start at the mechanic you plan to use rather than watching the entire build-tech discussion.
+
+- [0:00](https://www.youtube.com/watch?v=IA2DFEFVfP4&t=0s) Forgemark mechanics
+- [13:04](https://www.youtube.com/watch?v=IA2DFEFVfP4&t=784s) Bloodmark mechanics
+- [25:28](https://www.youtube.com/watch?v=IA2DFEFVfP4&t=1528s) weapon modifiers
+- [47:42](https://www.youtube.com/watch?v=IA2DFEFVfP4&t=2862s) in-game testing
+
+For item-specific walkthroughs, see the [five sword crafting videos](physical-swords.md#related-links).

@@ -91,3 +91,29 @@ For a finished +3 sword with two protected physical rolls and one optional hybri
 [Diztoh: Astrid and the suffix-only swap, 1:20](https://www.youtube.com/watch?v=2mrbDno6WT8&t=80s) · [Prefix desecration, 1:46](https://www.youtube.com/watch?v=2mrbDno6WT8&t=106s) · [Astrid's Creativity](https://poe2db.tw/us/Astrids_Creativity) · [Dextral Crystallisation](https://poe2db.tw/us/Omen_of_Dextral_Crystallisation) · [Perfect Battle game text](https://poe2db.tw/us/Essence)
 
 [All sword budgets](physical-swords.md) · [League Crafting](league-crafting.md)
+
+## Related links
+
+### [Diztoh: Two-handed swords, step by step](https://www.youtube.com/watch?v=2mrbDno6WT8)
+
+Closest match for the mid-tier recipe: start with local % physical, add flat physical, then force +3 Attack Skills without sacrificing either prefix. The first hybrid reveal ends up low tier.
+
+- [0:43](https://www.youtube.com/watch?v=2mrbDno6WT8&t=43s) Greater Abrasion
+- [1:39](https://www.youtube.com/watch?v=2mrbDno6WT8&t=99s) Dextral + Perfect Battle
+- [1:46](https://www.youtube.com/watch?v=2mrbDno6WT8&t=106s) prefix-only Desecration
+- [3:18](https://www.youtube.com/watch?v=2mrbDno6WT8&t=198s) low-tier hybrid reveal
+
+### [Kondyss: Two ways to craft a +3 sword](https://www.youtube.com/watch?v=X5k3MpD6wro)
+
+A second demonstration of the two-essence route, with a separate spend example.
+
+- [3:40](https://www.youtube.com/watch?v=X5k3MpD6wro&t=220s) more controlled two-essence method
+- [6:16](https://www.youtube.com/watch?v=X5k3MpD6wro&t=376s) reported spend on the two-essence example
+
+### [StarGazr44: Budget +3 sword comparison](https://www.youtube.com/watch?v=luO_XMIxVhQ)
+
+Another Abrasion and Astrid walkthrough. Watch the comparison for the difference between forcing specific affixes and guaranteeing final DPS: the two examples finish around 595 and 551 DPS.
+
+- [11:42](https://www.youtube.com/watch?v=luO_XMIxVhQ&t=702s) compare the two finished swords
+
+[See all five sword videos](physical-swords.md#related-links).

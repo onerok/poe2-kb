@@ -37,3 +37,21 @@ For a cheap finished sword. No Astrid, Perfect Essence, Jawbone, or marks.
 [Exalted Orb game text](https://poe2db.tw/us/Exalted_Orb) · [Greater Abrasion game text](https://poe2db.tw/us/Greater_Essence_of_Abrasion) · [cArn uses Abrasion, 0:35](https://www.youtube.com/watch?v=kojdIeVmnG8&t=35s) · [Greater Iron Rune](https://poe2db.tw/us/Greater_Iron_Rune)
 
 [All sword budgets](physical-swords.md) · [League Crafting](league-crafting.md)
+
+## Related links
+
+### [FGKorbyn21: Batch-crafting physical swords](https://www.youtube.com/watch?v=wafCJ84cEL0)
+
+Shows how to shop for cheap bases and roll them in batches. Use this if you can't find the magic starting base ready to buy.
+
+- [0:14](https://www.youtube.com/watch?v=wafCJ84cEL0&t=14s) choose and price bases
+- [1:27](https://www.youtube.com/watch?v=wafCJ84cEL0&t=87s) roll magic bases with Transmute/Augment
+- [2:24](https://www.youtube.com/watch?v=wafCJ84cEL0&t=144s) Regal the promising bases
+
+### [cArn: Endgame Eviscerate sword](https://www.youtube.com/watch?v=kojdIeVmnG8)
+
+Watch specifically for Greater Abrasion adding the flat physical prefix. The rest of cArn's craft is higher-budget.
+
+- [0:36](https://www.youtube.com/watch?v=kojdIeVmnG8&t=36s) Greater Abrasion then prefix Desecration
+
+[See all five sword videos](physical-swords.md#related-links).

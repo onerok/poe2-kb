@@ -42,6 +42,29 @@ For a high-tier base, controlled hybrid attempts and a full suffix finish.
 4. **Only mark a line you are willing to lose permanently.** For a real Sandblast/Heavy Stun reason, **Bloodvial of Komaki** can replace one unwanted weapon suffix with a random Bloodmarked result. **Sanguine Iron** or **Sovereign Iron** can replace a selected normal line with a random fracture; the higher grade sets a higher minimum modifier level, not a target stat. If using two marks, apply both before reforging at Varric's bench; once fractured, you cannot add more Forgemarks. Leave your good damage, +3 and speed unmarked. If the sword already has the stats you want, skip this.
 5. **Check for 3 prefixes / 3 suffixes, then finish quality and sockets.** If anything is still open after your planned crafts, fill it with regular Exalts. Stop chasing perfect tiers, not filling slots. Add quality and use an Iron Rune in the other socket. Do quality and the intended sockets before any corruption. The default is **leave it uncorrupted**. For two equipped physical swords on the same setup, don't price both around Astrid: buy the second with the actual level or damage rolls you need and no conflicting socket-bound limit.
 
-[cArn: base selection, 0:13](https://www.youtube.com/watch?v=kojdIeVmnG8&t=13s) · [Perfect Battle removes attack speed, 3:37](https://www.youtube.com/watch?v=kojdIeVmnG8&t=217s) · [FGKorbyn21: marks, 13:13](https://www.youtube.com/watch?v=wafCJ84cEL0&t=793s) · [Ancient Jawbone](https://poe2db.tw/us/Ancient_Jawbone) · [Abyssal Echoes](https://poe2db.tw/us/Omen_of_Abyssal_Echoes) · [Omen of Light](https://poe2db.tw/us/Omen_of_Light) · [Bloodmarks](https://poe2db.tw/us/Bloodmarks) · [Forgemarks](https://poe2db.tw/us/Forgemarks)
+[cArn: base selection, 0:13](https://www.youtube.com/watch?v=kojdIeVmnG8&t=13s) · [Perfect Battle removes attack speed, 3:52](https://www.youtube.com/watch?v=kojdIeVmnG8&t=232s) · [FGKorbyn21: marks, 13:13](https://www.youtube.com/watch?v=wafCJ84cEL0&t=793s) · [Ancient Jawbone](https://poe2db.tw/us/Ancient_Jawbone) · [Abyssal Echoes](https://poe2db.tw/us/Omen_of_Abyssal_Echoes) · [Omen of Light](https://poe2db.tw/us/Omen_of_Light) · [Bloodmarks](https://poe2db.tw/us/Bloodmarks) · [Forgemarks](https://poe2db.tw/us/Forgemarks)
 
 [All sword budgets](physical-swords.md) · [League Crafting](league-crafting.md)
+
+## Related links
+
+### [cArn: Endgame Eviscerate sword](https://www.youtube.com/watch?v=kojdIeVmnG8)
+
+Builds around a strong local % physical prefix and shows the cost of this example. He fills suffixes before using Perfect Battle and loses attack speed; the site's controlled route does the +3 swap on the disposable suffix first.
+
+- [0:21](https://www.youtube.com/watch?v=kojdIeVmnG8&t=21s) base price and % physical target
+- [0:36](https://www.youtube.com/watch?v=kojdIeVmnG8&t=36s) Greater Abrasion then prefix Desecration
+- [1:44](https://www.youtube.com/watch?v=kojdIeVmnG8&t=104s) Astrid equip restriction
+- [3:52](https://www.youtube.com/watch?v=kojdIeVmnG8&t=232s) Perfect Battle removes attack speed
+- [5:05](https://www.youtube.com/watch?v=kojdIeVmnG8&t=305s) reported total cost
+- [5:29](https://www.youtube.com/watch?v=kojdIeVmnG8&t=329s) why he starts from % physical
+
+### [FGKorbyn21: Batch-crafting physical swords](https://www.youtube.com/watch?v=wafCJ84cEL0)
+
+Useful for seeing Desecration, optional league suffix crafts, and the final quality/socket steps. His batch route is not the same recipe.
+
+- [5:05](https://www.youtube.com/watch?v=wafCJ84cEL0&t=305s) Desecration
+- [13:13](https://www.youtube.com/watch?v=wafCJ84cEL0&t=793s) Forgemark and Bloodvial
+- [16:31](https://www.youtube.com/watch?v=wafCJ84cEL0&t=991s) sockets and quality
+
+[See all five sword videos](physical-swords.md#related-links).
