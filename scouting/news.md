@@ -12,3 +12,7 @@ Track useful official changes and community discoveries shared in the daily brie
 - [Exile Nexus War Atlas](https://exilenexus.com/poe2/conquerors): Verified a populated live community tracker for Conquerors castles. Select the league and faction, shortlist with Frontline or Under 25%, and confirm siege eligibility in-game.
 - [Dreamcore’s Pale Sovereign’s Demand breakdown](https://www.youtube.com/watch?v=ZE4BTHOUKf8&t=608s) and [extracted jewel data](https://poe2db.tw/us/Pale_Sovereigns_Demand): Greater Assault Affinity grants +1 to all Attack Skill levels at seven equipped items with Attack-tagged modifiers. Count items, not individual modifier lines.
   - Follow-up, Dec. 18: [Players report](https://www.reddit.com/r/PathOfExile2/comments/1yn3khe/psa_pale_sovereigns_demand_bugged/) affinity bonuses sometimes disappearing after changing zones or swapping weapon sets. These reports do not confirm a Greater Assault-specific persistence issue. Check the effective Attack Skill level on the same weapon set before and after both actions. [Hotfix 8](https://pathofexile2.com/community/post/6360) addressed a separate equip-related instance crash, not these reported affinity issues.
+
+## 2026-12-19
+
+- [Meginord’s Girdle game text](https://poe2db.tw/us/Meginords_Girdle): The 1.0 version grants 10 Glory per second during a Life Flask effect. That can help charge an inactive Shock and Awe without a shock or kill; it does not let that skill refill while its buff is active. Check for the mod on the actual belt; a Divine cannot add it to an older copy.
