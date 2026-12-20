@@ -194,3 +194,17 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | --- | --- | --- | --- |
 | [Furikka: Oro’s Cold Infernal Step Chayula, Low-Life update](https://www.youtube.com/watch?v=Vs4sNj-6h8c) | 2026-12-14 (Japan) | Already cataloged | User-requested English guide. Verified the level 94 PoB: Coward’s Legacy, two Direstrike links and Morior crit defense. Cold sword variant, not a dagger or Decay build. |
 | [Furikka: Oro’s Cold Infernal Step Chayula, original](https://www.youtube.com/watch?v=jhEj-gs8z-I) | 2026-12-13 (Japan) | Already cataloged | Original mechanics video for the same guide; keep one build card. The linked planner represents the Low-Life update. |
+
+## 2026-12-20 morning sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Lazy Exile: budget Agnar Eviscerate Assassin](https://www.youtube.com/watch?v=qjxL_h0ah8o) | 2026-12-19 | Recommend | Budget update to the Agnar setup: level-9 sword, The Pandemonius instead of Rakiata’s Flow, and Coward’s Legacy with Execute III and Direstrike II. Creator reports approximately 5 Div from on-video purchases, not a price check. [Budget variant](https://mobalytics.gg/poe-2/profile/lazy-exile/builds/lazy-exile-agnar-assassin-eviscerate). |
+| [Peuget2: Whirling Blades Infiltrator endgame update](https://www.youtube.com/watch?v=VXUPbZOl1E4) | 2026-12-19 | Recommend | Substantive update to the same 1.0 Shadow build, not a new Chayula. Creator marks rotation at 1:35, Deflection at 2:10, Uhtred’s Chalice at 6:12, and Rain of Blades at 11:54; do not assume universal one-button bossing. |
+| [P4wnyhof: Galvanic Rounds Tactician level-90 update](https://www.youtube.com/watch?v=YHQqSDoTC3w) | 2026-12-19 | Recommend | [Creator planner](https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-crossbow-merc-is-nuts) confirms Galvanic Rounds for clear, Shockburst Shards on shocked rares and Projected Mirage detonating Stormblast Bolts for bosses. Under 10 Div is creator-reported. |
+| [FGKorbyn21: tankier, faster Eviscerate Duelist update](https://www.youtube.com/watch?v=A8xOPlTSO6I) | 2026-12-19 | Watchlist | Separate Eviscerate-first setup; creator shows defensive chest and helmet changes and Tear Through Reality for travel. No all-in cost or reason to drop Sandblast clear. |
+| [LuketheDuke: four-build 1.0 meta roundup](https://www.youtube.com/watch?v=zTOq52leSvc) | 2026-12-18 | Watchlist | Dec. 17 ladder summary overlaps catalog coverage, not four new builds. Skip trap references; low-button Cyclone example needs independent verification. |
+| [Pohx: Radiant Grief campaign Ritualist](https://www.youtube.com/watch?v=QMuopl1Aogk) | 2026-12-19 | Watchlist | [Creator guide](https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist) and video show a distinct campaign option; campaign footage alone is not an endgame benchmark. |
+| [Pohx: Exsanguinate Blood Mage final update](https://www.youtube.com/watch?v=CfpWUu6orgk) | 2026-12-18 | Watchlist | Creator confirms final update; exact gear and support changes not verified from the video description. |
+| [Gloomswarm Ritualist: Fellflight / Winter’s Bite concept](https://www.youtube.com/watch?v=Maza3tAMkhc) | 2026-12-18 | Watchlist | 1.0 concept from the creator’s video title; freeze setup and portability to Chayula not verified. |
+| [Gloomswarm Ritualist: mapping and Q&A](https://www.youtube.com/watch?v=IOq31y7Lqr0) | 2026-12-19 | Watchlist | Follow-up to the Gloomswarm concept, not a separate build; exact links and mechanics not verified. |
