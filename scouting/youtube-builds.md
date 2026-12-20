@@ -187,3 +187,10 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Mordy: Stealth Sunder Titan](https://www.youtube.com/watch?v=jt0RX_KNwDk) | 2026-12-15 | Already cataloged | Requested 1.0 Warrior → Titan reference. Verified a distinct Shroud Shade–echo Sunder build with Blood Price and Atalui’s Bloodletting, the fixed creator PoB, and the BonkusBonke character profile. No local planner archive. |
+
+## 2026-12-19 user submission: cold sword Chayula
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Furikka: Oro’s Cold Infernal Step Chayula, Low-Life update](https://www.youtube.com/watch?v=Vs4sNj-6h8c) | 2026-12-14 (Japan) | Already cataloged | User-requested English guide. Verified the level 94 PoB: Coward’s Legacy, two Direstrike links and Morior crit defense. Cold sword variant, not a dagger or Decay build. |
+| [Furikka: Oro’s Cold Infernal Step Chayula, original](https://www.youtube.com/watch?v=jhEj-gs8z-I) | 2026-12-13 (Japan) | Already cataloged | Original mechanics video for the same guide; keep one build card. The linked planner represents the Low-Life update. |

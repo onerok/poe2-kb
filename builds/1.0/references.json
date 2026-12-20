@@ -260,5 +260,40 @@
         "title": "Earlier variants and lower-budget notes"
       }
     ]
+  },
+  {
+    "slug": "furikka-oros-cold-infernal-step-chayula",
+    "title": "Oro’s Cold Infernal Step Chayula",
+    "aliases": [
+      "Cold Sword Flicker",
+      "Low-Life Flicker",
+      "Oro’s Sacrifice",
+      "FreezingStep",
+      "Blueflame Bracers",
+      "Coward’s Legacy",
+      "ふりっかーー"
+    ],
+    "player": "Furikka (ふりっかーー)",
+    "class": "Monk",
+    "ascendancy": "Acolyte of Chayula",
+    "patch": "1.0",
+    "published": "2026-12-14",
+    "stage": "Level 94 endgame · Low Life",
+    "video_title": "Oro’s Sacrifice Cold Sword Flicker: Low-Life Update (Japanese)",
+    "video": "https://www.youtube.com/watch?v=Vs4sNj-6h8c",
+    "guide": "https://www.youtube.com/watch?v=jhEj-gs8z-I",
+    "guide_label": "Creator’s original build video (Japanese)",
+    "planner": "https://poe.ninja/poe2/pob/2d891",
+    "character": "FreezingStep",
+    "summary": "Furikka’s 1.0 Chayula turns Oro’s Sacrifice into a cold teleporting sword build. The creator calls it Flicker, but the skill is Infernal Step, not Flicker Strike. The update adds Coward’s Legacy to count as on Low Life even at full Life, then scales attack damage with Direstrike and Killer Instinct.",
+    "notes": [
+      "Cold and ailments: Blueflame Bracers turn Oro’s base fire damage into cold and let cold hits contribute to Ignites. Embitter makes Infernal Step’s gained extra damage cold too, including the extra chaos damage from picked-up purple Chayula Flames. Cold hits Chill and build Freeze; Frostflame helps build Freeze on Ignited enemies. Use Blade Conduit’s Shocked Ground on sturdy targets to add Shock. The snapshot’s Yoke of Suffering gives 20% increased damage taken per elemental ailment type you apply; all four together give 80% increased damage taken from the amulet, not 80% more final DPS or guaranteed uptime.",
+      "Infernal Step links in the level 94 PoB: Execute III, Elemental Armament II, Close Combat II, Embitter, Concentrated Area. Use Infernal Step to move through packs; against tough targets, lay Blade Conduit and refresh Shock as needed. This is a two-handed sword setup, not the Weaving Cold dagger build.",
+      "The Low-Life update: Coward’s Legacy makes Low Life unconditional and curses you with Despair. Direstrike II is linked to Into the Breach (+40 base Spirit, 70% increased attack damage); Direstrike I is linked to The Hollow Mask’s Wildwood’s Gifts (+20 base Spirit, 50% increased attack damage). The linked buff has to be active. Killer Instinct supplies another 60% increased attack damage on Low Life. Pain Attunement gives 20% more damage for eight seconds only after an enemy hits you; Oro’s self-damage is not that trigger.",
+      "Crit defense: Pain Attunement also makes enemy crits against you carry 50% more critical damage bonus. To counter the extra damage, Furikka uses a specific Morior Invictus roll: 15% reduced critical damage bonus from enemy hits per filled socket × four, plus 50% from a Soul Core of Ticaba, for 110% reduced on the saved gear. The creator’s explanation assumes that reduction and Pain Attunement’s multiplier apply separately. Don’t buy a random Morior or treat the setup as immunity to enemy hits.",
+      "Mana sustain comes before the Low-Life swap. Start with Oro’s Sacrifice (level 54) and the 1.0 Blueflame Bracers (level 50), cap fire resistance, and test Eldritch Battery, Mind Over Matter and Mana Remnants. Infernal Step costs no mana to activate but deals 400 fire damage to you per Sacrificial Flame, up to 1,200 before mitigation at three stacks. That’s 300 at 75% fire resistance before other mitigation. Keep mana recovery available for lone bosses; test repeated uses before investing in the belt or chest.",
+      "Don’t copy every toggle at once. The linked PoB shows 129 total Spirit and −56 unreserved with its listed configuration, so the full buff list is not a playable reservation plan as shown. Start with Mana Remnants and Into the Breach, then check the in-game cost before adding Frostflame, Herald of Ice or either Direstrike link. No all-in budget or validated video chapter timings are available."
+    ],
+    "chapters": []
   }
 ]

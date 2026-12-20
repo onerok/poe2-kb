@@ -362,7 +362,10 @@ for entry in reference_entries:
     slug = entry["slug"]
     assert re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) and slug not in slugs, slug
     slugs.add(slug)
-    linked_sources = [("video", entry["video_title"]), ("guide", "Creator’s written guide")]
+    linked_sources = [
+        ("video", entry["video_title"]),
+        ("guide", entry.get("guide_label", "Creator’s written guide")),
+    ]
     if entry.get("planner"):
         linked_sources.append(("planner", "Creator’s PoB snapshot"))
     if entry.get("profile"):
@@ -416,6 +419,10 @@ for entry in reference_entries:
         stamps.add(stamp)
         link = escape(f"{entry['video']}&t={stamp}s")
         chapters.append(f'<li><a href="{link}">{stamp // 60}:{stamp % 60:02d} · {escape(chapter["title"])} ↗</a></li>')
+    chapter_section = (
+        f'<h2 id="video-chapters">Video chapters</h2><ul class="source-links">{"".join(chapters)}</ul>'
+        if chapters else ""
+    )
     comparison_source = src.parent / "comparisons" / f"{slug}.md"
     comparison = (
         str(render(comparison_source.read_text(), comparison_source))
@@ -445,7 +452,7 @@ for entry in reference_entries:
     <p>Guide video published <time datetime="{posted.isoformat()}">{posted:%B} {posted.day}, {posted.year}</time>.
     {planner_status}</p>
     <ul class="source-links">{links}</ul>
-    <h2 id="video-chapters">Video chapters</h2><ul class="source-links">{"".join(chapters)}</ul>"""
+    {chapter_section}"""
     article(build.url, f"{build.title} · {build.ascendancy}", BeautifulSoup(body, "html.parser"), "Builds")
 
 roundup_builds = []
