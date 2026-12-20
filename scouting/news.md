@@ -16,3 +16,7 @@ Track useful official changes and community discoveries shared in the daily brie
 ## 2026-12-19
 
 - [Meginord’s Girdle game text](https://poe2db.tw/us/Meginords_Girdle): The 1.0 version grants 10 Glory per second if you have used a Life Flask in the past four seconds, per the current item text. The original patch notes described it as during the flask effect; this timing has not been independently tested in the client. That can help charge an inactive Shock and Awe without a shock or kill; it does not let that skill refill while its buff is active. Check for the mod on the actual belt; a Divine cannot add it to an older copy.
+
+## 2026-12-20
+
+- [GGG 1.0.0c Hotfix 5](https://pathofexile2.com/en/community/post/15409): The latest verified hotfix, posted Dec. 17 Central (Dec. 18 UTC), sets a 1,800 minimum enemy army power in the endgame and stops Civil Contentment’s invading Citadel bosses respawning if the player dies while fighting the map boss.
