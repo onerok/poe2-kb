@@ -250,3 +250,10 @@ Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sand
 | [ds lily: Flame of Hope Deadeye](https://www.youtube.com/watch?v=n_x3VVNIO70) | — | Watchlist | Earlier baseline for the two-bow build family, not a new revision. |
 | [Phalanx Blade RF](https://www.youtube.com/watch?v=3PeVtwsICro) | — | Watchlist | Separate Sandblast Duelist; defensive changes unverified. |
 | [Volta Ice Shot](https://www.youtube.com/watch?v=OItXyoxc-Wg) | — | Watchlist | Same two-bow Flame of Hope family; no distinct update confirmed. |
+
+## 2026-12-21 Titan Earthshatter search
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Palsteron: Earthshatter Titan full build guide](https://www.youtube.com/watch?v=jQqzPKIVfio) | 2026-12-18 | Recommend | Earthshatter-first mace-and-shield endgame setup. Creator chapters cover T16 mapping at 7:18, gear at 12:41, and weapon swaps at 23:30. [Written guide](https://maxroll.gg/poe2/build-guides/earthshatter-titan-build-guide). T16 showcase is not pinnacle-boss evidence. |
+| [Carnarius: Patch 1.0 Completely Broke Earthshatter](https://www.youtube.com/watch?v=0FuYiVneKEA) | 2026-12-15 | Recommend | Sunder clears and Earthshatter handles burst. Use the [current creator planner](https://mobalytics.gg/poe-2/profile/carnarius/builds/the-behemoth-aftershock-armour-stacking-titan), not old Forge Hammer damage; 1.0.0b fixed its fissure aftershock calculation. Lower-budget, fire swap and Mageblood paths are separate variants. |
