@@ -21,3 +21,7 @@ Track useful official changes and community discoveries shared in the daily brie
 
 - [GGG 1.0.0c Hotfix 5](https://pathofexile2.com/en/community/post/15409): The latest verified hotfix, posted Dec. 17 Central (Dec. 18 UTC), sets a 1,800 minimum enemy army power in the endgame and stops Civil Contentment’s invading Citadel bosses respawning if the player dies while fighting the map boss.
 - [Repulsion level table](https://poe2db.tw/us/Repulsion) and [Peuget2’s 1.0 guide](https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter): Gem level 17 cannot curse enemies above level 78. Gem level 18 (character level 78 required) removes the cap. Check gem level if Repulsion does not apply through active Blasphemy in higher-level maps.
+
+## 2026-12-21
+
+- [MisoxShiru’s Amanamu test](https://www.youtube.com/watch?v=3OgR3Zv0zYw&t=654s): Regular six-mod T15s with Abyss tablets, not a Cleansed cluster. The creator counted 12 underground entries in 20 maps, six Kulemak’s Invitations and four Omens of Abyssal Echoes. Observed drop counts, not a timed net-income estimate.
