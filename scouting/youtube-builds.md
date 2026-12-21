@@ -6,7 +6,7 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 
 - Prioritize current-patch, playable builds or updates with a meaningful change to gearing, skills, passives, leveling, or gameplay. Follow the existing Chayula builds and explore other classes.
 - Skip builds that rely on traps, minions, or companions as their main engine. Keep the URL and reason. In a mixed roundup, assess chapters separately; skip excluded chapters without rejecting the rest. Older catalog entries are not changed by this policy.
-- Run a dedicated item-name and skill-name pass for active build interests before picking brief highlights. For Agnar, search both **Agnar** and **Fangs of Agnar** plus **Chayula**, **Eviscerate**, and **Sandblast**; check the [poe.ninja item leaderboard](https://poe.ninja/poe2/builds/conquerorsofwraeclast?items=Agnar) and creator-linked Reddit posts. Prioritize direct-hit Weaving Cold matches, and distinguish new material from already logged findings that have not yet been surfaced. A ladder snapshot is not a video or a guide.
+- Scout broadly across classes first, then cross-check active build interests by item and skill name before picking highlights. Rank all picks on evidence, novelty, and usefulness; no item or build gets a guaranteed slot. For Agnar, search both **Agnar** and **Fangs of Agnar** plus **Chayula**, **Eviscerate**, and **Sandblast**; check the [poe.ninja item leaderboard](https://poe.ninja/poe2/builds/conquerorsofwraeclast?items=Agnar) and creator-linked Reddit posts. Prioritize direct-hit Weaving Cold matches, and distinguish new material from already logged findings that have not yet been surfaced. A ladder snapshot is not a video or a guide.
 - Use one row per canonical YouTube video ID. Record every build-focused candidate evaluated, including skips, overlaps, and items needing verification. Update the same row when evidence changes. Use upload dates only when verified.
 - Decisions: **Recommend**, **Watchlist**, **Skip**, or **Already cataloged**. A recommendation isn't an instruction to publish a build. For a requested catalog addition, follow the [add-build skill](../.agents/skills/add-build/SKILL.md).
 
@@ -100,7 +100,7 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Peuget2: Low-life Whirling Blades Infiltrator](https://www.youtube.com/watch?v=gGR5h4JuZ_I) | 2026-12-17 | Recommend | Endgame update to the previously tracked Shadow starter. The [creator’s 1.0 guide](https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter) confirms the Coward’s Legacy low-life variant with armour break and explosions. Whirling Blades clears, but tough single targets still use Blade of Night and Eclipse. |
-| [ds lily: Instant Snipe Gemling](https://www.youtube.com/watch?v=lqDzhroNxLo) | 2026-12-17 | Watchlist | 1.0 guide with gear, gems and tree chapters; exact changes vs. the prior iteration not independently checked. |
+| [ds lily: Instant Snipe Gemling](https://www.youtube.com/watch?v=lqDzhroNxLo) | 2026-12-17 | Recommend | The [Dec. 21 written update](https://mobalytics.gg/poe-2/builds/instant-snipe-machine-gun-ds-lily) drops Cast on Dodge and documents how excess attack speed can spoil Snipe timing. About 2.5 APS is the creator's setup, not a universal cap. [1.0.0c](https://pathofexile2.com/community/post/12865/comment/17014) prevents copying returning projectiles. |
 | [xRoGeSx: Mana-stacking Infernalist](https://www.youtube.com/watch?v=ECjMF4dRNzY) | 2026-12-17 | Watchlist | Creator identifies mana stacking and the 1.0 ascendancy rework; main skill and planner not yet verified. |
 
 ## 2026-12-18 Perra roundup intake
@@ -236,3 +236,17 @@ Community reference: [Cold Chayula Eviscerate with Elevore and charm Guard](http
 | [Fangs of Agnar bleed: T15 mapping showcase](https://www.youtube.com/watch?v=llt5k_heZFI) | — | Watchlist | [Creator post and live character](https://www.reddit.com/r/pathofexile2builds/comments/1yp6eh1/bleed_fangs_of_agnar_uber_arbiter_of_ash_10/); distinct bleed setup using Fangs, not direct-hit cold/Weaving Cold or a full video guide. |
 
 Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sandblast](https://poe.ninja/poe2/profile/killuazoldiac-2985/conquerorsofwraeclast/character/SIXSEVEN_DARKMONK) is a ladder snapshot. [Alkaizer's Fangs of Agnar SSFHC progression](https://mobalytics.gg/poe-2/profile/alkaizerx/builds/1-0-alkaizer-s-master-at-arms-agnar-ssfhc) is a written guide with campaign-to-endgame snapshots, not a verified YouTube upload.
+
+## 2026-12-21 cross-class sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Pohx: Radiant Grief Ritualist T15 update](https://www.youtube.com/watch?v=j2FJi2NjP3k) | — | Recommend | Red Maps update, not the earlier campaign clip. [Creator guide](https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist) puts Elemental Focus on Blazing Glare so it does not override the main ignite; explains a Ruby Charm Guard setup with Fireflower and the need for sustain. Guard results are not independently verified. |
+| [Ignatius: Incinerate Chronomancer high-investment showcase](https://www.youtube.com/watch?v=5sg3xBanwjY) | — | Recommend | [Creator guide](https://mobalytics.gg/poe-2/builds/incinerate-frostflame-nova-oil-grenade-chronomancer) links this Giga variant and updates high-investment curse gearing on Dec. 21. Separate from the campaign and lower-budget routes. |
+| [Thunderous Impact Shade Assassin showcase](https://www.youtube.com/watch?v=Pewa1JS5Kac) | — | Watchlist | Community showcase; planner and rotation not verified. |
+| [Oil Grenade Gemling](https://www.youtube.com/watch?v=oMQi8EmZZg8) | — | Watchlist | Distinction from the existing leaderboard build unverified. |
+| [Incendiary Shot Gemling](https://www.youtube.com/watch?v=s4VSlOeDIx0) | — | Watchlist | Distinction from the existing leaderboard build unverified. |
+| [Infinite Loop Infiltrator](https://www.youtube.com/watch?v=R0Q60k2q1mc) | — | Watchlist | Retest against current patch before recommending; loop not verified. |
+| [ds lily: Flame of Hope Deadeye](https://www.youtube.com/watch?v=n_x3VVNIO70) | — | Watchlist | Earlier baseline for the two-bow build family, not a new revision. |
+| [Phalanx Blade RF](https://www.youtube.com/watch?v=3PeVtwsICro) | — | Watchlist | Separate Sandblast Duelist; defensive changes unverified. |
+| [Volta Ice Shot](https://www.youtube.com/watch?v=OItXyoxc-Wg) | — | Watchlist | Same two-bow Flame of Hope family; no distinct update confirmed. |
