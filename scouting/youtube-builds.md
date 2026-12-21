@@ -6,6 +6,7 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 
 - Prioritize current-patch, playable builds or updates with a meaningful change to gearing, skills, passives, leveling, or gameplay. Follow the existing Chayula builds and explore other classes.
 - Skip builds that rely on traps, minions, or companions as their main engine. Keep the URL and reason. In a mixed roundup, assess chapters separately; skip excluded chapters without rejecting the rest. Older catalog entries are not changed by this policy.
+- Run a dedicated item-name and skill-name pass for active build interests before picking brief highlights. For Agnar, search both **Agnar** and **Fangs of Agnar** plus **Chayula**, **Eviscerate**, and **Sandblast**; check the [poe.ninja item leaderboard](https://poe.ninja/poe2/builds/conquerorsofwraeclast?items=Agnar) and creator-linked Reddit posts. Prioritize direct-hit Weaving Cold matches, and distinguish new material from already logged findings that have not yet been surfaced. A ladder snapshot is not a video or a guide.
 - Use one row per canonical YouTube video ID. Record every build-focused candidate evaluated, including skips, overlaps, and items needing verification. Update the same row when evidence changes. Use upload dates only when verified.
 - Decisions: **Recommend**, **Watchlist**, **Skip**, or **Already cataloged**. A recommendation isn't an instruction to publish a build. For a requested catalog addition, follow the [add-build skill](../.agents/skills/add-build/SKILL.md).
 
@@ -224,3 +225,14 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [KKYU TUBE: Original budget Acolyte of Decay](https://www.youtube.com/watch?v=mlCVegY33dM) | — | Skip | Referenced as the original Decay-based budget build, not a direct-hit Weaving Cold alternative. |
 
 Community reference: [Cold Chayula Eviscerate with Elevore and charm Guard](https://www.reddit.com/r/pathofexile2builds/comments/1ypts9g/facetanking_t16_200_delirium_with_elevoreatziris/) is a player-tested defensive variant, not a new YouTube guide or evidence of one-shot protection.
+
+## 2026-12-21 Agnar backfill
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Lazy Exile: Agnar Eviscerate Assassin](https://www.youtube.com/watch?v=UA4H3ZtgynE) | — | Recommend | Original Agnar setup, distinct from the earlier Eclipse dagger starter. Same build family as the separately logged budget update. [Creator guide](https://mobalytics.gg/poe-2/profile/lazy-exile/builds/lazy-exile-agnar-assassin-eviscerate). |
+| [Cyclone / Sandblast Elemental Expression Invoker](https://www.youtube.com/watch?v=FWDZU9H0crQ) | — | Recommend | [Creator writeup](https://www.reddit.com/r/pathofexile2builds/comments/1ymsrkz/made_a_cyclone_invoker_cast_on_crit_that_plays/) plus linked planner: cold Agnar and Hinekora's Sight drive Elemental Expression; Cyclone and Sandblast are hit sources. Not a Chayula setup, and the creator flags fragility. |
+| [DanielitoChipito: Agnar Verglas crystal stacking](https://www.youtube.com/watch?v=uo4vVfxpER4) | — | Watchlist | [Creator post with PoB](https://www.reddit.com/r/pathofexile2builds/comments/1yofdtr/master_at_arms_agnar_crystal_stacking/): ongoing Master at Arms experiment scaling crystal life for Verglas, not a finished progression guide. |
+| [Fangs of Agnar bleed: T15 mapping showcase](https://www.youtube.com/watch?v=llt5k_heZFI) | — | Watchlist | [Creator post and live character](https://www.reddit.com/r/pathofexile2builds/comments/1yp6eh1/bleed_fangs_of_agnar_uber_arbiter_of_ash_10/); distinct bleed setup using Fangs, not direct-hit cold/Weaving Cold or a full video guide. |
+
+Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sandblast](https://poe.ninja/poe2/profile/killuazoldiac-2985/conquerorsofwraeclast/character/SIXSEVEN_DARKMONK) is a ladder snapshot. [Alkaizer's Fangs of Agnar SSFHC progression](https://mobalytics.gg/poe-2/profile/alkaizerx/builds/1-0-alkaizer-s-master-at-arms-agnar-ssfhc) is a written guide with campaign-to-endgame snapshots, not a verified YouTube upload.
