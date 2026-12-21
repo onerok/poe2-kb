@@ -262,3 +262,9 @@ Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sand
 | [Carnarius: Behemoth weapon stream](https://www.youtube.com/watch?v=j5QIxN93eNE) | — | Watchlist | Stream title indicates weapon work; no gear change or results verified. |
 | [Bajheera: Sunder / Earthshatter T16 Delirium Abyss stream](https://www.youtube.com/watch?v=f-Y6T7yPhwo) | 2026-12-20 | Watchlist | Alternate non-Expedition footage for a fire Titan hybrid. Not an audited damage, budget, or profit benchmark. |
 | [Bajheera: Titan slam swap explainer](https://www.youtube.com/watch?v=1e5nZjcU2TA) | 2026-12-17 | Watchlist | Details the Warbringer-to-Titan swap, Giant's Blood and dual two-handed maces. Distinct from the one-hand-and-shield Earthshatter build. |
+
+## 2026-12-21 submitted Phalanx comparison
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Phalanx: How To Play The Best Version Of Eviscerate](https://www.youtube.com/watch?v=xIKDZ0MnGt0) | 2026-12-20 | Recommend | Follow-up to Blade RF, not a separate new build or a verified upgrade over Zoomy. Video-linked snapshot uses Eroding Sands plus Armour Explosion on Sand of the Dunes, Meginord's Pride on Sword Slash for Sundered Armour after full break, and Atalui's Bloodletting on Eviscerate. Shared engine still includes Sandblast, Zerphi's Infamy, Shroud and Greentusk. Build chapter at 0:53, supports at 4:01, weapons at 6:09. Comparison is based on chapter metadata and build export, not a verified transcript or controlled damage test. |
