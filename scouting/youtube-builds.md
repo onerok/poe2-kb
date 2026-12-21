@@ -206,5 +206,21 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | [LuketheDuke: four-build 1.0 meta roundup](https://www.youtube.com/watch?v=zTOq52leSvc) | 2026-12-18 | Watchlist | Dec. 17 ladder summary overlaps catalog coverage, not four new builds. Skip trap references; low-button Cyclone example needs independent verification. |
 | [Pohx: Radiant Grief campaign Ritualist](https://www.youtube.com/watch?v=QMuopl1Aogk) | 2026-12-19 | Watchlist | [Creator guide](https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist) and video show a distinct campaign option; campaign footage alone is not an endgame benchmark. |
 | [Pohx: Exsanguinate Blood Mage final update](https://www.youtube.com/watch?v=CfpWUu6orgk) | 2026-12-18 | Watchlist | Creator confirms final update; exact gear and support changes not verified from the video description. |
-| [Gloomswarm Ritualist: Fellflight / Winter’s Bite concept](https://www.youtube.com/watch?v=Maza3tAMkhc) | 2026-12-18 | Watchlist | 1.0 concept from the creator’s video title; freeze setup and portability to Chayula not verified. |
+| [Gloomswarm Ritualist: Fellflight / Winter’s Bite concept](https://www.youtube.com/watch?v=Maza3tAMkhc) | 2026-12-18 | Watchlist | Creator’s December 20 written update confirms Fellflight, Pounce, Winter’s Bite and socketed Freezing Mark on the offhand; no Chayula compatibility established. |
 | [Gloomswarm Ritualist: mapping and Q&A](https://www.youtube.com/watch?v=IOq31y7Lqr0) | 2026-12-19 | Watchlist | Follow-up to the Gloomswarm concept, not a separate build; exact links and mechanics not verified. |
+
+## 2026-12-21 morning sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Big Ducks: Armour Buster Cyclone Master at Arms](https://www.youtube.com/watch?v=XG1VJgyi1_I) | — | Recommend | Endgame follow-up to Cyclone Knight; creator planner uses Sandblast to apply Fully Broken Armour, then Cyclone supplies damage. Upload date not verified. |
+| [Big Ducks: Echoing Cyclone Knight day-three update](https://www.youtube.com/watch?v=YbP_w2RM0KY) | — | Watchlist | Earlier Knight progression video, not the later Master at Arms variant. |
+| [Big Ducks: Cyclone league starter](https://www.youtube.com/watch?v=PyYF7Cci1fw) | — | Watchlist | Earlier leveling guide, not the endgame armour-break setup. |
+| [Dopamine Hunter: Ice Shot Chayula](https://www.youtube.com/watch?v=X6b96a1Plh8) | 2026-12-20 | Watchlist | Creator title and archived build identify a bow Chayula, not a dagger Freeze match. Detailed rotation not verified. |
+| [Chem: Permafrost Bolts and Fragmentation Rounds Tactician](https://www.youtube.com/watch?v=A1egevGairo) | — | Already cataloged | Same crossbow setup referenced in Perra’s roundup; not a confirmed new update. |
+| [Lexyu: Lavianga’s Spirit Ice Nova / Flameblast update](https://www.youtube.com/watch?v=SHH2DJxCrRU) | — | Recommend | December 18 1.0 planner update adds Lavianga’s Spirit mana tech, separate from the earlier Ice Nova/Snap video; exact upload date unconfirmed. |
+| [GhazzyTV: Wasp Spectre Infernalist update](https://www.youtube.com/watch?v=CMQKc594a20) | — | Skip | Spectres are the main damage engine. |
+| [CaptainLance9: Chaos Dagger Chayula Conquest stream](https://www.youtube.com/watch?v=QLAjuexaEyI) | — | Watchlist | Same linked Chaos Dagger guide; stream description is about Conquest, not a verified build revision. |
+| [KKYU TUBE: Original budget Acolyte of Decay](https://www.youtube.com/watch?v=mlCVegY33dM) | — | Skip | Referenced as the original Decay-based budget build, not a direct-hit Weaving Cold alternative. |
+
+Community reference: [Cold Chayula Eviscerate with Elevore and charm Guard](https://www.reddit.com/r/pathofexile2builds/comments/1ypts9g/facetanking_t16_200_delirium_with_elevoreatziris/) is a player-tested defensive variant, not a new YouTube guide or evidence of one-shot protection.
