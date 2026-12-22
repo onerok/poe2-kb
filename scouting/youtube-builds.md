@@ -268,3 +268,35 @@ Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sand
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [Phalanx: How To Play The Best Version Of Eviscerate](https://www.youtube.com/watch?v=xIKDZ0MnGt0) | 2026-12-20 | Recommend | Follow-up to Blade RF, not a separate new build or a verified upgrade over Zoomy. Video-linked snapshot uses Eroding Sands plus Armour Explosion on Sand of the Dunes, Meginord's Pride on Sword Slash for Sundered Armour after full break, and Atalui's Bloodletting on Eviscerate. Shared engine still includes Sandblast, Zerphi's Infamy, Shroud and Greentusk. Build chapter at 0:53, supports at 4:01, weapons at 6:09. Comparison is based on chapter metadata and build export, not a verified transcript or controlled damage test. |
+
+## 2026-12-22 morning sweep
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Lowepe: five starter/endgame builds](https://www.youtube.com/watch?v=kwNrquRfBLk) | 2026-12-21 | Watchlist | Roundup: Eviscerate and Whirling Blades overlap known coverage; Pillar Squire may rely on companion, exclude that chapter; Radiant Grief and Imminent Doom comparisons not distinct verified revisions. |
+| [Mordarim: twelve endgame picks](https://www.youtube.com/watch?v=6tMT8WIhdh0) | 2026-12-20 | Watchlist | Roundup rather than twelve newly verified guides; exclude trap or minion chapters. |
+| [Fubgun: week-one meta roundup](https://www.youtube.com/watch?v=jt-5tFldjmo) | 2026-12-20 | Watchlist | Meta overview; Ice Shot and Oil Grenade overlap previously covered families. No new guide verified from roundup alone. |
+| [Nizar GG: Blackflame ignite crossbow](https://www.youtube.com/watch?v=LmimobDRWZE) | 2026-12-20 | Recommend | Endgame follow-up to leveling; Incendiary Shot, Rapid Shot and Oil Grenade. [Written guide](https://mobalytics.gg/poe-2/profile/nizar/builds/1-0-nizar-s-gemling-frost-ignite-ultra-fast-leveling-crossbow-build) updated Dec. 22; video sections at 1:03, 2:43, 8:56. No budget or boss time independently verified. |
+| [imortilize: Stormlord Duelist stream](https://www.youtube.com/watch?v=-R5OnVIgNco) | 2026-12-17 | Recommend | [Written guide](https://mobalytics.gg/poe-2/profile/imortilize/builds/1-0-stormlord-duelist-early-endgame-to-pinnacle) updated Dec. 21–22: active Charged Slash after Bloodied Blade with Thunderous Leap mobility; Arbiter variant adds defensive tree clusters, drops Conduit for Restraint. Stream is earlier, not footage of latest revision. |
+| [Drelvak: Charged Slash guide](https://www.youtube.com/watch?v=XWwigSLPyo4) | 2026-12-17 | Watchlist | Active clear, creator reports T15 without Greentusk; exact weapon not verified. |
+| [Drelvak: Charged Slash update](https://www.youtube.com/watch?v=aKUcki_o7kA) | — | Watchlist | Later snapshot includes 515 pDPS sword and Vampiric Sand Disks/Blood Pool; not proof of full performance on an unspecialized sword. |
+| [KaidGames2: three Chayula builds](https://www.youtube.com/watch?v=_mttoMcp2nw) | 2026-12-21 | Watchlist | Roundup title; exact skills and variants not verified. No new direct-hit Weaving Cold match established. |
+| [KaidGames2: Oil Barrage Martial Artist](https://www.youtube.com/watch?v=h6tqgss3tzA) | 2026-12-21 | Watchlist | Build identity from title only; trigger and gear requirements unverified. |
+| [KaidGames2: Poisonburst Arrow Pathfinder](https://www.youtube.com/watch?v=e9fIok8eoes) | 2026-12-21 | Watchlist | Distinct class from Poisonburst Chayula; rotation and variant unverified. |
+| [KaidGames2: Ice Strike Monk](https://www.youtube.com/watch?v=jTfBXft_Jws) | 2026-12-21 | Watchlist | Ascendancy and new tech not verified. |
+| [Dopamine Hunter: Minion Varashta](https://www.youtube.com/watch?v=k_Wd4RAtqtY) | 2026-12-22 | Skip | Minion-focused build. |
+| [Dopamine Hunter: Minion Army Infernalist](https://www.youtube.com/watch?v=xrIsX4RSkyI) | 2026-12-21 | Skip | Minion-focused build. |
+| [KaidGames2: Twister Spirit Walker](https://www.youtube.com/watch?v=s3SKJl2R-m8) | 2026-12-22 | Watchlist | Companion dependence not verified; no recommendation until checked. |
+| [KaidGames2: Wasp Witch](https://www.youtube.com/watch?v=JvojQkYv2qE) | 2026-12-22 | Skip | Minion Wasp build. |
+| [KaidGames2: twelve builds](https://www.youtube.com/watch?v=j9J9tuPL7zo) | 2026-12-21 | Watchlist | Roundup; exclude trap/minion/companion chapters; individual variants unverified. |
+| [Lolcohol: Whirling Blades stream](https://www.youtube.com/watch?v=U-S6Ko6VL4U) | 2026-12-22 | Watchlist | Live stream, not verified new build revision. |
+| [Tuadh: Spark Sorceress campaign](https://www.youtube.com/watch?v=jiCp0vnAyf4) | 2026-12-22 | Watchlist | Level 1 to maps; no verified new endgame changes. |
+| [KaidGames2: five Mercenary builds](https://www.youtube.com/watch?v=VS6Kz8bun6g) | 2026-12-20 | Watchlist | Roundup, individual variants unverified. |
+| [KaidGames2: week-one build rankings](https://www.youtube.com/watch?v=1ANMyS-Qbxo) | 2026-12-20 | Watchlist | Ranked overview, not new verified guides. |
+| [Truditoru: Remnant of Dogma spectre](https://www.youtube.com/watch?v=lKluiuNK77U) | 2026-12-22 | Skip | Spectre minion. |
+| [Truditoru: Preserved Warmaster spectre](https://www.youtube.com/watch?v=ow99Yp3SiTE) | 2026-12-22 | Skip | Spectre minion. |
+| [Truditoru: Gemling spectres SSF](https://www.youtube.com/watch?v=y-aUzfWtkTE) | 2026-12-21 | Skip | Minion stream. |
+| [SnooBAE85: Shadow Bells day two](https://www.youtube.com/watch?v=cCWydUAGcKg) | 2026-12-13 | Watchlist | Older progression; specific changes not verified. |
+| [MisoxShiru: five overlooked builds](https://www.youtube.com/watch?v=622_gJPLGnQ) | 2026-12-20 | Watchlist | Mixed roundup, chapters need verification before recommending. |
+| [MisoxShiru: three Shadow builds](https://www.youtube.com/watch?v=jplnvSz_ykc) | 2026-12-16 | Watchlist | Earlier roundup, variants need deduplication. |
+| [mas0ny1: Day 3 Sunder Master at Arms](https://www.youtube.com/watch?v=vsKyXU5LjEM) | 2026-12-16 | Recommend | Three-set Sunder clear and Earthshatter bossing, [exact external planner](https://app.solvedexile.com/b/bezy6c7). Detailed catalog publication not verified; separate from later high-end showcase. |
