@@ -25,3 +25,8 @@ Track useful official changes and community discoveries shared in the daily brie
 ## 2026-12-21
 
 - [MisoxShiru’s Amanamu test](https://www.youtube.com/watch?v=3OgR3Zv0zYw&t=654s): Regular six-mod T15s with Abyss tablets, not a Cleansed cluster. The creator counted 12 underground entries in 20 maps, six Kulemak’s Invitations and four Omens of Abyssal Echoes. Observed drop counts, not a timed net-income estimate.
+
+## 2026-12-22
+
+- [AnimePrincess +2 Projectile Gloves](https://www.youtube.com/watch?v=aeFtq-HEZyE&t=220s) and [written guide](https://mobalytics.gg/poe-2/profile/animeprincess/guides/2-projectile-gloves-crafting-guide-spark-ice-shot-and-lightning-arrow-poe-2-1-0): Kolr’s Hunt unlocks the +2 roll on ilvl 65+ gloves. With exactly four eligible modifiers a targeted fracture is one in four; at a dated 2.28 Div per orb, expected orb expenditure alone is 9.12 Div, before bases and finishing. Compare an equivalent pre-fractured base; not a verified profit strategy.
+- [Site of the Chosen free passive route](https://www.youtube.com/watch?v=dS2XAP8ZNew&t=62s): a reminder of the already-unlocked Martyr point, not a new patch. Traverse the accessible Site of the Chosen and click the Mote of the Martyr’s Power. It is a character passive point, not an Atlas passive.
