@@ -300,3 +300,22 @@ Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sand
 | [MisoxShiru: five overlooked builds](https://www.youtube.com/watch?v=622_gJPLGnQ) | 2026-12-20 | Watchlist | Mixed roundup, chapters need verification before recommending. |
 | [MisoxShiru: three Shadow builds](https://www.youtube.com/watch?v=jplnvSz_ykc) | 2026-12-16 | Watchlist | Earlier roundup, variants need deduplication. |
 | [mas0ny1: Day 3 Sunder Master at Arms](https://www.youtube.com/watch?v=vsKyXU5LjEM) | 2026-12-16 | Recommend | Three-set Sunder clear and Earthshatter bossing, [exact external planner](https://app.solvedexile.com/b/bezy6c7). Detailed catalog publication not verified; separate from later high-end showcase. |
+
+## Dec. 22 evening: targeted Chayula Eviscerate sweep
+
+| Video | Published | Decision | Notes |
+| --- | --- | --- | --- |
+| [Nerotox: dual Agnar Chayula Eviscerate](https://www.youtube.com/watch?v=4mEaUfehagc) | 2026-12-21 | Recommend | Level 96 archived planner uses Weaving Cold, Eviscerate and Herald of Ice; no Sandblast. [PoB](https://pobb.in/iBl_T4j5ubU_). Highly invested showcase; not a budget or pinnacle benchmark. |
+| [Wurps: Oro’s / Agnar Chayula](https://www.youtube.com/watch?v=Fb_mn_ZrJfg) | 2026-12-21 | Recommend | Distinct Freeze sword variant with Infernal Step and Eviscerate. [PoB](https://pobb.in/uEeNBg2mET-r). |
+| [GreatswordTV: Chaos Eviscerate Chayula](https://www.youtube.com/watch?v=ynQyc08cppE) | — | Recommend | [Creator guide](https://mobalytics.gg/poe-2/profile/bright-mask-g01l1m/builds/3a401559-e9be-4146-aede-154d9e12e835) verifies Benevolence for movement, Dark Blade, dual Greentusk and five variants; Makoto is budget option. |
+| [Tiger (타이거): Eviscerate Chayula boss showcase](https://www.youtube.com/watch?v=8Vw_16-VrC0) | — | Watchlist | Title and description confirm two weapon sets, main sword and dual Greentusk; links [PoB](https://pobb.in/Fqcto-ceU38X). Detailed export and showcase not reviewed. |
+| [Showy: Makoto Low-Life Eviscerate Chayula](https://www.youtube.com/watch?v=poygm0XaBPU) | — | Watchlist | Thai 1.0 build preview; gear and rotation require verification. |
+| [GigGyyy: HC Chayula Eviscerate Act 5](https://www.youtube.com/watch?v=BdTzcowmWF8) | — | Watchlist | Campaign boss showcase, not endgame evidence. |
+| [GigGyyy: HC Chayula Eviscerate Act 6](https://www.youtube.com/watch?v=KHXesakvLkg) | — | Watchlist | Campaign follow-up, same creator; not distinct build. |
+| [Off-Meta Michael: Agnar Chayula leveling](https://www.youtube.com/watch?v=8rZkktrvDlY) | 2026-12-22 | Watchlist | Livestream title confirms sword leveling; Eviscerate not verified. |
+| [GreatswordTV: Chayula Eviscerate stream](https://www.youtube.com/watch?v=HWGLxSqy-HE) | — | Watchlist | Recent companion stream to guide; no verified revision. |
+| [GreatswordTV: Chayula Gang stream](https://www.youtube.com/watch?v=QgfFQhLf--c) | — | Watchlist | Same creator and build family, no verified revision. |
+| [GreatswordTV: Chayula Gang earlier stream](https://www.youtube.com/watch?v=VI0Xa3e3ec8) | — | Watchlist | Same creator and build family, no verified revision. |
+| [GreatswordTV: Chayula Gang companion stream](https://www.youtube.com/watch?v=AueDhWrfEfo) | — | Watchlist | Same creator and build family, no verified revision. |
+| [New Chayula low-life Eviscerate short](https://www.youtube.com/watch?v=A9B6nYsgaTM) | — | Watchlist | Title only; creator and overlap uncertain. Not a distinct verified guide. |
+| [TheTrueRoss: Lightning Eviscerate Master at Arms](https://www.youtube.com/watch?v=MBt4j4MirSE) | 2026-12-22 | Watchlist | Full transcript and [planner](https://mobalytics.gg/poe-2/profile/fierce-dragon-etqkq8/builds/448f1ae4-8d2b-41e9-95fd-18f8a18c441c) confirm dual one-handed lightning swords, dual Greentusks, and thrown greatsword Conduit. No dedicated Shroud travel set; distinct from Chayula. |
