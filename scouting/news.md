@@ -30,3 +30,8 @@ Track useful official changes and community discoveries shared in the daily brie
 
 - [AnimePrincess +2 Projectile Gloves](https://www.youtube.com/watch?v=aeFtq-HEZyE&t=220s) and [written guide](https://mobalytics.gg/poe-2/profile/animeprincess/guides/2-projectile-gloves-crafting-guide-spark-ice-shot-and-lightning-arrow-poe-2-1-0): Kolr’s Hunt unlocks the +2 roll on ilvl 65+ gloves. With exactly four eligible modifiers a targeted fracture is one in four; at a dated 2.28 Div per orb, expected orb expenditure alone is 9.12 Div, before bases and finishing. Compare an equivalent pre-fractured base; not a verified profit strategy.
 - [Site of the Chosen free passive route](https://www.youtube.com/watch?v=dS2XAP8ZNew&t=62s): a reminder of the already-unlocked Martyr point, not a new patch. Traverse the accessible Site of the Chosen and click the Mote of the Martyr’s Power. It is a character passive point, not an Atlas passive.
+
+## 2026-12-23
+
+- [Natalia_GGG’s public reply](https://www.reddit.com/r/PathOfExile2/comments/1yqxeom/comment/19uix7qjbf15u/?context=10): next patch slated for Thursday NZ time (Dec. 23 05:00 through Dec. 24 05:00 Central). No deployed notes or release hour verified at 07:00 Central. Earlier planned Cyclone, Runeforge and Breach changes are not confirmed live.
+- [Bell Shrine Portal Twitch Drop](https://pathofexile2.com/en/news/995): 3 hours accumulated watch time in PoE 2 category on a linked account, campaign ends Dec. 26 10:59 UTC (04:59 Central). No subscription required for this portal.
