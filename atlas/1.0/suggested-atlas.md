@@ -176,6 +176,25 @@
 
 **The Quest Continues** has no choice to make: it gives Grand Expeditions +1 area level and lets them roll up to three modifiers. **Strategic Advantage** is a flex choice in Fubgun’s setup, not a requirement for the loot strategy. Use the [Expedition planner](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C7#5f85bc12-8746-45f9-b3a6-cbd55d07e03d-atlas-tree-1) for connecting nodes; the choices above are the ones that define this setup. [Fubgun’s Expedition-tree walkthrough, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s) · [Expedition node text](https://poe2db.tw/us/Expedition)
 
+## One-time Expedition Boons (1.0.1)
+
+You do not need a maximum-juice farming setup to pursue the character bonuses.
+
+1. Inspect Verisium Remnants in area level 78 or above, such as a T15 Grand Expedition. Look for **ten rune slots with Power already lit in the third slot**.
+2. Open Runeshape Combinations and select the desired Boon by name. The starting Power rune is different from the first rune of the finished recipe.
+3. Check the wave modifiers before placing explosives. Avoid carrying unnecessary difficult modifiers from earlier remnants into this fight. Complete the encounter, collect the quest item and use it.
+
+| Permanent reward | Bonus | First rune of completed recipe |
+| --- | --- | --- |
+| Uhtred's Boon | +10 maximum Spirit | Ward |
+| Vorana's Boon | +5% to all elemental resistances | Death |
+| Medved's Boon | 5% increased maximum Life and Mana | Rage |
+| Olroth's Boon | +1 weapon-set passive skill point | Oath |
+
+Each is a one-time reward per character, and the boon quest items cannot be traded. The same rare ten-slot remnant can offer tradable Aldur's Legacy instead; compare the current exchange price against the value of permanently improving the character before choosing. Do not reroll a ten-slot find while pursuing a boon. Logbook modifiers that guarantee seven or eight slots do not guarantee ten. No verified 1.0.1 drop rate or guaranteed route is available. For additional chances to find remnants, use Steady Development → Remnant and Expanding Territory → additional Verisium Remnant encounter.
+
+[Current remnant guide and scan cue](https://raidrelay.com/poe-2-grand-expedition-farming#permanent-bonuses-from-ten-slot-remnants) · [Level-78+ reward data](https://poe2db.tw/us/Runeshape_Combinations) · [Uhtred's Boon video](https://youtu.be/smiTwCn2S9Y?t=37)
+
 ## What changed in 1.0.0c
 
 **Desert Adept no longer doubles rare monster effectiveness or grants 20% monster toughness.** In Desert areas it now gives 15% increased chance for an additional Rare Monster in rare packs and 20% increased chance for Rare Monster modifiers. Don't use pre-patch Desert results to estimate returns. Fubgun discusses Desert and Forest, but hadn't tested Forest enough to rank it.
