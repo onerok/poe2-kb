@@ -123,6 +123,24 @@
 
 **Source and scope:** The 75 paid nodes come from Fubgun's December 15 filled mapping tree as transcribed by PoE Atlas Planner, cross-checked against the extracted **1.0.0c** Atlas graph and menu labels. The spend order and the six-mod/full-juice changes are this guide's recommendations, not a claim that Fubgun clicked each node in this order. His December 17 video explains the [Desert and Effectiveness choices at 5:22](https://www.youtube.com/watch?v=dhq32DLp5wM&t=322s). [GGG's 1.0 notes](https://pathofexile2.com/community/post/683/comment/1831) explain the 75-point budget and Fortress/quest rewards.
 
+## Alternative farm: stabilized Unstable Breaches
+
+**1.0.1 check, December 24.** This is a tablet and Breach-tree setup, separate from the Expedition route above. [Allie's original 1.0 guide](https://www.youtube.com/watch?v=SZzI6LFl0_w&t=193s) uses six-mod maps, one Wraeclast Besieged tablet and two rare Breach Tablets with extra stabilized rares. Stabilize and kill the rares, then sell or birth the resulting Wombgifts. The video's currency headline is not a measured net-profit rate.
+
+| Choice | What to select or buy |
+| --- | --- |
+| **Shape the Chains** | Rare-monster effectiveness (+30%, with a 20% pack-size penalty). For a separate density-focused trial, the alternative increases general Breach monster effectiveness by 20% and pack size by 15%. |
+| **Moment of Risk** | Two extra rares upon stabilization; on a six-mod map it also gives a 30% chance for a Wombgift to be one level higher, not extra Wombgift quantity. |
+| **Breeding Program** | Lavish Wombgifts for the currency-birth route. |
+| **Wraeclast Besieged** | Look for +5 extra stabilized rares, not +5 Hive waves. Compare against a cheaper +4 roll. The separate pack-size roll ranges from −20% to +10%. |
+| **Two rare Breach Tablets** | Seek +2 additional rares on stabilization on each, where available. |
+
+**Before buying:** Normalize tablet price by remaining uses (fresh tablets have ten). A +5 unique gives one extra rare per successful stabilization compared with +4, assuming the rest of your setup is unchanged. A +4 with more uses or a better pack-size roll can be a better purchase; no roll-matched live prices or profit premium are established. [Unique tablet data and trade link](https://poe2db.tw/us/Wraeclast_Besieged) · [Breach-tree node data](https://poe2db.tw/us/Breach)
+
+**City caveat:** History of the Precursors → the additional-tablet option gives a fourth slot but reduces explicit tablet modifier effect by 25%. Do not transfer rare counts from a three-tablet setup to that City variant without counting them in-game. Compare stabilized Breaches per map, rares per Breach, cost per map and clear time. [City Atlas node data](https://poe2db.tw/us/Atlas_passive_skill)
+
+**Profit checks:** Record raw currency, Wombgift or Genesis Tree proceeds, tablet costs per use, waystone costs and time separately. Avoid benchmarking against June or September footage merely because the surrounding guide has since been updated for 1.0.
+
 ## Start here: T15 Grand Expedition without max juice
 
 - Run six-mod Tier 15 waystones you can finish regularly. Use three **Irradiated Tablets** once you have the slots.
