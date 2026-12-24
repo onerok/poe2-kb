@@ -393,3 +393,11 @@ Community leads (not separate video entries):
 | --- | --- | --- | --- |
 | [Moxsy: post-patch Decay stacking Chayula](https://www.youtube.com/watch?v=Se8wFV7uvog) | 2026-12-23 | Watchlist | Creator chapters cover Winter's Bite change, damage scaling, dual chaos daggers and expensive speed/defensive variant; still Decay-based, not direct-hit Weaving Cold. |
 | [Moxsy: Decay stacking Chayula speed variant](https://www.youtube.com/watch?v=hUn_c_NrwxI) | 2026-12-22 | Watchlist | Earlier one-button Whirling Blades/Herald speed variant trades defenses for damage, superseded by post-patch update; not non-Decay Freeze. |
+
+### Agnar Runeforge cost check (Dec. 24)
+
+[Recipe and four outcomes](https://poe2db.tw/us/Agnar), with [Lazy Exile's explanation at 6:57](https://youtu.be/UA4H3ZtgynE?t=417), not a verified live execution. [Softcore exchange snapshot, 19:00 UTC](https://poe2mt.com/economy/conquerorsofwraeclast/verisium): 4,000 Verisium × 0.03 Ex ≈ 120 Ex; 30 Exceptional × 2.13 Ex = 63.9 Ex; one Olroth's Crest of the Sun = 23.2 Ex. About **207 Ex materials only**, before the uncorrupted sword. Input unit prices are rounded and fluctuate; check bulk order totals. [Listed gold fees](https://poe2db.tw/us/Currency_Exchange) imply 55,000 gold if buying the full recipe quantities (40,000 + 13,500 + 1,500); verify at order preview.
+
+Compare the exact finished variant, per-player-level cold damage roll and corruption status, not the generic Agnar price. Sand Disk bonus scales disks versus frozen targets, not Eviscerate hits. Cold/crit, attack speed, bleed and Sand Disk variants are mutually exclusive. No verified result odds or cold-roll preservation, so no expected-attempt estimate. If crafting and then buying after an unwanted outcome, account for its actual resale value against the consumed input cost.
+
+**Dual ordinary Agnar caveat:** [Giant's Blood](https://poe2db.tw/us/Giants_Blood) triples attribute requirements: ordinary Agnar goes from 14 Str/11 Dex to 42/33, whereas Runemastered Agnar goes from 94/52 to 282/156 before any reductions. Keep the plain sword for a low-requirement dual-wield setup until the equipment choice is final. This was Nerotox's rationale, not an argument against the Runeforged version in a single-sword setup.
