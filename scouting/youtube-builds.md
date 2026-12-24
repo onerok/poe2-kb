@@ -49,7 +49,7 @@ Looked beyond the last 24 hours for PoE 2 1.0 launch guides and updates.
 | --- | --- | --- |
 | [CaptainLance9](https://www.youtube.com/watch?v=9pqkwcbJM4w) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/captainlance9-chaos-tornados.md) |
 | [KOSX_01](https://www.youtube.com/watch?v=R--Y8BA2tBU) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/kosx-chaos-eclipse-wither.md) |
-| [MisoxShiru](https://www.youtube.com/watch?v=oTZWJe-7uKQ) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/misoxshiru-eclipse-shades.md) |
+| [MisoxShiru](https://www.youtube.com/watch?v=oTZWJe-7uKQ) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/misoxshiru-eclipse-shades.md). Dec. 24: [current creator guide](https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter) describes Shroud + Conceal before a boss, then Blade of Night and Shadow Extraction to recharge. [1.0.1](https://poe2db.tw/us/Version_1.0.1) improves level 20 Extraction backstab effectiveness from 281% to 374%, not the whole rotation. No Winter's Bite required for this loop; early campaign planner uses traps, so distinguish it from the endgame dagger setup. |
 | [Orhn](https://www.youtube.com/watch?v=2tVxLk-_j88) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/orhn-physical-crit-shades.md) |
 | [Firkz Gaming](https://www.youtube.com/watch?v=HwXekH2LFFU) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/firkz-triple-explosion.md) |
 | [Forefinger404](https://www.youtube.com/watch?v=hT40cxfp3MI) | Already cataloged | [Archived Chayula guide](../builds/1.0/chaula/guides/forefinger404-early-herald-of-chayula.md) |
@@ -382,3 +382,10 @@ Community leads (not separate video entries):
 
 - [Gladiator's Prowess / Eviscerate Duelist](https://www.reddit.com/r/pathofexile2builds/comments/1yr1an3/now_this_feels_like_melee_dual_1h_gladiators/): Prowess attack-led clearing, Eviscerate for tougher targets; supplementary Sandblast and Slicing Winds. Player report, no comparable timed test.
 - [Aspirantttt Cyclone](https://www.reddit.com/r/pathofexile2builds/comments/1yq19q1/20_div_in_one_map_juiced_grand_expedition_with_1/): Blind and Sand and Death, Sable's Edge, utility Sandblast; creator reports zero character rarity and ~700 Divines invested. High-roll Expedition, not a measured net-profit benchmark.
+
+### Additional Dec. 24 Chayula follow-ups
+
+| Video | Uploaded | Decision | Reason |
+| --- | --- | --- | --- |
+| [Moxsy: post-patch Decay stacking Chayula](https://www.youtube.com/watch?v=Se8wFV7uvog) | 2026-12-23 | Watchlist | Creator chapters cover Winter's Bite change, damage scaling, dual chaos daggers and expensive speed/defensive variant; still Decay-based, not direct-hit Weaving Cold. |
+| [Moxsy: Decay stacking Chayula speed variant](https://www.youtube.com/watch?v=hUn_c_NrwxI) | 2026-12-22 | Watchlist | Earlier one-button Whirling Blades/Herald speed variant trades defenses for damage, superseded by post-patch update; not non-Decay Freeze. |
