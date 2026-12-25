@@ -8,6 +8,18 @@ A staged campaign-to-maps route for players who want explicit Shade generation b
 
 [Import Mid–late endgame](../downloads/misoxshiru-eclipse-shades/06-mid-late-endgame.build) · [Video](https://www.youtube.com/watch?v=oTZWJe-7uKQ) · [Transcript](../misoxshiru-eclipse-shades.md)
 
+## Latest creator update · December 25, 2026
+
+[New video guide and showcase](https://www.youtube.com/watch?v=adTfugUpDHA) · [Updated Mobalytics planner](https://mobalytics.gg/poe-2/profile/misoxshiru/builds/1-0-perma-eclipse-shades-acolyte-of-chayula-league-starter)
+
+MisoxShiru now describes his Late Endgame variant as a finished level-96 character with approximately 5,600 Energy Shield and reports comfortable 200% Delirium mapping. Very durable enemies can still interrupt Darkness sustain. This is the creator's report, not a measured performance or budget comparison. The local exports and skill/gear tables below remain the December 16 archive, **not the new Late Endgame variant**. The new video description and written guide are available; playback, chapters and exact new export have not been verified.
+
+- **Boss opener:** use Sniper's Mark with [Quipolatl's Thesis](https://poe2db.tw/us/Quipolatls_Thesis) socketed in the helmet. An activated Mark generates half the maximum Glory of one randomly selected Glory skill. A follow-up critical hit activates Sniper's Mark; simply casting it does not. Misox reports a quick full-Glory combo, but one activated mark by itself does not guarantee all 100 Eclipse Glory, particularly with other Glory skills equipped. This does not prevent Eclipse's Darkness drain.
+- **Without the expensive socket:** use Shroud + Conceal before the boss spawns, then Blade of Night and Shadow Extraction; Grim Bargain can provide extra Glory from critical hits. The [Runefather's Alloy](https://poe2db.tw/us/The_Runefathers_Alloy) on a rare swap mace instead offers a 60–75% chance to preserve 40% of Glory when spending it. This is retention, not initial generation. The Alloy replaces an affix, so use a disposable base. Stacking and in-client timing have not been independently measured.
+- **Costs:** at Dec. 25 23:00 UTC, [Thesis](https://poe2economy.com/economy/conquerors-of-wraeclast/quipolatls-thesis/) was about 10.44 Div (volatile, 6.29–11.50 Div traded in the preceding 24h; socketing is irreversible and shares the one Ancient Augment limit); [Alloy](https://poe2economy.com/economy/conquerors-of-wraeclast/the-runefathers-alloy/) was about 39.25 Ex per application before mace bases or retries. Not a verified whole-build price.
+- **Mana and ascendancy:** the creator suggests Esh's Radiance for chaos Shock on the supported skill, then crits against Shocked targets to generate Mana Remnants. If mana is tight, lower +Melee levels rather than automatically copying expensive weapons. He prefers Archon of Chayula; Threads of Chaos is an alternative for Freeze/mana utility, but he advises skipping Dominion with it. This is not a verified dedicated Weaving Cold or non-Decay setup.
+- **Reliability note:** a [Dec. 25 community bug report](https://www.reddit.com/r/PathOfExile2/comments/1ys8w4w/eclipse_and_shadow_assault_bug_did_not_get_fix/) describes intermittent Shadow Assault failure under Eclipse. It does not establish that all characters are affected. Check actual rotation reliability before buying upgrades.
+
 ## How to play
 
 **Campaign** · [3:22](https://www.youtube.com/watch?v=oTZWJe-7uKQ&t=202s)
