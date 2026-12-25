@@ -358,7 +358,7 @@ Other references: [Level 91 Agnar Chayula with Weaving Cold, Eviscerate and Sand
 | Video | Uploaded | Decision | Reason |
 | --- | --- | --- | --- |
 | [albatrox18: Agnar Knight / Squire stream](https://www.youtube.com/watch?v=nY3ULlvFodU) | 2026-12-23 | Watchlist | Mixed sword and companion showcase; exact non-companion setup unverified. |
-| [Earthshatter Titan shield build](https://www.youtube.com/watch?v=t0gyvpEH2KY) | 2026-12-22 | Watchlist | Video description reports one-button shielded Earthshatter; exact planner not verified. |
+| [Earthshatter Titan shield build](https://www.youtube.com/watch?v=t0gyvpEH2KY) | 2026-12-22 | Watchlist | Video description reports one-button shielded Earthshatter; [Description-linked Mobalytics planner](https://mobalytics.gg/poe-2/profile/mobauser-hl9ebl/builds/255df291-bd14-407d-b241-e352a434ba8d) did not resolve during Dec. 25 check; configuration still unverified. |
 | [Kingdom Twelve: reworked Mercenary](https://www.youtube.com/watch?v=LAXZcSJz5aw) | 2026-12-23 | Watchlist | Creator title and patch section verified; exact new rotation and PoB not resolved. |
 | [Kingdom Twelve: Fragmenting Shockburst Shards patch update](https://www.youtube.com/watch?v=g1xnlCzm7yA) | — | Watchlist | Earlier 1.0.0c update; exact changed links not verified. |
 | [Kingdom Twelve: Shockburst Shards T15 update](https://www.youtube.com/watch?v=tlFSHPnC3O4) | 2026-12-18 | Watchlist | Earlier same-build T15 progression; not a distinct new guide. |
@@ -428,6 +428,7 @@ Compare the exact finished variant, per-player-level cold damage roll and corrup
 | [Slaydra: Rank 1 Oro Knight cost update](https://www.youtube.com/watch?v=-Xo-3dFmHd4) | 2026-12-24 | Watchlist | [Archive](https://www.poebuilds.cc/poe2/build/-Xo-3dFmHd4) verifies Infernal Step Oro's Sacrifice and Chernobog's Pillar; cost breakdown not accessible, rank title not independent performance measure. |
 | [snipzinha: Infernal Step Chayula T16 showcase](https://www.youtube.com/watch?v=6_ISjMKYWX8) | 2026-12-23 | Watchlist | [Archive](https://www.poebuilds.cc/poe2/build/6_ISjMKYWX8) confirms Infernal Step; 200% Delirium claim in title, rotation/cost not independently verified. |
 | [Bajheera: level 98 Sunder/Earthshatter Titan stream](https://www.youtube.com/watch?v=f1FODTSA4d0) | 2026-12-24 | Watchlist | Latest farming VOD; not a new standalone Earthshatter guide or verified new planner. |
+| [Bajheera: reported additional Sunder/Earthshatter stream](https://www.youtube.com/watch?v=BUFHiRYaA4I) | — | Watchlist | Reported Dec. 25 same-character farming VOD; video did not resolve on verification, no confirmed date, guide or meaningful change. |
 | [Bajheera: Sunder/Earthshatter Titan Mageblood stream](https://www.youtube.com/watch?v=i_f5B0f595g) | 2026-12-22 | Watchlist | Earlier progression stream of same Titan; Mageblood in title, not cheap build demonstration. |
 | [Bajheera: Sunder/Earthshatter Titan progression stream](https://www.youtube.com/watch?v=BJN0DaRD2q8) | — | Watchlist | Same character/progression, date and linked guide revision not verified. |
 | [KaidGames: Tested every 1.0 build roundup](https://www.youtube.com/watch?v=eC6AJowEd3o) | 2026-12-24 | Watchlist | Compilation across classes including Sunder/Earthshatter; exact individual configurations and exclusions not independently checked. Not a new build. |
