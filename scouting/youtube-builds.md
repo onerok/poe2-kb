@@ -435,3 +435,9 @@ Compare the exact finished variant, per-player-level cold damage roll and corrup
 | [Yuki streaming from Denmark: Witch minion league start](https://www.youtube.com/watch?v=gJKdMOtl6k8) | — | Skip | Minion starter; indexed upload date is future relative to this sweep, not confirmed. |
 
 Community scan: [Gas Arrow Assassin single-poison approach](https://www.reddit.com/r/pathofexile2builds/comments/1yrhdfg/poison_gas_arrow_assassin_just_1_poison_is_enough/) combines Doomfletch, Lethal Draw, Opportunity and Plague Finger. Community report; exact poison DPS and flask sustain not independently confirmed. No better verified Titan Earthshatter guide or direct-hit dagger Chayula match from this pass. Agnar leaderboard page returned no character rows in public search, so no updated ladder comparison claimed.
+
+## Dec. 25 additional watchlist
+
+| Video | Upload date | Decision | Notes |
+| --- | --- | --- | --- |
+| [UndeadHitman: Cull the Weak speed clearing](https://youtu.be/uy7gSHJ98Zg) | — | Watchlist | [Dec. 25 creator Reddit write-up](https://www.reddit.com/r/pathofexile2builds/comments/1yt9hob/cull_the_weak_feels_great_for_speed_clearing_maps/) links the [PoB](https://poe.ninja/poe2/pob/325d8). Cull the Weak spear dashes and chains across cullable enemies, Sandblast/Dunes supplementary, Eviscerate for tough targets; over 400% increased culling threshold through Myris Uxor, Horror's Flight and other sources. Creator reports league-mechanic enemies cannot be culled in this setup. Attack-led mapping candidate, not a healthy-boss Frenzy source or a direct sword upgrade; video date, exact planner and cost not independently verified. |
