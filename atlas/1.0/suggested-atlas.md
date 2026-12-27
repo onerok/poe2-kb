@@ -7,6 +7,7 @@
 ## Mechanic farming guides
 
 - [Ritual farming: Omens, Rite chains and city farming](ritual.md) — 1.0.1 Atlas choices, three- and four-tablet setups, filtered Trade links and cost estimates.
+- [Abyss farming: Omens, currency coffers and Cleansed maps](abyss.md) — 1.0.1 unlock path, exact tree and master choices, budget through city setups and filtered Trade links.
 
 ## Core Atlas: exact nodes to click
 

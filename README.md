@@ -27,6 +27,8 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 
 [Ritual farming guide](atlas/1.0/ritual.md): 1.0.1 Atlas choices, budget and premium tablet setups, official filtered Trade links, and Rite chain costs.
 
+[Abyss farming guide](atlas/1.0/abyss.md): 1.0.1 Depths/coffer farming, Cleansed maps, city/Exile variant, exact Atlas selections, matched Trade filters and sourced budgets.
+
 ## Game data
 
 [Data guide and refresh instructions](data/1.0/README.md) · [Pinned sources](data/1.0/sources.json) · [Gem catalog](data/1.0/gems.json)

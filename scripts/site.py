@@ -52,6 +52,7 @@ atlas_root = root / "atlas/1.0"
 atlas_pages = {
     atlas_root / "suggested-atlas.md": "atlas.html",
     atlas_root / "ritual.md": "ritual.html",
+    atlas_root / "abyss.md": "abyss.html",
 }
 article_pages = {**crafting_pages, **atlas_pages}
 icons = dict(
@@ -514,6 +515,7 @@ page(
 <a href="crafting.html">League Crafting →</a>
 <a href="atlas.html">Suggested Atlas setup →</a>
 <a href="ritual.html">Ritual farming guide →</a>
+<a href="abyss.html">Abyss farming guide →</a>
 <a href="skadoosh-roaming-sandstorm.html">Sandblast: Skadoosh vs. Phylaris →</a></div>"""
     + favorites
     + catalog(
@@ -589,6 +591,8 @@ atlas = atlas_root / "suggested-atlas.md"
 article("atlas.html", "Suggested Atlas Setup", render(atlas.read_text(), atlas), "Atlas")
 ritual = atlas_root / "ritual.md"
 article("ritual.html", "Ritual Farming", render(ritual.read_text(), ritual), "Atlas")
+abyss = atlas_root / "abyss.md"
+article("abyss.html", "Abyss Farming", render(abyss.read_text(), abyss), "Atlas")
 pages = {
     path.name: BeautifulSoup(path.read_text(), "html.parser")
     for path in out.glob("*.html")
