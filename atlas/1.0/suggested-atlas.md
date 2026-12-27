@@ -4,6 +4,10 @@
 
 **[Copy the complete 75-point Main Atlas route](https://onerok.github.io/poe2-kb/atlas.html#core-atlas-exact-nodes-to-click)**, including what to click and where each branch connects. Start with Grand Expedition on six-mod Tier 15s. Move up to eight-mod Doryani maps only when you can finish them reliably. This is a sourced setup, not a claim that Expedition beats every farm: there isn't comparable 1.0.0c data to name a universal winner.
 
+## Mechanic farming guides
+
+- [Ritual farming: Omens, Rite chains and city farming](ritual.md) — 1.0.1 Atlas choices, three- and four-tablet setups, filtered Trade links and cost estimates.
+
 ## Core Atlas: exact nodes to click
 
 **75 points. Main Atlas tab only.** This is a complete allocation, not a list of notables to find yourself. The numbers below include every starting and connecting passive. Take them in order from **Atlas Start**; the **Connect from** column tells you which branch to follow. If a milestone node is still locked, finish its unlock or spend points farther down the list on a branch you can already reach.

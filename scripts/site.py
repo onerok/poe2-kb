@@ -48,6 +48,12 @@ crafting_pages = {
     crafting_root / "league-crafting.md": "crafting.html",
     **{crafting_root / f"{slug}.md": f"crafting-{slug}.html" for slug in crafting_articles},
 }
+atlas_root = root / "atlas/1.0"
+atlas_pages = {
+    atlas_root / "suggested-atlas.md": "atlas.html",
+    atlas_root / "ritual.md": "ritual.html",
+}
+article_pages = {**crafting_pages, **atlas_pages}
 icons = dict(
     captainlance9="MonkBreachWalk",
     kosx="MonkVoidIllusion",
@@ -100,8 +106,8 @@ def render(md, path):
         if parsed.scheme:
             continue
         crafting_dst = (path.parent / parsed.path).resolve()
-        if crafting_dst in crafting_pages:
-            a["href"] = parsed._replace(path=crafting_pages[crafting_dst]).geturl()
+        if crafting_dst in article_pages:
+            a["href"] = parsed._replace(path=article_pages[crafting_dst]).geturl()
             continue
         dst = (path.parent / href).resolve()
         if dst.suffix in (".xml", ".build"):
@@ -507,6 +513,7 @@ page(
 <a href="leaderboard.html">Leaderboard spotlight →</a>
 <a href="crafting.html">League Crafting →</a>
 <a href="atlas.html">Suggested Atlas setup →</a>
+<a href="ritual.html">Ritual farming guide →</a>
 <a href="skadoosh-roaming-sandstorm.html">Sandblast: Skadoosh vs. Phylaris →</a></div>"""
     + favorites
     + catalog(
@@ -578,8 +585,10 @@ article("crafting.html", "League Crafting", crafting_doc, "Crafting")
 for slug, title in crafting_articles.items():
     guide = crafting_root / f"{slug}.md"
     article(crafting_pages[guide], title, render(guide.read_text(), guide), "Crafting")
-atlas = root / "atlas/1.0/suggested-atlas.md"
+atlas = atlas_root / "suggested-atlas.md"
 article("atlas.html", "Suggested Atlas Setup", render(atlas.read_text(), atlas), "Atlas")
+ritual = atlas_root / "ritual.md"
+article("ritual.html", "Ritual Farming", render(ritual.read_text(), ritual), "Atlas")
 pages = {
     path.name: BeautifulSoup(path.read_text(), "html.parser")
     for path in out.glob("*.html")

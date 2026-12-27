@@ -1,0 +1,152 @@
+# Ritual farming: Omens, Rite chains and city farming
+
+**Conquerors of Wraeclast · Patch 1.0.1 · December 27, 2026**
+
+[Back to the main Atlas route](suggested-atlas.md) · [Jump to the tablet shopping list](ritual.md#tablet-trade-searches)
+
+**Recommended starting point:** ordinary six-mod T15s, two reduced-deferral Ritual Tablets and one Freedom of Faith. Learn the favour window before buying a Head of the King or a +3-reroll tablet. Once you can reliably clear and afford all the rerolls, move to a six-map Rite with an Omen-focused set. Cities are optional, not mandatory.
+
+Ritual income comes primarily from claiming and selling favours. It is much less dependent on character item rarity than juiced monster-drop farms. Pack size is more useful than monster effectiveness for the Tribute budget. High-priced belts are upside, not the expected return.
+
+## Tablet trade searches
+
+Each search targets **Conquerors of Wraeclast**, available listings, and at least **10 uses**. The rare/magic searches exclude uniques. These are prefilled official Trade URLs, encoded and checked against the Trade stat definitions; Trade itself requires login, so exact active listings and price availability were not verified. If the market is thin, loosen the numeric threshold or the uses filter and compare the price per remaining use. The reduced-cost stats are encoded as negative increased Tribute: **max −25 = at least 25% reduced**.
+
+| Search | Look for | How to use it |
+| --- | --- | --- |
+| [Freedom of Faith — 10–12% markup](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClWOS2oDMRBErzLUWpiMwGB0AB8gZBeMaHt6kgZ9BqkVHAbd3Yw_C69qUfWqakVV0lbhVuRFJSc4VL60QufA6AaJIsPhWJinHIc8D0cS_YWB_i-b8ynaKAxfG6Aw98IK972-ApQmGMwSlMvDkAkOS-U25d1DfGrxzMXn2bfK1ReOJEnSDwz-KDTeDkZJcONH7-ZZwdclyEV0t2360dqDtXZv928QXeFG2_upn_oNyo3-f-8AAAA?lang=en_US) | Doubles favour rerolls, +10–12% favour cost (natural range 10–15%) | 1 copy in every reroll setup; low markup preferred |
+| [Budget deferral](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWP0WrDMAxFf2Xc57Ss6wKtP2PsbRTjJuoQOLZry6Ml6N9Lmm6kD3uSkHSu7h1RxEktMCNiEo4BBoW6mt3RE7SBXBPB4IOlOv_yOY0FzR0rMF_j74ELPRqc2AvlecE9DFKh2sf1XGyow5GyjSdbCxWbaXAcOHyjwY_zlSYbAweYzatq85CgS_Lcsaynn3azfW9323a_3z1B7gKzemtVD3pY2Bgh2fVkF4NF20XvXSp3hb_0kitB9RH9HzK7zHJ94kIMNfB5hlVv3Jr3hloBAAA?lang=en_US) | ≥25% reduced cost to defer | Buy 2 for a cheap non-city start; aim for 28–30% if inexpensive |
+| [Balanced Omen + deferral](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc56wkTQOJP2PsbRTjJuoQOHZmy6Ml-N9Hmm6kjD5JXOnoXjQjipEUoWb4Sdg7KETqUzAnS8gF5DoRFN5YkrEv74ssKG5YhPqYfxeMG1DgzFYorAMeoDBFSoPfrUW7NJ4oaH_WKVLUgUbDjt0nCnwbm2iJMbKDqsqci_sJukyWe5bd4qmr-tC0ddN17QNkLlCv--YZddhXXdvUVVv-s2rKnI_5uMk-Q4IZSG-ETdt7a80Ubwf-XiYhEXK-_-sJGUxguT5wzrvk-GuFc_4Bg0wxp48BAAA?lang=en_US) | ≥50% increased Omen chance AND ≥25% reduced deferral cost | Upgrade one or both budget tablets |
+| [Premium Omen + deferral](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc56wkTTMSf0bZ2yjGTdQhcO3MlkdL8L-PNN1IGX2SuNLRvWhCFCMpQk3wo7B3UIjUp2COlpALyHUkKOxZkrEv77MsKG5YhPqYfheMG1DgxFYoLAMeoDBGSoPfLEW7dD5S0P6kU6SoA50NO3afKPBtbKI5xpkdVFXmXNxP0GW03LNsZk9d1bumrZuuax8gc4F63bbPqN226tqmrtryn9VbmfMhH1bZJ0gwA-mVsGp7b60Z4-3A38skJELO9389IYMJLNcHznmXHH8tcM4_55oBUI8BAAA?lang=en_US) | ≥60% Omen chance AND ≥28% reduced deferral cost | Retro-style two-tablet setup. Compare 30% deferral before paying more |
+| [Cost-control](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc57SkabOl_oyxt1GMm6hD4NiZLZeW4H8fabqRwvokIelcXe6IKEZShBrhB2HvoBCpTcEcLSEXkOtAUHhnSca-fExjQXHDItTn-HtgXIcCJ7ZCYV5wB4UhUur8ei7apf5IQfuTTpGiDtQbduy-UOBsbKLJRs8OalPmXNwl6DJYblnW00-92e7qZlvv980DZC5Qq6p-RlVVU5V19bZ7_Ycqcz7kw8L8CAmmI70YLNrWW2uGeFP4y0xCIuR8D-wJGUxguT5wzrvk-HuGc_4BiNcDv5ABAAA?lang=en_US) | ≥25% reduced deferral AND ≥20% reduced reroll cost | Warlug-style supplement, particularly when Tribute is scarce |
+| [Omen + cheap rerolls](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2XoOSuJ13SZP2PsbRTjJuoQOLZry6Ml6N9Hmm6kjD5JXOnoXjRBZsslg54gRKbgQUPGviR7cAhSAV8igoZ34mLd08csM1RXLIP-nH4XrB-ggiM5xrQMaAANMWMZwmYpxpfxgMmEoykZs0k4WvLkv6CCb-sKzjFG8qCbWqS6ncBzdNQTb2ZPo1Sn6la9bnd3kD2Dfla7R9RWNW9d-9J09T-rthbZy36VfQJOdkCzElZtH5yzMV8P_L2MU0EQuf3rAZlsIr7ccT744um0wCI_pKAY748BAAA?lang=en_US) | ≥50% Omen chance AND ≥26% reduced reroll cost | Fubgun midrange / rhino city setup |
+| [+3 additional rerolls](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPzWoDMQyEX6XM2YT8FEL8GCW3EoyzqxSB13ZsuTQsevey2bRsKD1JjPRJMyOqeGkVdkTKwinColLXij8HghrILRMs3liaDy_HSRaYO1Zh38efBR97GFw4CJV5wD0scqXWp9VcXGzDmYpLF9cqVVdo8Bw5fsDg04dGk42BI-xmrWoeJ-grB-5YVtNPt9mu97v94XX7h9mpnvS08DBCiu_JLYRF26UQfK53_je6lEZQfeT-hyy-sNyeuJhii3ydYdVvSZmtw1cBAAA?lang=en_US) | Exact maximum natural reroll count | Buy one only after you can afford the extra rerolls |
+| [Omen chance only](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWP3WrDMAyFX2Wca1OS_dH5McbuRjFuog6BY3u2PFaC3n2k6UbG2JWEpO_onBlVvLQKOyNl4RRhUWloxR8DQQ3knAkWzyzNh5uXZSwwF6zCvs7fBz6OMDhxECrrgkdY5EptTLu1uNimIxWXTq5Vqq7Q5DlyfIPBhw-NFhsTR9i-UzVXCfrMgQeW3fLT3d_2T_uHu37f_YEeO9WDHjYuZkjxI7nNYNMOKQSf60XgJ7yURlC9Jv-HLL6wnH9xMcUW-X2FVb8ACRdLo1kBAAA?lang=en_US) | ≥60% increased chance for favours to be Omens | Early Rite maps or optional fourth city tablet; not a substitute for required deferral economy |
+
+[Current tablet modifiers and unique data](https://poe2db.tw/us/Ritual_Tablet) · [Ritual-specific suffix ranges](https://poe2db.tw/us/Ritual) · [Freedom of Faith listing history](https://poe2economy.com/economy/conquerors-of-wraeclast/freedom-of-faith/) · [Trade stat catalog](https://github.com/ReSenpai/poe2perfect-trade/blob/main/tests/fixtures/data/stats.json)
+
+**Shopping priorities:** one full-use Freedom, then appropriate suffixes. Pack size (5–7%) and extra rare monsters (25–35%) are useful secondary prefixes where affordable. Do not pay a premium for rarity/gold/experience if the goal is Ritual favours. The two cost reductions are different affixes: cheaper rerolls do not make deferrals cheaper. A +3 tablet is only worth its premium if you use most of those extra pages. Two Freedom of Faith tablets do not stack their reroll doubling.
+
+## Pick a setup
+
+### 1. Budget: ordinary non-city T15s
+
+- **Tablet 1:** [Freedom of Faith](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAClWOS2oDMRBErzLUWpiMwGB0AB8gZBeMaHt6kgZ9BqkVHAbd3Yw_C69qUfWqakVV0lbhVuRFJSc4VL60QufA6AaJIsPhWJinHIc8D0cS_YWB_i-b8ynaKAxfG6Aw98IK972-ApQmGMwSlMvDkAkOS-U25d1DfGrxzMXn2bfK1ReOJEnSDwz-KDTeDkZJcONH7-ZZwdclyEV0t2360dqDtXZv928QXeFG2_upn_oNyo3-f-8AAAA?lang=en_US).
+- **Tablets 2 and 3:** [25%+ reduced deferral](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWP0WrDMAxFf2Xc57Ss6wKtP2PsbRTjJuoQOLZry6Ml6N9Lmm6kD3uSkHSu7h1RxEktMCNiEo4BBoW6mt3RE7SBXBPB4IOlOv_yOY0FzR0rMF_j74ELPRqc2AvlecE9DFKh2sf1XGyow5GyjSdbCxWbaXAcOHyjwY_zlSYbAweYzatq85CgS_Lcsaynn3azfW9323a_3z1B7gKzemtVD3pY2Bgh2fVkF4NF20XvXSp3hb_0kitB9RH9HzK7zHJ94kIMNfB5hlVv3Jr3hloBAAA?lang=en_US) on each.
+- Six-mod T15, preferably 20%+ pack size. Start without a Head of the King if funds or quest progression are limited. This is the low-cost control, not a promise of high income.
+- Upgrade one deferral tablet to [Omen + deferral](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc56wkTQOJP2PsbRTjJuoQOHZmy6Ml-N9Hmm6kjD5JXOnoXjQjipEUoWb4Sdg7KETqUzAnS8gF5DoRFN5YkrEv74ssKG5YhPqYfxeMG1DgzFYorAMeoDBFSoPfrUW7NJ4oaH_WKVLUgUbDjt0nCnwbm2iJMbKDqsqci_sJukyWe5bd4qmr-tC0ddN17QNkLlCv--YZddhXXdvUVVv-s2rKnI_5uMk-Q4IZSG-ETdt7a80Ubwf-XiYhEXK-_-sJGUxguT5wzrvk-GuFc_4Bg0wxp48BAAA?lang=en_US) when it is reasonably priced. If you repeatedly run out of Tribute before using all rerolls, try [deferral + reroll](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc57SkabOl_oyxt1GMm6hD4NiZLZeW4H8fabqRwvokIelcXe6IKEZShBrhB2HvoBCpTcEcLSEXkOtAUHhnSca-fExjQXHDItTn-HtgXIcCJ7ZCYV5wB4UhUur8ei7apf5IQfuTTpGiDtQbduy-UOBsbKLJRs8OalPmXNwl6DJYblnW00-92e7qZlvv980DZC5Qq6p-RlVVU5V19bZ7_Ycqcz7kw8L8CAmmI70YLNrWW2uGeFP4y0xCIuR8D-wJGUxguT5wzrvk-HuGc_4BiNcDv5ABAAA?lang=en_US) instead.
+
+With Patient Devotion and two 25% reduced-deferral rolls, the simple non-city sum is 100%, before other cost modifiers and tablet effect. Check the actual displayed cost: Freedom increases favour cost, and altar modifiers and tablet effects vary. Do not assume every favourable item is free to defer.
+
+### 2. Recommended Rite: Omens and reliable deferral
+
+- One Freedom, one [cost-control tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc57SkabOl_oyxt1GMm6hD4NiZLZeW4H8fabqRwvokIelcXe6IKEZShBrhB2HvoBCpTcEcLSEXkOtAUHhnSca-fExjQXHDItTn-HtgXIcCJ7ZCYV5wB4UhUur8ei7apf5IQfuTTpGiDtQbduy-UOBsbKLJRs8OalPmXNwl6DJYblnW00-92e7qZlvv980DZC5Qq6p-RlVVU5V19bZ7_Ycqcz7kw8L8CAmmI70YLNrWW2uGeFP4y0xCIuR8D-wJGUxguT5wzrvk-HuGc_4BiNcDv5ABAAA?lang=en_US), and one [balanced Omen + deferral tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc56wkTQOJP2PsbRTjJuoQOHZmy6Ml-N9Hmm6kjD5JXOnoXjQjipEUoWb4Sdg7KETqUzAnS8gF5DoRFN5YkrEv74ssKG5YhPqYfxeMG1DgzFYorAMeoDBFSoPfrUW7NJ4oaH_WKVLUgUbDjt0nCnwbm2iJMbKDqsqci_sJukyWe5bd4qmr-tC0ddN17QNkLlCv--YZddhXXdvUVVv-s2rKnI_5uMk-Q4IZSG-ETdt7a80Ubwf-XiYhEXK-_-sJGUxguT5wzrvk-GuFc_4Bg0wxp48BAAA?lang=en_US) (Warlug-style).
+- For more Omen chances, replace the cost-control tablet with a second [premium Omen + deferral tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2Xc56wkTTMSf0bZ2yjGTdQhcO3MlkdL8L-PNN1IGX2SuNLRvWhCFCMpQk3wo7B3UIjUp2COlpALyHUkKOxZkrEv77MsKG5YhPqYfheMG1DgxFYoLAMeoDBGSoPfLEW7dD5S0P6kU6SoA50NO3afKPBtbKI5xpkdVFXmXNxP0GW03LNsZk9d1bumrZuuax8gc4F63bbPqN226tqmrtryn9VbmfMhH1bZJ0gwA-mVsGp7b60Z4-3A38skJELO9389IYMJLNcHznmXHH8tcM4_55oBUI8BAAA?lang=en_US) (Retro-style), as long as you can afford rerolls.
+- Buy one Head of the King, with six linked maps unlocked; do not buy expensive new waystones before confirming your build can handle later revived bosses.
+
+### 3. More rerolls: Fubgun's non-city setup
+
+- One Freedom, one [+3 rerolls tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPzWoDMQyEX6XM2YT8FEL8GCW3EoyzqxSB13ZsuTQsevey2bRsKD1JjPRJMyOqeGkVdkTKwinColLXij8HghrILRMs3liaDy_HSRaYO1Zh38efBR97GFw4CJV5wD0scqXWp9VcXGzDmYpLF9cqVVdo8Bw5fsDg04dGk42BI-xmrWoeJ-grB-5YVtNPt9mu97v94XX7h9mpnvS08DBCiu_JLYRF26UQfK53_je6lEZQfeT-hyy-sNyeuJhii3ydYdVvSZmtw1cBAAA?lang=en_US), one [Omen + cheap rerolls tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2XoOSuJ13SZP2PsbRTjJuoQOLZry6Ml6N9Hmm6kjD5JXOnoXjRBZsslg54gRKbgQUPGviR7cAhSAV8igoZ34mLd08csM1RXLIP-nH4XrB-ggiM5xrQMaAANMWMZwmYpxpfxgMmEoykZs0k4WvLkv6CCb-sKzjFG8qCbWqS6ncBzdNQTb2ZPo1Sn6la9bnd3kD2Dfla7R9RWNW9d-9J09T-rthbZy36VfQJOdkCzElZtH5yzMV8P_L2MU0EQuf3rAZlsIr7ccT744um0wCI_pKAY748BAAA?lang=en_US).
+- Fubgun's December 26 guide targets ≥26% reroll reduction and ~50–55% Omen chance on the last tablet. Prefer useful second suffixes when priced well, but he uses an otherwise ordinary +3 tablet.
+- This is **not the same as the free-deferral setup**. Budget Tribute for costly deferrals. Upgrade to this only when extra pages are worth more than the extra cost and you can process the shop.
+
+### 4. Premium city farming
+
+- Main Atlas: **History of the Precursors → Cartography** (fourth tablet). It reduces explicit tablet effect in cities by 25% on **all** tablets. Four slots at 75% base effect are not four full-strength slots.
+- Rhino's city layout: Freedom + two [Omen/reroll cost tablets](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWQ0WrDMAxFf2XoOSuJ13SZP2PsbRTjJuoQOLZry6Ml6N9Hmm6kjD5JXOnoXjRBZsslg54gRKbgQUPGviR7cAhSAV8igoZ34mLd08csM1RXLIP-nH4XrB-ggiM5xrQMaAANMWMZwmYpxpfxgMmEoykZs0k4WvLkv6CCb-sKzjFG8qCbWqS6ncBzdNQTb2ZPo1Sn6la9bnd3kD2Dfla7R9RWNW9d-9J09T-rthbZy36VfQJOdkCzElZtH5yzMV8P_L2MU0EQuf3rAZlsIr7ccT744um0wCI_pKAY748BAAA?lang=en_US) + one [+3 rerolls tablet](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAACnWPzWoDMQyEX6XM2YT8FEL8GCW3EoyzqxSB13ZsuTQsevey2bRsKD1JjPRJMyOqeGkVdkTKwinColLXij8HghrILRMs3liaDy_HSRaYO1Zh38efBR97GFw4CJV5wD0scqXWp9VcXGzDmYpLF9cqVVdo8Bw5fsDg04dGk42BI-xmrWoeJ-grB-5YVtNPt9mu97v94XX7h9mpnvS08DBCiu_JLYRF26UQfK53_je6lEZQfeT-hyy-sNyeuJhii3ydYdVvSZmtw1cBAAA?lang=en_US). In a six-map Rite, he saves expensive reroll tablets for the final three maps when Tribute is highest.
+- Fubgun's alternative city layout: Freedom + one Omen/reroll tablet + two +3 reroll tablets. Reserve for high Tribute and price-check the premium.
+- If deferring is the bottleneck, instead run Freedom + three deferral tablets, with Omen/reroll suffixes where affordable. Without positive tablet effect, Patient Devotion 50% + two 30% rolls at 75% strength is only 95% total reduction, not 110%. Matriarch's Power and Jado can improve this, but actual rolls and rounding matter.
+- You do **not** need a city, T16, Delirium, or max-effectiveness maps to farm Ritual. Never spend more on juice than your clear speed and favour budget justify.
+
+## Main Atlas tree: exact changes from the existing 75-point route
+
+Keep the connected nodes in the [numbered Main Atlas route](suggested-atlas.md#core-atlas-exact-nodes-to-click). The following are Ritual-specific menu choices and priority nodes, not a second 75-point allocation.
+
+| Node | Pick / benefit |
+| --- | --- |
+| The Journey Ahead | **Pack Size** (+10%); not Effectiveness or Rarity |
+| Evolving Throngs | **Swarm** (+30% magic pack size) |
+| Nemesis Rising | **Additional Rare Monster** (rare packs gain a 75% increased chance for another rare) |
+| Serle's Legacy → Energised Runes → Blood on the Stones | Keep all three, select **2 packs of random monsters** in Blood on the Stones; powerful bosses are an optional harder alternative |
+| Overlord's Domain | **Summoning Circle** (additional circle in powerful-boss areas) |
+| The Chosen Path | **Summoning Circles** (+300% chance) |
+| Gift of the Cleansed | **Summoning Circles**. Extra boss modifier and eligible Fracturing Orb chance only in Cleansed areas |
+| Fellow Outcasts, Dressed in Fineries, Uncommon Alliances | Retain Rogue Exile branch; kill valuable monsters inside Ritual circles when available |
+| Forest Mastery | **Rare Monsters** (+18%) |
+| Swamp Mastery | **Pack Size** (+8%) |
+| Grass Adept | Keep for +6% pack size in Grass; Grass Mastery itself has no pack-size option |
+| Grass Mastery / Desert Mastery | For a comfortable farming setup choose currency upgrade / Alchemy rather than extra effectiveness |
+| Matriarch's Power | +5% explicit tablet effect per tablet affecting the map; requires Matriarch Halls |
+| Environment of the Exceptional + Divine Power | Tablet rarity and additional modifiers; Divine Power also has a chance to preserve a tablet use |
+| History of the Precursors | **Outskirts** for the baseline route; **Cartography** only if intentionally using fourth tablet in cities |
+| Lord of the Runes | Keep if farming cities; Ezomyte cities contain a Summoning Circle, city circles more frequent |
+
+[Current main Atlas node data](https://poe2db.tw/us/Atlas_passive_skill). The three density choices and circle focus are from [Fubgun at 11:18](https://youtu.be/YeWhDxU3HnU?t=678) and [rhino at 1:16](https://youtu.be/xPiujiRwZCs?t=76). The rest is a practical adaptation to the already documented tree. Don't select an extra monster-effectiveness route merely for Ritual.
+
+## Ritual Atlas tree: exact picks and unlocks
+
+Complete the maps around **Caer Tarth** and follow Legacy of the Maji. The current Ritual tree has 36 points; the Ritual pinnacle boss grants 3 points per successful owner kill. Finish the quest and pinnacle unlocks for the full tree, and take the connecting increased-Tribute nodes. Use these selections as they become available.
+
+| Stage | Notables / selection |
+| --- | --- |
+| First priorities | **Patient Devotion** (50% cheaper deferrals, 50% sooner return); **Tempting Offers** (+1 reroll); **Reborn in Shadow** (more revived magic/rare monsters) |
+| Early density | **Between Two Worlds**, **Ancient Enmities**, **Bring Forth the Unseen** (extra Summoning Circle boss chance) |
+| Ritual type | **Traveller's Woe → Tainted** |
+| Rite unlocked | **Ongoing Chants** (+1 map, six instead of five), **Umbral Gathering**, **Hour of the Nameless** (rare high-value unique bounties), **Royal Tithe**, **Prayer and Pledge**, **Royal Lenience** |
+| Pinnacle unlock | **Magnanimous Offerings** (20% free reroll chance), **Mysterious Rites** (Queen's Ritual: extra first-page Omens and Idol), **Spreading Darkness** (Tainted biases unique favours toward belts/charms/flasks) |
+| Invigorated Sacrifices | **Option 2 / Contrition:** 10% increased number of favours; altar skills deal 50% increased damage. Use **option 1** (5% reduced Tribute penalty, no added danger) if survivability is limiting. Option 3 reduces revived-monster Tribute penalty by 50%, but raised creatures grow tougher and deal more damage each revival; a separate Tribute-heavy experiment. |
+
+Tainted with Spreading Darkness targets belt jackpots, not Omen chance. Sapping may be preferable for gloves/rings; Smothered for helmets/amulets. [Ritual tree and in-game effects](https://poe2db.tw/us/Ritual).
+
+## Atlas Master: Jado
+
+Take **Jado's Spycraft**. Choose one from each tier:
+
+| Tier | Pick | Reason |
+| --- | --- | --- |
+| 1 | **Unexpected Missions** | Corrupted waystones add a random map modifier; basic maps may open a random area. Inspect selected route/layout before committing. |
+| 2 | **Unforeseen Threats** | Chance to reveal nearby Anomaly map. This is side income, not required for Ritual. |
+| 3 | **Partial Translations** | Random 0–40% increased explicit tablet effect. The most meaningful Ritual master choice. |
+| 4 | **Keen Appraisal** | Exceptional item side income. Optional alternative Ancient Activations for ancient-modifier exploration. |
+
+**Long Days is a Tier 3 alternative, not an extra node you can take alongside Partial Translations.** Use [current Atlas Master data](https://poe2db.tw/us/Atlas_Masters) over older creator shorthand. If you're dying frequently, Doryani → Stitch the Flesh provides an extra revive, but gives up Jado's tablet effect. Test clear before the Rite.
+
+## How to run the Rite of the Nameless
+
+1. Buy or earn a **Head of the King** ([current exchange value](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/)). Take it to Caer Tarth's effigy and attach it. Default chain has five maps; with Ongoing Chants it has six.
+2. Preview connected, accessible maps; avoid unrevealed fog or dangerously slow layouts. Compare several initial choices and paths before confirming. [Foretold Proliferations](https://poe2db.tw/us/Rite_of_the_Nameless) carry bonuses into later maps. Prioritize additional favours, more Tribute, reduced reroll cost or free first reroll early. Foretold Bounties offer a named reward in that map's first shop, but you still need Tribute to obtain it.
+3. Run six-mod T15 maps with **20%+ pack size**. Corrupt them if using Unexpected Missions, checking the resulting tier and mods. Keep dangerous affixes out; don't run a harder T16 just for the sake of juice.
+4. In a Rite map, if a boss is inside an altar, kill and complete that altar first. If there is an altar with a Summoning Circle boss, do that next when feasible. Sacrifice enemies in the circle, defeat the revived mobs and follow the trail to the remaining altars. Bosses revived in later encounters build Tribute; don't deliberately drag every monster or waste time on long backtracking.
+5. Clear **every altar before spending**. The later Rite maps are harder and typically have more Tribute and rerolls. Use cheaper tablets on early maps and the expensive extra-reroll setup only on late maps if you have sufficient Tribute.
+6. Read every favour list. Defer valuable Omens and expensive uniques before rerolling; check warning outlines on deferred items. Buy the item when the price is affordable and enough Tribute remains for important deferrals/rerolls. Never spend the last Tribute on an unnecessary reroll.
+7. Claim the actual rewards, including deferred backlog on later Ritual maps as needed. Completing Rite maps also yields Call of the Shadows toward the Bodach. Use the King offering reserve carefully: Royal Lenience allows emergency deferral at a much higher cost, and a full bar awards An Audience with the King.
+
+### What to buy or defer
+
+Watch **Omen of Whittling**, **Sinistral / Dextral Erasure**, **Sinistral / Dextral Annulment**, and **Omen of Chance**. Price-check other Omens and uniques against the [current exchange](https://poe2economy.com/economy/conquerors-of-wraeclast/omens/) or Trade. A high-value Omen can justify many deferrals; a cheap item with an enormous Tribute price can prevent buying much better rewards. Fubgun's heuristic is to demand higher value for expensive favours, not a universal cutoff. Mageblood/Headhunter are jackpots; never use them to forecast average profit.
+
+## Costs and break-even
+
+**Price snapshot Dec. 27, 22:00 UTC:** Head of the King traded ~2.82 Div (24-hour range 2.54–2.94), approximately **0.47 Div per six-map chain map**. Generic Freedom of Faith listings ~3.91 Chaos / 0.171 Div, not matched full-use low-markup asks. [Head price](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/) · [Freedom price](https://poe2economy.com/economy/conquerors-of-wraeclast/freedom-of-faith/). Rare tablet prices depend on actual rolls; check the searches above.
+
+| Setup | Upfront / consumed cost illustration |
+| --- | --- |
+| Budget | Count your two actual deferral tablet prices + Freedom. On full 10-use tablets, consume one-tenth of each per map. No Head cost. |
+| Warlug-style Rite | Cost of Head + Freedom + two hybrid tablets, only 6/10 of tablet purchase cost consumed over six normal uses. The 10-map report is useful evidence, not today's matched price. |
+| Retro premium Rite | Creator quoted ~3–4 Div per premium tablet. At today's Head and generic Freedom estimate: ~8.99–10.99 Div upfront for two tablets + Freedom + Head, ~6.52–7.72 Div consumed over six maps (1.09–1.29 Div/map), before stones, failed clears, and travel. |
+| City +3 reroll | Rhino's December 24 quote was ~10 Div for a +3 tablet and ~40 Chaos per Omen/reroll hybrid. These are historical, not live asks. Using a 10-Div ten-use tablet only on three late maps consumes ~3 Div versus ~6 Div for all six. |
+
+**Before buying:** Calculate tablet cost ÷ remaining uses × maps used. Add Head, waystones/currency for rolling, and travel. If Divine Power preserves uses, account for actual depletion. Count only claimed rewards and realized proceeds, not deferred items still in the shop or a guessed gear value. Log chain map count, time including setup and sale, Tribute left unused, rerolls used, and actual net. Compare one completed cheap batch to a full Rite before upgrading.
+
+[Warlug's ten-map benchmark](https://farmofexile.com/poe2/article/ritual-omen-farming-with-head-of-the-king-chains) reports roughly 25 Div/hour at recorded prices; its continuously repriced headline is not a new measured sample and the itemized expenses should be recalculated. Fubgun and rhino show profitable approaches but do not establish a guaranteed rate. Retro's deferred Omens are not realized revenue until claimed. No jackpot is needed to assess ordinary results.
+
+## Related videos and sources
+
+| Creator | Useful chapters |
+| --- | --- |
+| [Fubgun — Ritual in 1.0, Dec 26](https://youtu.be/YeWhDxU3HnU) | [1:50 tablets](https://youtu.be/YeWhDxU3HnU?t=110), [3:37 waystones](https://youtu.be/YeWhDxU3HnU?t=217), [5:05 Head/path preview](https://youtu.be/YeWhDxU3HnU?t=305), [8:09 map and favours](https://youtu.be/YeWhDxU3HnU?t=489), [9:58 Atlas and Master](https://youtu.be/YeWhDxU3HnU?t=598) |
+| [rhino9192 — Budget vs city, Dec 24](https://youtu.be/xPiujiRwZCs) | [0:50 tree](https://youtu.be/xPiujiRwZCs?t=50), [1:47 Jado and maps](https://youtu.be/xPiujiRwZCs?t=107), [2:25 Head](https://youtu.be/xPiujiRwZCs?t=145), [3:20 city setup](https://youtu.be/xPiujiRwZCs?t=200), [5:30 budget/pathing](https://youtu.be/xPiujiRwZCs?t=330). Description contains the creator's original tablet filters. |
+| [Retro — Omen deferral farm](https://youtu.be/mlMbzVaT1IE) | [2:37 Rite setup](https://youtu.be/mlMbzVaT1IE?t=157), [4:39 tablet choices](https://youtu.be/mlMbzVaT1IE?t=279), [11:18 rewards](https://youtu.be/mlMbzVaT1IE?t=678) |
+| [Warlug — advanced farming](https://youtu.be/nQlQF7X13AI) | [10-map breakdown](https://farmofexile.com/poe2/article/ritual-omen-farming-with-head-of-the-king-chains): cost-control hybrid, Omen hybrid, and Freedom. Video playback not independently verified for this entry. |
+
+Game data: [Ritual](https://poe2db.tw/us/Ritual) · [Tablets](https://poe2db.tw/us/Ritual_Tablet) · [Atlas](https://poe2db.tw/us/Atlas_passive_skill) · [Masters](https://poe2db.tw/us/Atlas_Masters) · [official 1.0.1 patch](https://pathofexile2.com/community/post/24252). Source videos were reviewed for their current 1.0 strategies, with creator claims distinguished from extracted game data and price snapshots.

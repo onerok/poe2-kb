@@ -25,6 +25,8 @@ Nine guides compare rotations, gem links, gear and passive trees. Each page link
 
 [Suggested Atlas setup for juiced maps](atlas/1.0/suggested-atlas.md): 1.0 mapping recommendations and their sources.
 
+[Ritual farming guide](atlas/1.0/ritual.md): 1.0.1 Atlas choices, budget and premium tablet setups, official filtered Trade links, and Rite chain costs.
+
 ## Game data
 
 [Data guide and refresh instructions](data/1.0/README.md) · [Pinned sources](data/1.0/sources.json) · [Gem catalog](data/1.0/gems.json)
