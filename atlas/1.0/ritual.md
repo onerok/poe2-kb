@@ -85,7 +85,21 @@ Keep the connected nodes in the [numbered Main Atlas route](suggested-atlas.md#c
 
 ## Ritual Atlas tree: exact picks and unlocks
 
-Complete the maps around **Caer Tarth** and follow Legacy of the Maji. The current Ritual tree has 36 points; the Ritual pinnacle boss grants 3 points per successful owner kill. Finish the quest and pinnacle unlocks for the full tree, and take the connecting increased-Tribute nodes. Use these selections as they become available.
+### Start in ordinary maps (no Head required)
+
+1. Complete every Ritual altar in an endgame map. Claim the Mysterious Altars quest reward and use **Ritualistic Book of Knowledge I** for your first two points.
+2. Speak to Aoife at Caer Tarth. Follow Legacy of the Maji and complete nearby maps displaying Ritual point rewards.
+3. Spend your first four points on the left branch: **small Tribute node → Tempting Offers → small Tribute node → Patient Devotion**. Then take the middle branch to **Reborn in Shadow** with the next two points. This gives your budget tablet setup its early deferral and reroll benefits.
+
+### Unlock the full tree
+
+Once progressing Legacy of the Maji, offer leftover Tribute after normal Ritual maps to earn an Audience with the King. Defeat the King in the Mists, bring his Head to the Caer Tarth effigy, and complete the first Rite for the five quest effigy pieces. Return to the effigy and defeat the quest Bodach.
+
+The tree has 36 points: 18 from quest/map rewards, and 18 from six Bodach wins as area owner (including the quest win). **After the one-time quest, five Call of the Shadows open a repeat Bodach encounter.** At the December 27, 23:00 UTC exchange rate (0.691 Chaos each), five cost about **3.46 Chaos / 0.153 Div**, instead of buying another Head just for boss access. The repeat encounter is harder; confirm your effigy is unlocked before buying keys. These keys do not start an Omen-farming Rite, and guest kills do not grant the three points.
+
+Progression references: [point allocation guide](https://poe2fun.com/guides/ritual-atlas-passive-guide) · [first and repeat Bodach encounters](https://games.gg/path-of-exile-2/guides/path-of-exile-2-bodach-how-to-reach-pinnacle-boss/) · [Call of the Shadows exchange](https://poe2economy.com/economy/conquerors-of-wraeclast/call-of-the-shadows/).
+
+Use these choices as their parts of the tree unlock.
 
 | Stage | Notables / selection |
 | --- | --- |
