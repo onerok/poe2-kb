@@ -7,6 +7,12 @@ description: Add or update a Path of Exile 2 build in poe2-kb from a video, writ
 
 Every build should have one searchable catalog entry and one detail page with the same metadata and source treatment, regardless of class or how it was discovered. Use the shared rendering in `scripts/site.py`; don't hand-edit `dist/`.
 
+## YouTube source standard
+
+For **every YouTube link used as a source or supplied for analysis**, retrieve and read the full original transcript, from the first timestamp to the last, before relying on any claim from the video. Use a transcript export or the original video's transcript panel. Do not substitute descriptions, chapter lists, partial captions, snippets, AI summaries, or third-party written recaps for the complete transcript. Creator-written guides, planners, in-game data and measured prices can corroborate the transcript; they cannot establish what the video said.
+
+Record the reviewed video ID, date, coverage (first to last timestamp), and any relevant timestamps for key claims. If the full transcript is unavailable, say so; mark the source unverified and leave its substantive claims out of verified advice. Obvious discovery/exclusion candidates can be logged without a transcript, but cannot be treated as reviewed. If a transcript is auto-generated or translated, distinguish uncertain terms from game data. Do not publish full copyrighted transcript text; summarize in your own words and link to the original.
+
 ## Verify the build
 
 1. Check the existing entries for this patch, class, ascendancy, character, and build. Update the existing entry for the same snapshot and keep its URL. Keep genuinely different variants or snapshots distinct. Don't treat a matching skill name alone as a duplicate.

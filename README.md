@@ -37,6 +37,10 @@ Run `uv run poe2-kb restore` after cloning to populate the local source director
 
 Install the CLI once with `uv tool install --editable .` to use `poe2-kb verify` from anywhere in this checkout. From another directory, use `poe2-kb verify --repo /path/to/poe2-kb`.
 
+## Source verification
+
+For any YouTube source, read the complete original transcript before relying on video claims. Record reviewed coverage, keep key timestamps, and distinguish full-transcript evidence from visual-only, written-guide, player-report and extracted game-data evidence. If the transcript is unavailable, label the video unverified. See the [repository source standard](AGENTS.md#youtube-source-standard).
+
 ## Adding a build
 
 Every build gets a catalog card and its own detail page with the same title, class, ascendancy, patch, player, status and source treatment. Start with a concise explanation and links to the original build and coverage. Don't list a planner or offer a comparison until the exact export is archived.

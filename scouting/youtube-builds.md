@@ -4,6 +4,8 @@ Track Path of Exile 2 build guides and substantive updates. This is an intake lo
 
 ## Decision rules
 
+- **Full transcript required for any YouTube source:** read from the first to the last timestamp before using substantive video claims; record review coverage and cite key timestamps. Descriptions, chapters, or third-party summaries are insufficient. If inaccessible, mark Watchlist/unverified (or Skip an obvious exclusion) and do not recommend it on unverified video claims. Follow the [repository sourcing standard](../AGENTS.md#youtube-source-standard).
+
 - Prioritize current-patch, playable builds or updates with a meaningful change to gearing, skills, passives, leveling, or gameplay. Follow the existing Chayula builds and explore other classes.
 - Skip builds that rely on traps, minions, or companions as their main engine. Keep the URL and reason. In a mixed roundup, assess chapters separately; skip excluded chapters without rejecting the rest. Older catalog entries are not changed by this policy.
 - Scout broadly across classes first, then cross-check active build interests by item and skill name before picking highlights. Rank all picks on evidence, novelty, and usefulness; no item or build gets a guaranteed slot. For Agnar, search both **Agnar** and **Fangs of Agnar** plus **Chayula**, **Eviscerate**, and **Sandblast**; check the [poe.ninja item leaderboard](https://poe.ninja/poe2/builds/conquerorsofwraeclast?items=Agnar) and creator-linked Reddit posts. Prioritize direct-hit Weaving Cold matches, and distinguish new material from already logged findings that have not yet been surfaced. A ladder snapshot is not a video or a guide.
