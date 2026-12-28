@@ -153,7 +153,7 @@ Doryani Evolutionary Pressure supplies +12% monster effectiveness and +6% monste
 4. Check the final pit for an Abyssal Depths entrance. If it opens, always enter during this farm. Kill the final rare and every copy created by Ulaman's Legion, then open its chests. Clear side rooms when safe; valuable Omens have also been observed away from the guardian. Pick up valuable drops promptly: dying underground can close the entrance.
 5. If using Amanamu, lure the Void rare out of its cloud before killing to access the alternate Omen pool. This is now a chance, not a guaranteed drop. For Ulaman, ignore the old Amanamu-cloud strategy.
 6. Target actual boss-rushing paths for high-value fragments and Sevira rings; ordinary map boss loot is not automatically equivalent to the 9.2-Div/hour boss-rush benchmark. Finish the boss rather than leaving after Abyss. Count boss and Cleansed rewards separately. Take a natural Fissure/Overrun chain when encountered.
-7. Sell Omens, bones, invitations and useful jewels. Start with 20–30 maps and record all costs, time, entrances and rewards. Track both realized sales and unsold stock. Only upgrade when the net gain per hour justifies it.
+7. Sell Omens, bones, invitations, **Abyssal Eyes (Gazes)**, valuable Lineage Supports and useful jewels. Start with 20–30 maps and record all costs, time, entrances and rewards. Track both realized sales and unsold stock. Only upgrade when the net gain per hour justifies it.
 
 ## Costs, evidence and break-even
 
@@ -168,6 +168,19 @@ Doryani Evolutionary Pressure supplies +12% monster effectiveness and +6% monste
 | Ancient Jawbone | **6.09 Div** | [Exchange](https://poe2economy.com/economy/conquerors-of-wraeclast/ancient-jawbone/) |
 | Unforeseen Consequences | **1.50 Div / one ordinary use** | [Listing aggregate](https://poe2economy.com/economy/conquerors-of-wraeclast/unforeseen-consequences/) · [exact unique data](https://vaal.tools/uniques/unforeseen_consequences/) |
 | Heart of the Well | **0.591 Div generic**; match actual modifier count/rolls | [Listing aggregate](https://poe2economy.com/economy/conquerors-of-wraeclast/heart-of-the-well/) |
+
+### Do not miss Abyssal Eyes
+
+The [Abyss reward guide](https://conquestcapped.com/guides/path-of-exile-2/abyss-rewards/) identifies the Large Abyssal Trove at the end of Depths as a source of Abyssal Eyes and Lineage Supports. [Extracted game data](https://poe2db.tw/us/Abyssal_Eye) lists all four Eyes as Ancient Augments. These are separate saleable drops from Omens, bones and Heart of the Well. If using a strict loot filter, verify all four exact names have visible alerts.
+
+| Abyssal Eye | Softcore exchange snapshot, Dec. 28 UTC |
+| --- | --- |
+| [Tecrod's Gaze](https://poe2economy.com/economy/conquerors-of-wraeclast/tecrods-gaze/) | **23.23 Div** (01:00) |
+| [Amanamu's Gaze](https://poe2economy.com/economy/conquerors-of-wraeclast/amanamus-gaze/) | **7.10 Div** (00:00) |
+| [Ulaman's Gaze](https://poe2economy.com/economy/conquerors-of-wraeclast/ulamans-gaze/) | **6.03 Div** (01:00) |
+| [Kurgal's Gaze](https://poe2economy.com/economy/conquerors-of-wraeclast/kurgals-gaze/) | **267.3 Ex / 0.703 Div** (01:00) |
+
+These are dated exchange estimates; reprice before selling. Tecrod's Gaze is not the Tecrod's Revenge support gem. Record Gaze sales separately: at the snapshot price, one Tecrod's Gaze adds about **1.16 Div per map** to a 20-map sample, so record results with and without the largest payout. No drop odds or faction-specific restrictions are established here. Keep Vile Treasures on Omens for the strategies above; choosing Eyes instead is a different farm, not a way to stack both bonuses.
 
 ### Tablet budgets
 
