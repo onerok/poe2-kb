@@ -10,7 +10,7 @@ Abyss pays in three distinct ways: Abyssal Depths (Omens, bones and invitations)
 
 ## Tablet trade searches
 
-All links use the softcore **Conquerors of Wraeclast** league and instant-buyout status. Ordinary tablets are filtered to 10 remaining uses; the unique **Unforeseen Consequences is a one-use tablet**, not ten. The numerical ranges below are from [current Tablet modifier data](https://poe2db.tw/us/Tablet) and [Abyss modifier data](https://poe2db.tw/us/Abyss). Query stat IDs were checked against the [public trade catalog](https://github.com/ReSenpai/poe2perfect-trade/blob/main/tests/fixtures/data/stats.json) and all 15 distinct native search payloads were decoded back to their intended filters. Individual live signed-in rare tablet listings have not been verified; use the links to compare exact rolls and cost per remaining use before paying.
+All links use the softcore **Conquerors of Wraeclast** league and instant-buyout status. Ordinary tablets in the main table are filtered to 10 remaining uses (the optional Cleansed Circle comparison below allows 5+); the unique **Unforeseen Consequences is a one-use tablet**, not ten. The numerical ranges below are from [current Tablet modifier data](https://poe2db.tw/us/Tablet) and [Abyss modifier data](https://poe2db.tw/us/Abyss). Query stat IDs were checked against the [public trade catalog](https://github.com/ReSenpai/poe2perfect-trade/blob/main/tests/fixtures/data/stats.json) and all 15 distinct native search payloads were decoded back to their intended filters. Individual live signed-in rare tablet listings have not been verified; use the links to compare exact rolls and cost per remaining use before paying.
 
 | Search | Required stats | Use |
 | --- | --- | --- |
@@ -61,6 +61,15 @@ MisoxShiru's Dec. 27 transcript [10:11–11:24](https://youtu.be/Euogs6ywvmw?t=6
 - Log Fracturing Orbs separately, including the cost of uncovering Cleansed areas. If you run out of them, go back to budget normal maps, rather than continuing to pay for rare-count/rarity hybrids everywhere.
 
 Redviles' [4:05–5:44 transcript](https://youtu.be/WFi_nNA63wE?t=245) reports roughly one Fracturing Orb per two maps, one raw Divine per map and one Echo or Light per eight. The supplementary [historical breakdown](https://exilesbase.com/blog/poe2-abyss-farm-1-0) estimates ~3 Div/map gross and ~0.5 Div/map costs; those currency totals are from the writeup, not independently read off his video spreadsheet. Not a verified prediction for your character or today's matched tablet asks.
+
+### Optional Cleansed comparison: +1 Summoning Circle versus Contest
+
+Once you have the Cleansed nodes, compare ordinary **Summoner's** tablets with those that additionally have **of Contest** (adds a monster modifier to unique monsters). It is a separate experiment from the rare-count/rarity setup. [Abyss Tablet modifier data](https://poe2db.tw/us/Abyss_Tablet) · [Gift of the Cleansed data](https://poe2db.tw/us/Atlas_passive_skill).
+
+- [Baseline: +1 Summoning Circle, 5+ uses](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_wFEAbv-eyJzdGF0dXMiOnsib3B0aW9uIjoic2VjdXJhYmxlIn0sInR5cGUiOiJBYnlzcyBUYWJsZXQiLCJzdGF0cyI6W3sidHlwZSI6ImFuZCIsImZpbHRlcnMiOlt7ImlkIjoicHNldWRvLnBzZXVkb19udW1iZXJfb2ZfdXNlc19yZW1haW5pbmciLCJ2YWx1ZSI6eyJtaW4iOjV9fSx7ImlkIjoiZXhwbGljaXQuc3RhdF8yODM5NTQ1OTU2In1dfV0sImZpbHRlcnMiOnsidHJhZGVfZmlsdGVycyI6eyJmaWx0ZXJzIjp7ImNvbGxhcHNlIjp7Im9wdGlvbiI6InRydWUifX19LCJ0eXBlX2ZpbHRlcnMiOnsiZmlsdGVycyI6eyJyYXJpdHkiOnsib3B0aW9uIjoibm9udW5pcXVlIn19fX19vDVYQEQBAAA) — inspect listings for no Contest; compare equivalent other affixes.
+- [Premium: +1 Summoning Circle and Contest, 5+ uses](https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAC_wF4AYf-eyJzdGF0dXMiOnsib3B0aW9uIjoic2VjdXJhYmxlIn0sInR5cGUiOiJBYnlzcyBUYWJsZXQiLCJzdGF0cyI6W3sidHlwZSI6ImFuZCIsImZpbHRlcnMiOlt7ImlkIjoicHNldWRvLnBzZXVkb19udW1iZXJfb2ZfdXNlc19yZW1haW5pbmciLCJ2YWx1ZSI6eyJtaW4iOjV9fSx7ImlkIjoiZXhwbGljaXQuc3RhdF8yODM5NTQ1OTU2In0seyJpZCI6ImV4cGxpY2l0LnN0YXRfMzM3MTA4NTY3MSIsInZhbHVlIjp7Im1pbiI6MX19XX1dLCJmaWx0ZXJzIjp7InRyYWRlX2ZpbHRlcnMiOnsiZmlsdGVycyI6eyJjb2xsYXBzZSI6eyJvcHRpb24iOiJ0cnVlIn19fSwidHlwZV9maWx0ZXJzIjp7ImZpbHRlcnMiOnsicmFyaXR5Ijp7Im9wdGlvbiI6Im5vbnVuaXF1ZSJ9fX19fTL87K14AQAA) — compare the extra cost per remaining use. Both searches are catalog-validated; signed-in listings and exact asks were not checked.
+
+Gift gives a 25% chance for Circle bosses to have an extra modifier and a 5% Fracturing Orb chance for qualifying bosses. **If** Contest raises qualification from 25% to 100%, the incremental expectation from the Circle roll alone is `0.75 × 0.05 × boss kills × orb value`. At [4.31 Div per Fracturing Orb](https://poe2economy.com/economy/conquerors-of-wraeclast/fracturing-orb/) (Dec. 28, 13:00 UTC), that is about **0.32 Div/map for two bosses or 0.65 Div/map for four**. This conditional ceiling is not verified in-game and is lower if another modifier source already qualifies the bosses or Contest does not apply as assumed. It excludes other loot, Cleansed-pack Fracturing Orb drops, and the cost of slower or failed fights. Don't buy an expensive tablet on that theoretical number alone; start with a cheap comparison and record actual Circle bosses/extra modifiers, kills, costs and realized loot.
 
 ## 3. High budget: city Rogue Exiles, Overrun maps and 200% Delirium
 
@@ -154,6 +163,20 @@ Doryani Evolutionary Pressure supplies +12% monster effectiveness and +6% monste
 5. If using Amanamu, lure the Void rare out of its cloud before killing to access the alternate Omen pool. This is now a chance, not a guaranteed drop. For Ulaman, ignore the old Amanamu-cloud strategy.
 6. Target actual boss-rushing paths for high-value fragments and Sevira rings; ordinary map boss loot is not automatically equivalent to the 9.2-Div/hour boss-rush benchmark. Finish the boss rather than leaving after Abyss. Count boss and Cleansed rewards separately. Take a natural Fissure/Overrun chain when encountered.
 7. Sell Omens, bones, invitations, **Abyssal Eyes (Gazes)**, valuable Lineage Supports and useful jewels. Start with 20–30 maps and record all costs, time, entrances and rewards. Track both realized sales and unsold stock. Only upgrade when the net gain per hour justifies it.
+
+### Reserve a waystone for revealed Citadels
+
+If one is on your Abyss route, an [Iron, Copper or Stone Citadel](https://poe2db.tw/us/Citadel) can add valuable boss loot. Use a safely clearable **T15+ with a high native Waystone Drop Chance**. In the [1.0 patch notes](https://poe2db.tw/us/Version_1.0.0), GGG distinguished the waystone's own drop chance from the tablet affix: the latter no longer scales Ancient, Faded or Weathered Crisis Fragments, Origin Cradle or Origin Spark. Keep useful Abyss tablet rolls instead of paying for Waystones found on tablets solely for these fragments. No verified current multiple-fragment breakpoint, and this rule does not establish anything about Sevira Signets.
+
+Conquerors softcore exchange, Dec. 28 at 13:00 UTC:
+
+| Citadel | Fragment | Exchange estimate |
+| --- | --- | --- |
+| Iron | [Ancient](https://poe2economy.com/economy/conquerors-of-wraeclast/ancient-crisis-fragment/) | 3.70 Div |
+| Copper | [Faded](https://poe2economy.com/economy/conquerors-of-wraeclast/faded-crisis-fragment/) | 3.56 Div |
+| Stone | [Weathered](https://poe2economy.com/economy/conquerors-of-wraeclast/weathered-crisis-fragment/) | 3.38 Div |
+
+Count actual fragment sales, waystone cost and detour time. Example: at a measured 15 Div/hour elsewhere, one 3.38-Div fragment covers at most 13.5 minutes of additional time before incremental costs and failure risk. The alternate History of the Precursors choice for powering up Citadel bosses is not required for ordinary runs; it competes with the fourth-tablet option.
 
 ## Costs, evidence and break-even
 
