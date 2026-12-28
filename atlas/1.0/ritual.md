@@ -123,7 +123,7 @@ Take **Jado's Spycraft**. Choose one from each tier:
 | 3 | **Partial Translations** | Random 0–40% increased explicit tablet effect. The most meaningful Ritual master choice. |
 | 4 | **Keen Appraisal** | Exceptional item side income. Optional alternative Ancient Activations for ancient-modifier exploration. |
 
-**Long Days is a Tier 3 alternative, not an extra node you can take alongside Partial Translations.** Use [current Atlas Master data](https://poe2db.tw/us/Atlas_Masters) over older creator shorthand. If you're dying frequently, Doryani → Stitch the Flesh provides an extra revive, but gives up Jado's tablet effect. Test clear before the Rite.
+**Long Days can be taken alongside Partial Translations** by spending two of your four Master points in row 3; replace another pick rather than treating it as a fifth point. [1.0 Master allocation rules](https://supercuteguild.com/poe2/atlas-masters/) · [current Master data](https://poe2db.tw/us/Atlas_Masters). If you're dying frequently, Doryani → Stitch the Flesh provides an extra revive, but gives up Jado's tablet effect. Test clear before the Rite.
 
 ### Cheaper way to obtain the Head
 

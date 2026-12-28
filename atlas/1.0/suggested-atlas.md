@@ -163,7 +163,7 @@
 | --- | --- |
 | Waystones | Corrupted eight-mod Tier 15s. A Vaal Orb doesn't guarantee eight mods. Buy with the mods visible or budget for failed rolls; keep six-mod maps as the fallback. |
 | Tablets | Three Irradiated Tablets. Fubgun looks for the **+1 random map modifier** suffix and two of monster effectiveness, monster rarity, more rare monsters, or item rarity. He ranks item rarity lowest for this setup. Take effectiveness only when you can handle tougher monsters. |
-| Atlas Master | **Doryani** with **Evolutionary Pressure**, **Stitch the Flesh**, **Improved Calibration**, and **Volatile Connection**. Evolutionary Pressure scales with the number of waystone modifiers. |
+| Atlas Master | **Doryani** with **Evolutionary Pressure**, **Stitch the Flesh**, **Improved Calibration**, and **Volatile Connection**. Evolutionary Pressure scales with the number of explicit map modifiers. Once four Master points are unlocked, taking two choices in row 1 is allowed; the four selected choices are the limit, not one per row. [1.0 Master rules](https://supercuteguild.com/poe2/atlas-masters/). |
 | Atlas passives | Use the named Core Atlas and Expedition picks below. The Core Atlas choices are separate from your Jado or Doryani master tree. |
 
 [Fubgun: waystones, 3:19](https://www.youtube.com/watch?v=dhq32DLp5wM&t=199s) · [Atlas Master, 4:09](https://www.youtube.com/watch?v=dhq32DLp5wM&t=249s) · [Core tree, 5:22](https://www.youtube.com/watch?v=dhq32DLp5wM&t=322s) · [Expedition tree, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s)
@@ -180,6 +180,23 @@
 | **Calculated Investment** | **1% increased Quantity of Items dropped by Monsters per Runic Modifier**. |
 
 **The Quest Continues** has no choice to make: it gives Grand Expeditions +1 area level and lets them roll up to three modifiers. **Strategic Advantage** is a flex choice in Fubgun’s setup, not a requirement for the loot strategy. Use the [Expedition planner](https://mobalytics.gg/poe-2/atlas-trees/fubgun-atlas-tree-strats?ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2C7#5f85bc12-8746-45f9-b3a6-cbd55d07e03d-atlas-tree-1) for connecting nodes; the choices above are the ones that define this setup. [Fubgun’s Expedition-tree walkthrough, 6:52](https://www.youtube.com/watch?v=dhq32DLp5wM&t=412s) · [Expedition node text](https://poe2db.tw/us/Expedition)
+
+## Grand Expedition: choose the reward before fighting (1.0.1)
+
+Before detonating a Remnant, open **Runeshape Combinations** and compare the actual selectable rewards, including the number of items paid. An eight-slot recipe is not automatically worth more than a shorter one.
+
+| Available slots / cue | Reward to look for | Whole payout |
+| --- | --- | --- |
+| 4 / 5 / 6 / 9 | [Divine Orb recipes](https://pathofexile2.th.gl/db/expedition/expedition_recipe_currencymodvalues): Death → Soul → Power → Life, adding Vision, Celestial, then Toxic → Prismatic → Tidal for the longer recipes | **1 / 2 / 3 / 10 Div**, respectively |
+| 8, Lightning in slot 8 is a useful cue | [Perfect Flux](https://pathofexile2.th.gl/db/expedition/expedition_recipe_currencyupgradeinherentto20): Wisdom → Opulent → Oath → Life → Power → Time → Celestial → Lightning | **[31.65 Div](https://poe2economy.com/economy/conquerors-of-wraeclast/perfect-flux/)** |
+| 9, Adaptive in slot 1 | [3 Perfect Chaos](https://pathofexile2.th.gl/db/expedition/expedition_recipe_currencyrerollrare3) versus [3 Perfect Exalted](https://pathofexile2.th.gl/db/expedition/expedition_recipe_currencyaddmodtorare3) | **[11.58 Div](https://poe2economy.com/economy/conquerors-of-wraeclast/perfect-chaos-orb/)** versus **[7.35 Div](https://poe2economy.com/economy/conquerors-of-wraeclast/perfect-exalted-orb/)** |
+| 10, Power in slot 3 | Boons below versus tradable Aldur's Legacy, if actually offered | **[222.3 Div](https://poe2economy.com/economy/conquerors-of-wraeclast/aldurs-legacy/)** for the rare rune; a Boon is permanent character progression, not saleable currency |
+
+**Price snapshot:** Softcore Conquerors, December 28, 2026, 14:00–15:00 UTC. These are exchange estimates, not drop rates or guaranteed sales. For comparison, an eight-rune [Thrud's Might recipe](https://pathofexile2.th.gl/db/expedition/expedition_recipe_runewarpingdestructioninfluence) yields one rune worth only [5.95 Exalted](https://poe2economy.com/economy/conquerors-of-wraeclast/thruds-might/) at 15:00 UTC. Reprice before choosing. Perfect Flux upgrades an item-granted skill to level 20 (e.g. Fangs of Agnar), not a separate skill gem or Agnar's cold damage per character level.
+
+**Three things to distinguish:** The pre-inscribed rune must match its recipe slot; the slot count limits which recipes fit; the gold-highlighted Runic Modifier affects subsequent encounters when chained. Don't mistake the fixed rune for the propagated modifier, or assume every reward shown in a database is available in every Remnant. Inspect the actual reward and wave modifiers for your build. [Recipe reference](https://poe2db.tw/us/Runeshape_Combinations) · [Remnant guide](https://raidrelay.com/poe-2-grand-expedition-farming).
+
+**Is the fight worth stopping for?** Record chosen recipe payouts separately from random monster/chest loot, net realized sales, map costs, time and failures. Keep short chest-rush runs separate from juiced remnant chains. A one-Div reward requiring four extra minutes is only 15 Div/hour gross on that detour before costs; compare with your own alternative farming rate and any additional loot. Report results with and without exceptional one-off rewards so a lucky Flux or Aldur's Legacy does not distort the typical return.
 
 ## One-time Expedition Boons (1.0.1)
 

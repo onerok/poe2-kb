@@ -141,9 +141,9 @@ Keep the connecting points from the [numbered core path](suggested-atlas.md#core
 
 [Main Atlas data](https://poe2db.tw/us/Atlas_passive_skill) · [Sheepishly's tree discussion, 8:53](https://youtu.be/N6JVFDjMFWQ?t=533).
 
-## Atlas Masters: one choice per tier
+## Atlas Masters: four-point presets
 
-These are legal four-node sets based on [current Master data](https://poe2db.tw/us/Atlas_Masters). Some creator summaries combine mutually exclusive choices; e.g. Improved Calibration and Careful Procurement are both Doryani Tier 2; Stolen Relics and Partial Translations are both Jado Tier 3.
+Each Master has up to four points after its quests. You can spend multiple points in an unlocked row: the tier is an unlock gate, not a one-choice restriction. Only one Master is active per map. The bold choices below are four-point starting presets; replace another choice if taking two skills in the same row. [1.0 allocation rules](https://supercuteguild.com/poe2/atlas-masters/) · [current Master data](https://poe2db.tw/us/Atlas_Masters).
 
 | Tier | Doryani (budget / Fissures) | Jado (Cleansed surface rares) | Hilda (four types / Exiles) |
 | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ These are legal four-node sets based on [current Master data](https://poe2db.tw/
 | 3 | **Volatile Connection** for Cleansed/Corrupted chance; Hidden Patterns for travel | **Partial Translations** (0–40% random explicit tablet effect) | **Ancient Inscriptions** (8% per distinct type) |
 | 4 | **Remnants of Greatness** for boss/biome side income | **Keen Appraisal**; Ancient Activations for map-boss side income | **Gutting and Skinning** (small unique-side bonus) |
 
-Doryani Evolutionary Pressure supplies +12% monster effectiveness and +6% monster item rarity from six explicit mods, or +16% and +8% from eight, before other modifiers. Do not count effects from several mutually exclusive T2/T3 nodes. Hilda's Lethal Adaptation competes with Ancient Inscriptions: do not take both.
+Doryani Evolutionary Pressure supplies +12% monster effectiveness and +6% monster item rarity from six explicit mods, or +16% and +8% from eight, before other modifiers. For more safety you can take Evolutionary Pressure and Stitch the Flesh together by spending two points in row 1 and omitting another pick. Improved Calibration and Careful Procurement can also coexist if you spend two points on row 2. Hilda's Lethal Adaptation is legal alongside Ancient Inscriptions but increases the difficulty of modified uniques; prefer the tablet effect for the distinct-tablet farm and test any harder variant separately.
 
 ## Step-by-step map workflow
 
