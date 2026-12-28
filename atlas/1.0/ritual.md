@@ -125,6 +125,18 @@ Take **Jado's Spycraft**. Choose one from each tier:
 
 **Long Days is a Tier 3 alternative, not an extra node you can take alongside Partial Translations.** Use [current Atlas Master data](https://poe2db.tw/us/Atlas_Masters) over older creator shorthand. If you're dying frequently, Doryani → Stitch the Flesh provides an extra revive, but gives up Jado's tablet effect. Test clear before the Rite.
 
+### Cheaper way to obtain the Head
+
+You can earn or buy **An Audience with the King**, then defeat the endgame King in the Mists rather than purchasing a Head directly.
+
+1. Put the Audience in your main inventory. Find an Audience marker on the Atlas; clear an adjacent map if necessary to reveal the Crux of Nothingness. During the quest, Aoife reveals it.
+2. Enter the Crux and defeat the King in the Mists to receive his guaranteed Head. Do not confuse this fight with the campaign encounter or the repeat Bodach fight.
+3. Use the Head at Caer Tarth for a Rite, or sell it. This approach requires reliable boss clears and an accessible Atlas marker.
+
+**December 28, 03:00 UTC exchange snapshot:** [Audience](https://poe2economy.com/economy/conquerors-of-wraeclast/an-audience-with-the-king/) **0.497 Div** vs [Head](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/) **3.48 Div**. A successful conversion costs about 2.98 Div less upfront, excluding travel, failed attempts and time. Over six Rite maps the Audience price alone is ~0.083 Div/map versus ~0.58 for buying the Head. For profitability comparisons, the Head still has its full resale value as a consumed input. The difference is not realized profit unless sold. Recheck exchange rates first. Neither item is necessary for the ordinary-map test.
+
+[King in the Mists access and guaranteed Head drop (1.0)](https://conquestcapped.com/guides/path-of-exile-2/the-bodach/).
+
 ## How to run the Rite of the Nameless
 
 1. Buy or earn a **Head of the King** ([current exchange value](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/)). Take it to Caer Tarth's effigy and attach it. Default chain has five maps; with Ongoing Chants it has six.
@@ -139,18 +151,29 @@ Take **Jado's Spycraft**. Choose one from each tier:
 
 Watch **Omen of Whittling**, **Sinistral / Dextral Erasure**, **Sinistral / Dextral Annulment**, and **Omen of Chance**. Price-check other Omens and uniques against the [current exchange](https://poe2economy.com/economy/conquerors-of-wraeclast/omens/) or Trade. A high-value Omen can justify many deferrals; a cheap item with an enormous Tribute price can prevent buying much better rewards. Fubgun's heuristic is to demand higher value for expensive favours, not a universal cutoff. Mageblood/Headhunter are jackpots; never use them to forecast average profit.
 
+### Optional PC shortcut: apply your loot filter inside Favours
+
+Players report that the built-in configuration flag can dim reward entries that your existing loot filter would hide. This is a visual aid, not a price check.
+
+1. Close the game completely.
+2. Back up `Documents\My Games\Path of Exile 2\poe2_production_Config.ini`.
+3. Find the existing `apply_item_filter_to_ritual` setting and change it from `false` to `true`. If the key is absent, skip this tip.
+4. Save and relaunch. Test in a normal map first. Restore `false` or your backup to undo it.
+
+No filter download is necessary. Check that valuable Omens, uniques and potentially valuable dimmed entries remain easy to spot with your current filter. [Community report](https://www.reddit.com/r/PathOfExile2/comments/1puq16b/tip_for_my_fellow_ritual_enjoyers/) · [1.0 configuration guide](https://poe2lootfilter.app/poe2-ritual-loot-filter#how-to-apply-your-loot-filter-to-the-ritual-window). Not independently tested in-game.
+
 ## Costs and break-even
 
-**Price snapshot Dec. 27, 22:00 UTC:** Head of the King traded ~2.82 Div (24-hour range 2.54–2.94), approximately **0.47 Div per six-map chain map**. **Live Trade check, Dec. 27 around 23:00 UTC:** five-use Freedom with 12% markup was listed for 2 Chaos (0.088 Div at ~22.8 Chaos/Div); ten-use with 11% markup was listed for 10 Div, and the six low-markup ten-use listings ranged from 10–15 Div. These are asking prices, not sales. Buy ordinary five-use tablets, not expensive ten-use corrupted tablets. At 2 Chaos per five-use tablet, ten maps consume ~4 Chaos rather than 10 Div. [Head price](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/) · [Freedom price](https://poe2economy.com/economy/conquerors-of-wraeclast/freedom-of-faith/). Rare tablet prices depend on actual rolls; check the searches above.
+**Updated Head price, Dec. 28, 03:00 UTC:** Head of the King traded ~3.48 Div (24-hour range 2.56–3.48), approximately **0.58 Div per six-map chain map**. The earlier Dec. 27 22:00 UTC rate was 2.82 Div. A 0.497-Div Audience plus successful King kill can reduce upfront cash; see the conversion route above. **Live Trade check, Dec. 27 around 23:00 UTC:** five-use Freedom with 12% markup was listed for 2 Chaos (0.088 Div at ~22.8 Chaos/Div); ten-use with 11% markup was listed for 10 Div, and the six low-markup ten-use listings ranged from 10–15 Div. These are asking prices, not sales. Buy ordinary five-use tablets, not expensive ten-use corrupted tablets. At 2 Chaos per five-use tablet, ten maps consume ~4 Chaos rather than 10 Div. [Head price](https://poe2economy.com/economy/conquerors-of-wraeclast/head-of-the-king/) · [Freedom price](https://poe2economy.com/economy/conquerors-of-wraeclast/freedom-of-faith/). Rare tablet prices depend on actual rolls; check the searches above.
 
 | Setup | Upfront / consumed cost illustration |
 | --- | --- |
 | Budget | Count your two actual deferral tablet prices + Freedom. On full 10-use rare tablets, consume one-tenth of each per map. Ordinary Freedom consumes one-fifth of its price per map (two five-use copies for ten maps). No Head cost. |
 | Warlug-style Rite | Cost of Head + two five-use Freedom copies + two hybrid tablets. Six maps consume six-tenths of the rare tablets and six of the ten total Freedom uses. The 10-map report is useful evidence, not today's matched price. |
-| Retro premium Rite | Creator quoted ~3–4 Div per premium tablet. At today's Head and five-use Freedom asks: ~9.00–11.00 Div upfront for two premium tablets + two Freedom copies + Head, ~6.53–7.73 Div consumed over six maps (1.09–1.29 Div/map), before stones, failed clears, and travel. |
+| Retro premium Rite | Creator quoted ~3–4 Div per premium tablet. Using the updated Head exchange rate and the Dec. 27 five-use Freedom ask: ~9.66–11.66 Div upfront for two premium tablets + two Freedom copies + Head, ~7.19–8.39 Div consumed over six maps (1.20–1.40 Div/map), before stones, failed clears, and travel. |
 | City +3 reroll | Rhino's December 24 quote was ~10 Div for a +3 tablet and ~40 Chaos per Omen/reroll hybrid. These are historical, not live asks. Using a 10-Div ten-use tablet only on three late maps consumes ~3 Div versus ~6 Div for all six. |
 
-**Before buying:** Calculate tablet cost ÷ remaining uses × maps used. Add Head, waystones/currency for rolling, and travel. If Divine Power preserves uses, account for actual depletion. Count only claimed rewards and realized proceeds, not deferred items still in the shop or a guessed gear value. Log chain map count, time including setup and sale, Tribute left unused, rerolls used, and actual net. Compare one completed cheap batch to a full Rite before upgrading.
+**Before buying:** Calculate tablet cost ÷ remaining uses × maps used. Add the Head at its current resale value for farm comparisons, waystones/currency for rolling, and travel. If you kill the King yourself to acquire the Head, record the separate Audience expense, travel, time and other boss loot in your cash ledger; do not double-count the key conversion. If Divine Power preserves uses, account for actual depletion. Count only claimed rewards and realized proceeds, not deferred items still in the shop or a guessed gear value. Log chain map count, time including setup and sale, Tribute left unused, rerolls used, and actual net. Compare one completed cheap batch to a full Rite before upgrading.
 
 [Warlug's ten-map benchmark](https://farmofexile.com/poe2/article/ritual-omen-farming-with-head-of-the-king-chains) reports roughly 25 Div/hour at recorded prices; its continuously repriced headline is not a new measured sample and the itemized expenses should be recalculated. Fubgun and rhino show profitable approaches but do not establish a guaranteed rate. Retro's deferred Omens are not realized revenue until claimed. No jackpot is needed to assess ordinary results.
 
