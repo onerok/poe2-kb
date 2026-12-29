@@ -6,6 +6,8 @@
 
 ## Mechanic farming guides
 
+- [City Expedition: Delirium, double Expeditions and Remnant chaining](city-expedition.md) — UncoveringExile’s 1.0.1 strategy, Hilda and Doryani setups, exact Atlas changes, eight filtered Trade searches, Grand Mirror preparation and map execution.
+
 - [Ritual farming: Omens, Rite chains and city farming](ritual.md) — 1.0.1 Atlas choices, three- and four-tablet setups, filtered Trade links and cost estimates.
 - [Abyss farming: Omens, currency coffers and Cleansed maps](abyss.md) — 1.0.1 unlock path, exact tree and master choices, budget through city setups and filtered Trade links.
 

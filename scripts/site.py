@@ -53,6 +53,7 @@ atlas_pages = {
     atlas_root / "suggested-atlas.md": "atlas.html",
     atlas_root / "ritual.md": "ritual.html",
     atlas_root / "abyss.md": "abyss.html",
+    atlas_root / "city-expedition.md": "city-expedition.html",
 }
 article_pages = {**crafting_pages, **atlas_pages}
 icons = dict(
@@ -593,6 +594,8 @@ ritual = atlas_root / "ritual.md"
 article("ritual.html", "Ritual Farming", render(ritual.read_text(), ritual), "Atlas")
 abyss = atlas_root / "abyss.md"
 article("abyss.html", "Abyss Farming", render(abyss.read_text(), abyss), "Atlas")
+city_expedition = atlas_root / "city-expedition.md"
+article("city-expedition.html", "City Expedition", render(city_expedition.read_text(), city_expedition), "Atlas")
 pages = {
     path.name: BeautifulSoup(path.read_text(), "html.parser")
     for path in out.glob("*.html")
